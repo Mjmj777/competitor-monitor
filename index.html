@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رصد المنافسين - فنتك</title>
+<style>
+  :root {
+    --bg: #f7f7f5;
+    --card: #ffffff;
+    --border: #e4e2dc;
+    --text: #26221c;
+    --text-secondary: #6b6558;
+    --text-muted: #9c9788;
+    --accent-bg: #e7f2e2;
+    --accent-text: #2f6b1f;
+    --badge-bg: #fbeaea;
+    --badge-text: #a23b3b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 24px 20px 60px; }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  header h1 { font-size: 20px; font-weight: 600; margin: 0; }
+  header .updated { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
+  .unread-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--badge-bg);
+    color: var(--badge-text);
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  section { margin-bottom: 36px; }
+  section h2 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 14px;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    position: relative;
+    transition: opacity 0.2s;
+  }
+  .card.read { opacity: 0.6; }
+
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 8px;
+    gap: 8px;
+  }
+  .card-name { font-size: 14px; font-weight: 600; }
+  .card-platform { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+  .new-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #d8453f;
+    flex-shrink: 0;
+    margin-top: 4px;
+  }
+
+  .card-snippet {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-bottom: 14px;
+    min-height: 20px;
+  }
+
+  .card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    text-decoration: none;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 12px;
+    width: 100%;
+    justify-content: center;
+  }
+  .card-link:hover { background: var(--accent-bg); border-color: var(--accent-bg); }
+
+  .empty {
+    color: var(--text-muted);
+    font-size: 13px;
+    padding: 16px 0;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div>
+      <h1>رصد المنافسين - فنتك</h1>
+      <div class="updated" id="updated-at">جارٍ التحميل...</div>
+    </div>
+    <div class="unread-badge" id="unread-badge">— تحديثات غير مقروءة</div>
+  </header>
+
+  <section>
+    <h2>مواقع العروض</h2>
+    <div class="grid" id="websites-grid"></div>
+    <div class="empty" id="websites-empty" style="display:none;">لا توجد عروض مسجّلة حالياً.</div>
+  </section>
+
+  <section>
+    <h2>سوشيال ميديا</h2>
+    <div class="grid" id="social-grid"></div>
+    <div class="empty" id="social-empty" style="display:none;">لا توجد منشورات مسجّلة حالياً.</div>
+  </section>
+
+</div>
+
+<script>
+const READ_KEY = "competitor_monitor_read_ids";
+
+function getReadIds() {
+  try {
+    return new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]"));
+  } catch (e) {
+    return new Set();
+  }
+}
+
+function markRead(id) {
+  const readIds = getReadIds();
+  readIds.add(id);
+  localStorage.setItem(READ_KEY, JSON.stringify([...readIds]));
+}
+
+function timeAgo(isoString) {
+  const diffMs = Date.now() - new Date(isoString).getTime();
+  const hours = Math.floor(diffMs / 3600000);
+  if (hours < 1) return "قبل أقل من ساعة";
+  if (hours < 24) return `قبل ${hours} ساعة`;
+  const days = Math.floor(hours / 24);
+  return `قبل ${days} يوم`;
+}
+
+const PLATFORM_LABELS = {
+  x: "اكس",
+  facebook: "فيسبوك",
+  instagram: "انستقرام",
+  tiktok: "تيك توك",
+};
+
+function renderCard(item, readIds, badgeHours) {
+  const isRead = readIds.has(item.id);
+  const ageHours = (Date.now() - new Date(item.first_seen).getTime()) / 3600000;
+  const isNew = ageHours <= badgeHours && !isRead;
+
+  const div = document.createElement("div");
+  div.className = "card" + (isRead ? " read" : "");
+
+  const platformLabel = item.platform ? PLATFORM_LABELS[item.platform] || item.platform : "";
+
+  div.innerHTML = `
+    <div class="card-top">
+      <div>
+        <div class="card-name">${item.competitor}</div>
+        ${platformLabel ? `<div class="card-platform">${platformLabel}</div>` : ""}
+      </div>
+      ${isNew ? '<div class="new-dot" title="جديد"></div>' : ""}
+    </div>
+    ${item.snippet ? `<div class="card-snippet">${item.snippet}</div>` : '<div class="card-snippet"></div>'}
+    <a class="card-link" href="${item.link}" target="_blank" rel="noopener">فتح الرابط ↗</a>
+  `;
+
+  div.querySelector(".card-link").addEventListener("click", () => {
+    markRead(item.id);
+    div.classList.add("read");
+    div.querySelector(".new-dot")?.remove();
+    updateUnreadBadge();
+  });
+
+  return div;
+}
+
+let currentData = null;
+
+function updateUnreadBadge() {
+  if (!currentData) return;
+  const readIds = getReadIds();
+  const badgeHours = currentData.new_badge_hours || 24;
+  const unreadCount = currentData.items.filter(item => {
+    const ageHours = (Date.now() - new Date(item.first_seen).getTime()) / 3600000;
+    return ageHours <= badgeHours && !readIds.has(item.id);
+  }).length;
+
+  const badgeEl = document.getElementById("unread-badge");
+  badgeEl.textContent = unreadCount > 0 ? `${unreadCount} تحديثات غير مقروءة` : "لا يوجد جديد";
+}
+
+async function load() {
+  const res = await fetch("data.json?_=" + Date.now());
+  const data = await res.json();
+  currentData = data;
+
+  document.getElementById("updated-at").textContent = "آخر فحص: " + timeAgo(data.generated_at);
+
+  const readIds = getReadIds();
+  const badgeHours = data.new_badge_hours || 24;
+
+  const websiteItems = data.items.filter(i => i.source_type === "website");
+  const socialItems = data.items.filter(i => i.source_type === "social");
+
+  const websitesGrid = document.getElementById("websites-grid");
+  const socialGrid = document.getElementById("social-grid");
+
+  websiteItems.forEach(item => websitesGrid.appendChild(renderCard(item, readIds, badgeHours)));
+  socialItems.forEach(item => socialGrid.appendChild(renderCard(item, readIds, badgeHours)));
+
+  document.getElementById("websites-empty").style.display = websiteItems.length ? "none" : "block";
+  document.getElementById("social-empty").style.display = socialItems.length ? "none" : "block";
+
+  updateUnreadBadge();
+}
+
+load().catch(err => {
+  document.getElementById("updated-at").textContent = "تعذر تحميل البيانات (data.json)";
+  console.error(err);
+});
+</script>
+
+</body>
+</html>

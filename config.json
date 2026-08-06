@@ -1,0 +1,49 @@
+{
+  "new_badge_hours": 24,
+
+  "websites": [
+    {
+      "name": "STC Pay",
+      "url": "https://stcpay.com.sa/offers",
+      "keywords": ["عرض", "offer", "promo", "campaign", "خصم", "كاش باك", "cashback"]
+    },
+    {
+      "name": "برق",
+      "url": "https://barq.sa/offers",
+      "keywords": ["عرض", "offer", "promo", "خصم", "كاش باك", "cashback"]
+    },
+    {
+      "name": "اليوربي",
+      "url": "https://urpay.com.sa/offers",
+      "keywords": ["عرض", "offer", "promo", "خصم", "كاش باك", "cashback"]
+    },
+    {
+      "name": "تيمو",
+      "url": "https://timo.com.sa/offers",
+      "keywords": ["عرض", "offer", "promo", "خصم", "كاش باك", "cashback"]
+    },
+    {
+      "name": "الإنماء باي",
+      "url": "https://alinma.com/alinmapay/offers",
+      "keywords": ["عرض", "offer", "promo", "خصم", "كاش باك", "cashback"]
+    },
+    {
+      "name": "موبايلي باي",
+      "url": "https://mobily.com.sa/pay/offers",
+      "keywords": ["عرض", "offer", "promo", "خصم", "كاش باك", "cashback"]
+    }
+  ],
+
+  "social_feeds": [
+    {
+      "name": "STC Pay",
+      "platform": "x",
+      "rss_url": "PUT_RSS_URL_HERE"
+    },
+    {
+      "name": "STC Pay",
+      "platform": "instagram",
+      "rss_url": "PUT_RSS_URL_HERE"
+    }
+  ]
+}
