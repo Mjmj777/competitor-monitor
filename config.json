@@ -3,47 +3,66 @@
 
   "websites": [
     {
-      "name": "STC Pay",
-      "url": "https://stcpay.com.sa/offers",
+      "name": "STC Bank",
+      "url": "https://stcbank.com.sa/en/offers",
       "keywords": ["عرض", "offer", "promo", "campaign", "خصم", "كاش باك", "cashback"]
     },
     {
-      "name": "برق",
-      "url": "https://barq.sa/offers",
+      "name": " Barq",
+      "url": "https://barq.com/ar/offers/",
       "keywords": ["عرض", "offer", "promo", "خصم", "كاش باك", "cashback"]
     },
     {
-      "name": "اليوربي",
-      "url": "https://urpay.com.sa/offers",
+      "name": "Mobily pay ",
+      "url": "https://mobilypay.sa/offers.html",
       "keywords": ["عرض", "offer", "promo", "خصم", "كاش باك", "cashback"]
     },
     {
-      "name": "تيمو",
-      "url": "https://timo.com.sa/offers",
+      "name": "Tiqmo",
+      "url": "https://www.tiqmo.com/ar/offers",
       "keywords": ["عرض", "offer", "promo", "خصم", "كاش باك", "cashback"]
     },
     {
-      "name": "الإنماء باي",
-      "url": "https://alinma.com/alinmapay/offers",
+      "name": "urpay",
+      "url": "https://www.urpay.com.sa/en/all-offers",
       "keywords": ["عرض", "offer", "promo", "خصم", "كاش باك", "cashback"]
     },
     {
-      "name": "موبايلي باي",
-      "url": "https://mobily.com.sa/pay/offers",
+      "name": "alinma pay",
+      "url": "https://www.alinmapay.com.sa/Offers",
       "keywords": ["عرض", "offer", "promo", "خصم", "كاش باك", "cashback"]
     }
   ],
 
   "social_feeds": [
-    {
-      "name": "STC Pay",
-      "platform": "x",
-      "rss_url": "PUT_RSS_URL_HERE"
-    },
-    {
-      "name": "STC Pay",
-      "platform": "instagram",
-      "rss_url": "PUT_RSS_URL_HERE"
-    }
+    { "name": "STC Bank", "platform": "instagram", "rss_url": "https://rss.app/r/feed/1sE2fMnpZVM9RLMg" },
+    { "name": "STC Bank", "platform": "facebook",  "rss_url": "https://rss.app/feeds/BQFgXRdCvLC9OGuU.xml" },
+    { "name": "STC Bank", "platform": "x",         "rss_url": "https://rss.app/feeds/LEIWnGXbUvfLCiHf.xml" },
+    { "name": "STC Bank", "platform": "tiktok",    "rss_url": "https://rss.app/feeds/3yGbCJv2HxJJ2l2w.xml" },
+
+    { "name": " Barq", "platform": "instagram", "rss_url": "https://rss.app/feeds/SJAWDCMM7zFIZbAM.xml" },
+    { "name": " Barq", "platform": "facebook",  "rss_url": "https://rss.app/feeds/X7l2ZkzXWCw7UOdf.xml" },
+    { "name": " Barq", "platform": "x",         "rss_url": "https://rss.app/feeds/8VN62tzPD3L0WA4x.xml" },
+    { "name": " Barq", "platform": "tiktok",    "rss_url": "https://rss.app/feeds/JOQgdBYtMeUAAkOz.xml" },
+
+    { "name": "Mobily pay ", "platform": "instagram", "rss_url": "https://rss.app/feeds/42ld972Y8MEm9lIg.xml" },
+    { "name": "Mobily pay ", "platform": "facebook",  "rss_url": "https://rss.app/feeds/VgDZJtfNiTCPdbKl.xml" },
+    { "name": "Mobily pay ", "platform": "x",         "rss_url": "https://rss.app/feeds/zuy6dVGDvDrj9awG.xml" },
+    { "name": "Mobily pay ", "platform": "tiktok",    "rss_url": "https://rss.app/feeds/zZeZod7YDmn9rZKx.xml" },
+
+    { "name": "Tiqmo", "platform": "instagram", "rss_url": "https://rss.app/feeds/W5yIZ4HQir0UpJXE.xml" },
+    { "name": "Tiqmo", "platform": "facebook",  "rss_url": "https://rss.app/feeds/96Wcmzj4v9vbSi5R.xml" },
+    { "name": "Tiqmo", "platform": "x",         "rss_url": "https://rss.app/feeds/HA0veIfJB6u2BeOq.xml" },
+    { "name": "Tiqmo", "platform": "tiktok",    "rss_url": "https://rss.app/feeds/h6bamo8PZDh2nw6U.xml" },
+
+    { "name": "urpay", "platform": "instagram", "rss_url": "https://rss.app/feeds/0uy4n6RFwRXbEbBc.xml" },
+    { "name": "urpay", "platform": "facebook",  "rss_url": "https://rss.app/feeds/nS5l8YQ7cP9tPG9E.xml" },
+    { "name": "urpay", "platform": "x",         "rss_url": "https://rss.app/feeds/n3UMZvxtEOfBDGbW.xml" },
+    { "name": "urpay", "platform": "tiktok",    "rss_url": "https://rss.app/feeds/bSvhhEdev3qgtp2Z.xml" },
+
+    { "name": "alinma pay", "platform": "instagram", "rss_url": "https://rss.app/feeds/GLy6tPVdUqQNbjeo.xml" },
+    { "name": "alinma pay", "platform": "facebook",  "rss_url": "https://rss.app/feeds/LxC6FNqeCiGO9mDB.xml" },
+    { "name": "alinma pay", "platform": "x",         "rss_url": "https://rss.app/feeds/Qji6gWs8zzpkCVL4.xml" },
+    { "name": "alinma pay", "platform": "tiktok",    "rss_url": "https://rss.app/feeds/lSjOg6bKDN1HJp7Q.xml" }
   ]
 }
