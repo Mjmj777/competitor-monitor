@@ -1,68 +1,227 @@
 {
   "new_badge_hours": 24,
-
   "websites": [
     {
       "name": "STC Bank",
       "url": "https://stcbank.com.sa/en/offers",
-      "keywords": ["عرض", "offer", "promo", "campaign", "خصم", "كاش باك", "cashback"]
+      "keywords": [
+        "عرض",
+        "offer",
+        "promo",
+        "campaign",
+        "خصم",
+        "كاش باك",
+        "cashback"
+      ]
     },
     {
-      "name": " Barq",
+      "name": "برق",
       "url": "https://barq.com/ar/offers/",
-      "keywords": ["عرض", "offer", "promo", "خصم", "كاش باك", "cashback"]
+      "keywords": [
+        "عرض",
+        "offer",
+        "promo",
+        "خصم",
+        "كاش باك",
+        "cashback"
+      ]
     },
     {
-      "name": "Mobily pay ",
+      "name": "موبايلي باي",
       "url": "https://mobilypay.sa/offers.html",
-      "keywords": ["عرض", "offer", "promo", "خصم", "كاش باك", "cashback"]
+      "keywords": [
+        "عرض",
+        "offer",
+        "promo",
+        "خصم",
+        "كاش باك",
+        "cashback"
+      ]
     },
     {
-      "name": "Tiqmo",
+      "name": "تيقمو",
       "url": "https://www.tiqmo.com/ar/offers",
-      "keywords": ["عرض", "offer", "promo", "خصم", "كاش باك", "cashback"]
+      "keywords": [
+        "عرض",
+        "offer",
+        "promo",
+        "خصم",
+        "كاش باك",
+        "cashback"
+      ]
     },
     {
-      "name": "urpay",
+      "name": "اليوربي",
       "url": "https://www.urpay.com.sa/en/all-offers",
-      "keywords": ["عرض", "offer", "promo", "خصم", "كاش باك", "cashback"]
+      "keywords": [
+        "عرض",
+        "offer",
+        "promo",
+        "خصم",
+        "كاش باك",
+        "cashback"
+      ]
     },
     {
-      "name": "alinma pay",
+      "name": "الإنماء باي",
       "url": "https://www.alinmapay.com.sa/Offers",
-      "keywords": ["عرض", "offer", "promo", "خصم", "كاش باك", "cashback"]
+      "keywords": [
+        "عرض",
+        "offer",
+        "promo",
+        "خصم",
+        "كاش باك",
+        "cashback"
+      ]
+    },
+    {
+      "name": "D360 Bank",
+      "url": "https://d360.com/ar/offers",
+      "keywords": [
+        "عرض",
+        "offer",
+        "promo",
+        "خصم",
+        "كاش باك",
+        "cashback"
+      ]
     }
   ],
-
   "social_feeds": [
-    { "name": "STC Bank", "platform": "instagram", "rss_url": "https://rss.app/r/feed/1sE2fMnpZVM9RLMg" },
-    { "name": "STC Bank", "platform": "facebook",  "rss_url": "https://rss.app/feeds/BQFgXRdCvLC9OGuU.xml" },
-    { "name": "STC Bank", "platform": "x",         "rss_url": "https://rss.app/feeds/LEIWnGXbUvfLCiHf.xml" },
-    { "name": "STC Bank", "platform": "tiktok",    "rss_url": "https://rss.app/feeds/3yGbCJv2HxJJ2l2w.xml" },
-
-    { "name": " Barq", "platform": "instagram", "rss_url": "https://rss.app/feeds/SJAWDCMM7zFIZbAM.xml" },
-    { "name": " Barq", "platform": "facebook",  "rss_url": "https://rss.app/feeds/X7l2ZkzXWCw7UOdf.xml" },
-    { "name": " Barq", "platform": "x",         "rss_url": "https://rss.app/feeds/8VN62tzPD3L0WA4x.xml" },
-    { "name": " Barq", "platform": "tiktok",    "rss_url": "https://rss.app/feeds/JOQgdBYtMeUAAkOz.xml" },
-
-    { "name": "Mobily pay ", "platform": "instagram", "rss_url": "https://rss.app/feeds/42ld972Y8MEm9lIg.xml" },
-    { "name": "Mobily pay ", "platform": "facebook",  "rss_url": "https://rss.app/feeds/VgDZJtfNiTCPdbKl.xml" },
-    { "name": "Mobily pay ", "platform": "x",         "rss_url": "https://rss.app/feeds/zuy6dVGDvDrj9awG.xml" },
-    { "name": "Mobily pay ", "platform": "tiktok",    "rss_url": "https://rss.app/feeds/zZeZod7YDmn9rZKx.xml" },
-
-    { "name": "Tiqmo", "platform": "instagram", "rss_url": "https://rss.app/feeds/W5yIZ4HQir0UpJXE.xml" },
-    { "name": "Tiqmo", "platform": "facebook",  "rss_url": "https://rss.app/feeds/96Wcmzj4v9vbSi5R.xml" },
-    { "name": "Tiqmo", "platform": "x",         "rss_url": "https://rss.app/feeds/HA0veIfJB6u2BeOq.xml" },
-    { "name": "Tiqmo", "platform": "tiktok",    "rss_url": "https://rss.app/feeds/h6bamo8PZDh2nw6U.xml" },
-
-    { "name": "urpay", "platform": "instagram", "rss_url": "https://rss.app/feeds/0uy4n6RFwRXbEbBc.xml" },
-    { "name": "urpay", "platform": "facebook",  "rss_url": "https://rss.app/feeds/nS5l8YQ7cP9tPG9E.xml" },
-    { "name": "urpay", "platform": "x",         "rss_url": "https://rss.app/feeds/n3UMZvxtEOfBDGbW.xml" },
-    { "name": "urpay", "platform": "tiktok",    "rss_url": "https://rss.app/feeds/bSvhhEdev3qgtp2Z.xml" },
-
-    { "name": "alinma pay", "platform": "instagram", "rss_url": "https://rss.app/feeds/GLy6tPVdUqQNbjeo.xml" },
-    { "name": "alinma pay", "platform": "facebook",  "rss_url": "https://rss.app/feeds/LxC6FNqeCiGO9mDB.xml" },
-    { "name": "alinma pay", "platform": "x",         "rss_url": "https://rss.app/feeds/Qji6gWs8zzpkCVL4.xml" },
-    { "name": "alinma pay", "platform": "tiktok",    "rss_url": "https://rss.app/feeds/lSjOg6bKDN1HJp7Q.xml" }
+    {
+      "name": "STC Bank",
+      "platform": "instagram",
+      "rss_url": "https://rss.app/r/feed/1sE2fMnpZVM9RLMg"
+    },
+    {
+      "name": "STC Bank",
+      "platform": "facebook",
+      "rss_url": "https://rss.app/feeds/BQFgXRdCvLC9OGuU.xml"
+    },
+    {
+      "name": "STC Bank",
+      "platform": "x",
+      "rss_url": "https://rss.app/feeds/LEIWnGXbUvfLCiHf.xml"
+    },
+    {
+      "name": "STC Bank",
+      "platform": "tiktok",
+      "rss_url": "https://rss.app/feeds/3yGbCJv2HxJJ2l2w.xml"
+    },
+    {
+      "name": "برق",
+      "platform": "instagram",
+      "rss_url": "https://rss.app/feeds/SJAWDCMM7zFIZbAM.xml"
+    },
+    {
+      "name": "برق",
+      "platform": "facebook",
+      "rss_url": "https://rss.app/feeds/X7l2ZkzXWCw7UOdf.xml"
+    },
+    {
+      "name": "برق",
+      "platform": "x",
+      "rss_url": "https://rss.app/feeds/8VN62tzPD3L0WA4x.xml"
+    },
+    {
+      "name": "برق",
+      "platform": "tiktok",
+      "rss_url": "https://rss.app/feeds/JOQgdBYtMeUAAkOz.xml"
+    },
+    {
+      "name": "موبايلي باي",
+      "platform": "instagram",
+      "rss_url": "https://rss.app/feeds/42ld972Y8MEm9lIg.xml"
+    },
+    {
+      "name": "موبايلي باي",
+      "platform": "facebook",
+      "rss_url": "https://rss.app/feeds/VgDZJtfNiTCPdbKl.xml"
+    },
+    {
+      "name": "موبايلي باي",
+      "platform": "x",
+      "rss_url": "https://rss.app/feeds/zuy6dVGDvDrj9awG.xml"
+    },
+    {
+      "name": "موبايلي باي",
+      "platform": "tiktok",
+      "rss_url": "https://rss.app/feeds/zZeZod7YDmn9rZKx.xml"
+    },
+    {
+      "name": "تيقمو",
+      "platform": "instagram",
+      "rss_url": "https://rss.app/feeds/W5yIZ4HQir0UpJXE.xml"
+    },
+    {
+      "name": "تيقمو",
+      "platform": "facebook",
+      "rss_url": "https://rss.app/feeds/96Wcmzj4v9vbSi5R.xml"
+    },
+    {
+      "name": "تيقمو",
+      "platform": "x",
+      "rss_url": "https://rss.app/feeds/HA0veIfJB6u2BeOq.xml"
+    },
+    {
+      "name": "تيقمو",
+      "platform": "tiktok",
+      "rss_url": "https://rss.app/feeds/h6bamo8PZDh2nw6U.xml"
+    },
+    {
+      "name": "اليوربي",
+      "platform": "instagram",
+      "rss_url": "https://rss.app/feeds/0uy4n6RFwRXbEbBc.xml"
+    },
+    {
+      "name": "اليوربي",
+      "platform": "facebook",
+      "rss_url": "https://rss.app/feeds/nS5l8YQ7cP9tPG9E.xml"
+    },
+    {
+      "name": "اليوربي",
+      "platform": "x",
+      "rss_url": "https://rss.app/feeds/n3UMZvxtEOfBDGbW.xml"
+    },
+    {
+      "name": "اليوربي",
+      "platform": "tiktok",
+      "rss_url": "https://rss.app/feeds/bSvhhEdev3qgtp2Z.xml"
+    },
+    {
+      "name": "الإنماء باي",
+      "platform": "instagram",
+      "rss_url": "https://rss.app/feeds/GLy6tPVdUqQNbjeo.xml"
+    },
+    {
+      "name": "الإنماء باي",
+      "platform": "facebook",
+      "rss_url": "https://rss.app/feeds/LxC6FNqeCiGO9mDB.xml"
+    },
+    {
+      "name": "الإنماء باي",
+      "platform": "x",
+      "rss_url": "https://rss.app/feeds/Qji6gWs8zzpkCVL4.xml"
+    },
+    {
+      "name": "الإنماء باي",
+      "platform": "tiktok",
+      "rss_url": "https://rss.app/feeds/lSjOg6bKDN1HJp7Q.xml"
+    },
+    {
+      "name": "D360 Bank",
+      "platform": "instagram",
+      "rss_url": "https://rss.app/feeds/xLlK1HFW79c0qN9W.xml"
+    },
+    {
+      "name": "D360 Bank",
+      "platform": "facebook",
+      "rss_url": "https://rss.app/feeds/TrhWUU6vpuBecNjy.xml"
+    },
+    {
+      "name": "D360 Bank",
+      "platform": "tiktok",
+      "rss_url": "https://rss.app/feeds/eoZ4LN950B6k2HPs.xml"
+    }
   ]
 }
