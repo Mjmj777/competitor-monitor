@@ -138,6 +138,15 @@ def check_social_feed(feed_cfg: dict) -> list[dict]:
         if not link:
             continue
         title = entry.get("title", "منشور جديد")
+
+        published = None
+        pub = entry.get("published_parsed") or entry.get("updated_parsed")
+        if pub:
+            try:
+                published = datetime(*pub[:6], tzinfo=timezone.utc).isoformat()
+            except (TypeError, ValueError):
+                published = None
+
         items.append({
             "id": item_id(link),
             "source_type": "social",
@@ -146,6 +155,7 @@ def check_social_feed(feed_cfg: dict) -> list[dict]:
             "title": title[:120],
             "snippet": "",  # لا نعرض محتوى للسوشيال ميديا، بس لينك
             "link": link,
+            "published": published,
         })
     return items
 
@@ -166,19 +176,28 @@ def main():
     for feed in config.get("social_feeds", []):
         all_items.extend(check_social_feed(feed))
 
-    # تحديث first_seen بالحالة: إذا عنصر جديد ما شفناه قبل، نسجل وقته الحين
+    # تحديث first_seen بالحالة: إذا عنصر جديد ما شفناه قبل، نسجل وقته الحين.
+    # أول تشغيلة (خط الأساس): كل الموجود حالياً يُعتبر "قديم" (baseline) ولا يظهر عليه "جديد".
     state_items = state.setdefault("items", {})
+    first_run = not state.get("initialized")
+    if first_run:
+        for entry in state_items.values():
+            entry["baseline"] = True
+
     output_items = []
 
     for item in all_items:
         iid = item["id"]
         if iid not in state_items:
-            state_items[iid] = {"first_seen": now_iso}
+            state_items[iid] = {"first_seen": now_iso, "baseline": first_run}
         item["first_seen"] = state_items[iid]["first_seen"]
+        item["baseline"] = bool(state_items[iid].get("baseline", False))
         output_items.append(item)
 
-    # ترتيب: الأحدث أولاً
-    output_items.sort(key=lambda x: x["first_seen"], reverse=True)
+    state["initialized"] = True
+
+    # ترتيب: الأحدث أولاً (تاريخ نشر المنشور إن وُجد، وإلا أول ظهور)
+    output_items.sort(key=lambda x: x.get("published") or x["first_seen"], reverse=True)
 
     data = {
         "generated_at": now_iso,
