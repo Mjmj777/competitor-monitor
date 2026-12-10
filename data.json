@@ -1,7 +1,379 @@
 {
-  "generated_at": "2026-12-09T11:42:59.003686+00:00",
+  "generated_at": "2026-12-10T02:46:53.151547+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "267689b7fa8c0232",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "موبايلي باي",
+      "title": "بدعم القيادة وتعاون الجميع أصبح وطننا نموذجاً عالمياً في مكافحة الفساد. #اليوم_الدولي_لمكافحة_الفساد_2026م",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dgvcl6olaTt",
+      "published": "2026-12-09T20:33:28+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "748819c048b5ff9d",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "أنا ذهب.. لكن لوني غير عن باقي الذهب من الخزامى أخذت لوني ومن تاريخ الوطن أخذت قيمتي 🇸🇦 مين أنا؟ 👀 شاركنا إجابتك في هاشت",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2130753519070093391",
+      "published": "2026-12-09T19:56:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "d92537f6f702e3f0",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "نعطيكم لغز #ربوعية؟ 👀",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2130744409260228625",
+      "published": "2026-12-09T19:20:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "48c201d8a0be0c29",
+      "source_type": "social",
+      "platform": "tiktok",
+      "competitor": "برق",
+      "title": ".. وش تبين أحلى من كذا؟ 👀💕 من بكرة الساعة 9 الصباح في المرفى، ببطاقة سمّي 🎀 @glosséa",
+      "snippet": "",
+      "link": "https://www.tiktok.com/@barq/video/7717380874517368085",
+      "published": "2026-12-09T18:59:21+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "db9e0dcfeab19ffc",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "برق",
+      "title": "قهوة وقلوسيا ببلاش.. وش تبين أحلى من كذا؟ 👀💕 من بكرة الساعة 9 الصباح في المرفئ، ببطاقة سمّي 🎀",
+      "snippet": "",
+      "link": "https://m.facebook.com/usebarq/posts/pfbid02iMUyASTZ3FSPvvxDacpS8ZQ7UH6bGYHtyT22VhNDC6s5Pyj1qaJnRyRhENioJssXl",
+      "published": "2026-12-09T18:53:27+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "aa92a1d0d71a9c8a",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "برق",
+      "title": "قهوة وقلوسيا ببلاش.. وش تبين أحلى من كذا؟ 👀💕 من بكرة الساعة 9 الصباح في المرفئ، ببطاقة سمّي 🎀",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DgvRHYSKYZc",
+      "published": "2026-12-09T18:53:23+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "288ccaf0e9c333f0",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "قهوة وقلوسيا ببلاش.. وش تبين أحلى من كذا؟ 👀💕 من بكرة الساعة 9 الصباح في المرفئ، ببطاقة سمّي 🎀",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2130737416831160361",
+      "published": "2026-12-09T18:52:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "79152bd386178c94",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "النزاهة مسؤوليتنا كلنا 🤝 #اليوم_الدولي_لمكافحة_الفساد_2026م",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2130728093090291732",
+      "published": "2026-12-09T18:15:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "cbd95c605da8afdb",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "الإبلاغ عن جرائم الفساد مسؤولية مشتركة تسهم في تعزيز النزاهة والشفافية وحماية المجتمع. #اليوم_الدولي_لمكافحة_الفساد",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2130726672034918831",
+      "published": "2026-12-09T18:10:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "63efeda604e0d759",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "معًا نعزز قيم النزاهة والشفافية ونحافظ على مكتسبات وطننا 🇸🇦 #اليوم_الدولي_لمكافحة_الفساد_2026",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2130720338149548387",
+      "published": "2026-12-09T17:44:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "0418d26cd82eb79b",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "🇸🇦🎶",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2130713040538501554",
+      "published": "2026-12-09T17:15:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "8f3717b05cfab9fc",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "اليوربي",
+      "title": "Your next transfer could win you SAR 1,000! 💸 Send money overseas with urpay to enter the daily draw 🔥",
+      "snippet": "",
+      "link": "https://m.facebook.com/urpay.sa/posts/pfbid0exaU11vxnFzJgYB7jP75PJBDZysAAsRp4L5Ei3BvqH1FzMjoi35jEnLDVip8PRbdl",
+      "published": "2026-12-09T17:02:36+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "ed079d7f3993fe28",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "حوالتك اليوم ممكن تربّحك ألف! 💸 حوّل دوليًا مع urpay وادخل السحب اليومي على ١٬٠٠٠ ريال 🔥",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DguxpFxRt5U",
+      "published": "2026-12-09T17:00:03+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "62943a1f1e46f99e",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "لوّت اللي يناسب جوّك من بطاقات الألعاب والقسائم في متجر urpay 📲💙",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dgp6o2bCAoV",
+      "published": "2026-12-09T17:00:01+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "07243048bb05e990",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "حوالتك اليوم ممكن تربّحك ألف! 💸 حوّل دوليًا مع urpay وادخل السحب اليومي على ١٬٠٠٠ ريال 🔥",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2130709062706925622",
+      "published": "2026-12-09T17:00:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "8127cc62d727b0cc",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "D360 Bank",
+      "title": "‏الذهب اللي بخاطرك يستاهل تدّخرين له 😍 ‏مع عرض سنابل الشهري، استفيدي من أرباح سنوية متوقعة تصل إلى %7 ✨",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DgvD2HBlg1D",
+      "published": "2026-12-09T16:57:13+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "841eff3089a10554",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "تيقمو",
+      "title": "معًا نحو مستقبل أكثر نزاهة! مكافحة الفساد مسؤولية مشتركة، تبدأ بالوعي وتعزّزها الممارسات المسؤولة. #اليوم_الدولي_لمكافحة",
+      "snippet": "",
+      "link": "https://x.com/tiqmo/status/2130694212970770619",
+      "published": "2026-12-09T16:01:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "239f48f9b248584a",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "الإنماء باي",
+      "title": "‎محتارة وش تهدينها؟ خلّي الاختيار لها 😍 ‎أرسلي لها مبلغ من محفظتك في #الإنماء_باي، وخليها تدلّع نفسها باللي تحب ‎#محفظت.",
+      "snippet": "",
+      "link": "https://m.facebook.com/AlinmaPaySA/posts/pfbid0c7fqxzHGwgcUw6teuWYtCUSXsrxk8ERyLZjePSHiEBJpdphdtcdagphQWKpoQiE3l",
+      "published": "2026-12-09T15:52:23+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "94a31ef0e15198b7",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "الإنماء باي",
+      "title": "‎محتارة وش تهدينها؟ خلّي الاختيار لها 😍 ‎أرسلي لها مبلغ من محفظتك في #الإنماء_باي، وخليها تدلّع نفسها باللي تحب ‎#محفظت.",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dgu8SE0l7OE",
+      "published": "2026-12-09T15:51:17+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "6a5b7c2ddfbfd0b6",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "الإنماء باي",
+      "title": "محتارة وش تهدينها؟ خلّي الاختيار لها 😍 أرسلي لها مبلغ من محفظتك في #الإنماء_باي، وخليها تدلّع نفسها باللي تحب #محفظتك_ال",
+      "snippet": "",
+      "link": "https://x.com/alinmapay/status/2130691878584549391",
+      "published": "2026-12-09T15:51:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "e43cadcdd5ae91f6",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "الإنماء باي",
+      "title": "الإبلاغ عن جرائم الفساد وممارسات مرتكبيها يسهم في كشف التجاوزات، والحد من انتشارها، وتعزيز مبادئ النزاهة والشفافية  #الي",
+      "snippet": "",
+      "link": "https://m.facebook.com/AlinmaPaySA/posts/pfbid0QqimAeZuhqL9aVNpJUD6FY6DHRNYnCQypbqjw5aHxM9Z8n1DR3tcLszQVAythSXRl",
+      "published": "2026-12-09T15:36:47+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "491d05f99c1dd578",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "الإنماء باي",
+      "title": "الإبلاغ عن جرائم الفساد وممارسات مرتكبيها يسهم في كشف التجاوزات، والحد من انتشارها، وتعزيز مبادئ النزاهة والشفافية #اليو",
+      "snippet": "",
+      "link": "https://x.com/alinmapay/status/2130687987918716942",
+      "published": "2026-12-09T15:36:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "3190636a31ff91ce",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "الإنماء باي",
+      "title": "الإبلاغ عن جرائم الفساد وممارسات مرتكبيها يسهم في كشف التجاوزات، والحد من انتشارها، وتعزيز مبادئ النزاهة والشفافية #اليو",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dgu6hvBlxDX",
+      "published": "2026-12-09T15:35:55+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "35bd48ba565cc5ed",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "وفّر باستخدام بطاقاتنا Visa في نون 🛍️ ‏خصم 20% ولأعضاء نون One خصم 30%",
+      "snippet": "",
+      "link": "https://m.facebook.com/stcbank/posts/pfbid02f5ZpTzyUbuj5vs8e4znMuShhNH2FMaRtxSFBUvdWvXwN5gxzPWduMWSwWzpAhd6Xl",
+      "published": "2026-12-09T15:34:14+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "5cdd72bdc8a4b428",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "كيف البرد معكم؟❄️",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2130673649837388062",
+      "published": "2026-12-09T14:39:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "447123f14a3ff131",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "وفّر باستخدام بطاقاتنا Visa في نون 🛍️ خصم 20% ولأعضاء نون One خصم 30%",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2130671313853223221",
+      "published": "2026-12-09T14:30:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "c646e2771e1c61ce",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "D360 Bank",
+      "title": "SAR 500 could be yours! 🥇 Hint: Visit the Offers page on our website to find the answer 👀 Winners will be chosen rando..",
+      "snippet": "",
+      "link": "https://m.facebook.com/permalink.php?id=100064630305788&story_fbid=pfbid02FQgjo2ZYEHz2G6gesUikRc2ihDTXSrABuNip5QyCSQV6DVjitkvRGLW5Ky1LLk1Kl",
+      "published": "2026-12-09T14:10:30+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "9aba6f6c809bde24",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "اطلب استرجاع حوالتك الخطأ من تطبيقنا 📲",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2130656214136594710",
+      "published": "2026-12-09T13:30:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "592bd4b5d27e1bd0",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "اليوربي",
+      "title": "From sending money abroad to getting the keys to a new car! 🚙   Congratulations to our JAECOO J5 winner in urpay’s Ever.",
+      "snippet": "",
+      "link": "https://www.facebook.com/reel/1879646983384203/",
+      "published": "2026-12-09T13:20:01+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "9a726e0255f072e9",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "من حوالة دولية إلى مفاتيح سيارة جديدة! 🚙 ألف مبروك لفائزنا بسيارة JAECOO J5 في حملة «الكل ربحان» مع urpay 🎉",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2130648673705169071",
+      "published": "2026-12-09T13:00:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "55d1de3728f365c5",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "الإنماء باي",
+      "title": "العرض بينتهي بكرة! استفدتوا منه؟ 🤩",
+      "snippet": "",
+      "link": "https://x.com/alinmapay/status/2130638683464479199",
+      "published": "2026-12-09T12:20:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
     {
       "id": "0a6088c3d1af70ae",
       "source_type": "website",
@@ -11,6 +383,30 @@
       "snippet": "Valid until 13 Dec 2026Up to 30% off at NoonEnjoy up to 30% on selected products at Noon using Visa Payments and Credit cards from STC Bank",
       "link": "https://stcbank.com.sa/en/web/guest/w/noon-december-offer",
       "first_seen": "2026-12-09T11:42:59.003686+00:00",
+      "baseline": false
+    },
+    {
+      "id": "1abf0a9555e8d699",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "D360 Bank",
+      "title": "Every bill brings you closer to a bigger chance! 🤳🏻🤩 Pay your bills through the D360 app and enter the draw for a cha...",
+      "snippet": "",
+      "link": "https://m.facebook.com/permalink.php?id=100064630305788&story_fbid=pfbid026eRTf3fXSKbe1poaCAEmLtdGqyFEEHLMBLNhRycHSZPqtgE2p54kf7LfeuB3o6skl",
+      "published": "2026-12-09T11:22:58+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
+      "baseline": false
+    },
+    {
+      "id": "8095116d0ab9667d",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "D360 Bank",
+      "title": "‏فاتورة ورا فاتورة فرصتك تكبر🤳🏻 ‏سدّد فواتيرك من تطبيقنا وادخل السحب على 1000 ريال 🤩",
+      "snippet": "",
+      "link": "https://m.facebook.com/permalink.php?id=100064630305788&story_fbid=pfbid02u7WV5FNfuKBzeHH6deXbkkYu8VbzUKB9ymEVD7zzsdWbLPLxvipm4wfV4XmkZwtBl",
+      "published": "2026-12-09T11:22:00+00:00",
+      "first_seen": "2026-12-10T02:46:53.151547+00:00",
       "baseline": false
     },
     {
@@ -5173,18 +5569,6 @@
       "baseline": true
     },
     {
-      "id": "427e173cf566a79d",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "خدمة \"Google Pay\" متاحة باستخدام بطاقاتنا 💳",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2126001429768736821",
-      "published": "2026-11-26T17:13:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "373219414338d35b",
       "source_type": "social",
       "platform": "instagram",
@@ -5341,18 +5725,6 @@
       "baseline": true
     },
     {
-      "id": "ff901ee67f5b37f7",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "رواتب عمالتك توصلهم من مساند في تطبيقنا 📲",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2125982918413893790",
-      "published": "2026-11-26T16:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "cae5745301d95774",
       "source_type": "social",
       "platform": "facebook",
@@ -5361,18 +5733,6 @@
       "snippet": "",
       "link": "https://www.facebook.com/reel/4569055489975614/",
       "published": "2026-11-26T14:21:46+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "e701bea23bc3e094",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "حوّل راتبك علينا وقدّم على تمويلك الشخصي بنسبة تنافسية من تطبيقنا 📲 العرض لفترة محدودة",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2125957685682000351",
-      "published": "2026-11-26T14:19:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -5553,30 +5913,6 @@
       "snippet": "",
       "link": "https://www.facebook.com/reel/1860657455074803/",
       "published": "2026-11-25T21:33:46+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "50ba21eb0a2df942",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "دبلناها💰 فايزين كل ساعة.. صاروا 48 فايز يوميًا بدال 24 فايز أودع في حساب مكسب وفالك المكسب",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2125688475181813879",
-      "published": "2026-11-25T20:30:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "0d1698b9c09e7cc6",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "خلكم قريبين 😉",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2125675253028495420",
-      "published": "2026-11-25T19:37:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -5881,18 +6217,6 @@
       "baseline": true
     },
     {
-      "id": "fc0f1a45e83de812",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "مين موجود في المسار الرياضي الحين؟ 💕",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2125308673966895241",
-      "published": "2026-11-24T19:20:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "5b0c91f7f650b091",
       "source_type": "social",
       "platform": "facebook",
@@ -5949,18 +6273,6 @@
       "snippet": "",
       "link": "https://x.com/urpay_sa/status/2125273242822676611",
       "published": "2026-11-24T17:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "bdbc671002c9ba4a",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "يا أهل الرياض، خلونا نشوفكم💕",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2125266366223507832",
-      "published": "2026-11-24T16:32:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -6025,18 +6337,6 @@
       "baseline": true
     },
     {
-      "id": "9e3e5ceaa85796b0",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "جاك برق العروض⚡️ تسوّقك من ترينديول عليه خصم مع فيزا برق💳",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2125233295872987174",
-      "published": "2026-11-24T14:21:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "b8147dad6db4b753",
       "source_type": "social",
       "platform": "facebook",
@@ -6093,18 +6393,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/stcbank/posts/pfbid0MWr3ZZdhjbHFJGDGh1QWJkLHmAxjbtSFJuHyFFpJoiMd2JDH4MJj8c7N3JPJKcefl",
       "published": "2026-11-23T20:00:03+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "3ff6f85f8858a187",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "تتوقعون وينّا؟ 👀",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2124946658958188739",
-      "published": "2026-11-23T19:22:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -8065,18 +8353,6 @@
       "baseline": true
     },
     {
-      "id": "6fafb9b07a83d547",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "سواقكم له سنين معكم يستاهل تفرّحونه ✈️ حوّل راتبه عبر خدمة مساند من محفظة urpay وقربة من فرصة ربح تذكرة سفر لعائلته",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2122011755958432242",
-      "published": "2026-11-15T17:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "0f530b56dfd60574",
       "source_type": "social",
       "platform": "facebook",
@@ -8293,18 +8569,6 @@
       "baseline": true
     },
     {
-      "id": "fe35f890bdeb96d5",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "شريحتك stc، زين أو موبايلي؟💙 اشحن رصيدك الحين من محفظة urpay وكمّل يومك وأنت متصل",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2121649362564440331",
-      "published": "2026-11-14T17:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "dfbedec4a2f9eeaf",
       "source_type": "social",
       "platform": "tiktok",
@@ -8509,18 +8773,6 @@
       "baseline": true
     },
     {
-      "id": "f117b10755f97646",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "قسم قطّة الكشته من تطبيقنا 📲",
-      "snippet": "",
-      "link": "https://m.facebook.com/stcbank/posts/pfbid02RDYg2QNPMsLdqEsNGg1u1Uvmjau7B5QPaaxXG8T3zmLCL9b6ACi1NFEUNCYtz7Rwl",
-      "published": "2026-11-13T17:00:09+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "d2e544eba39ce42b",
       "source_type": "social",
       "platform": "facebook",
@@ -8577,18 +8829,6 @@
       "snippet": "",
       "link": "https://x.com/tiqmo/status/2121196525678383469",
       "published": "2026-11-13T11:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "75fc4bc4395dc27d",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "هدايا مع مشترياتك من هواوي 🎁 منتجات مختارة من هواوي تجي معها هدية اكتشفها في متجر urpay",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2121181274823864666",
-      "published": "2026-11-13T10:00:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -10681,18 +10921,6 @@
       "baseline": true
     },
     {
-      "id": "7b9fb611851d631f",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "تيقمو",
-      "title": "2 مليون ريال مع جوائز أسبوعية!🎁 مع تكمو, كل ريال هو فرصتك للفوز بجوائز أسبوعية🔥 #ريالك_يفرق",
-      "snippet": "",
-      "link": "https://x.com/tiqmo/status/2116817676383428851",
-      "published": "2026-11-01T09:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "84255f07bb293eef",
       "source_type": "social",
       "platform": "instagram",
@@ -10737,18 +10965,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DfKpLrvjD2L",
       "published": "2026-10-31T17:00:01+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "01d97f12475eff44",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "برق",
-      "title": "يوم واحد للادخار.. وطول السنة لبرق⚡💵",
-      "snippet": "",
-      "link": "https://m.facebook.com/usebarq/posts/pfbid0MaSL8sVUyqxGPXH5s2xvQwYXkm2GUVoC3x73phUcGnd2ukPo4tA6UJSf1sxNwwYFl",
-      "published": "2026-10-31T15:40:02+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -10945,18 +11161,6 @@
       "baseline": true
     },
     {
-      "id": "d15812da7d241a82",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "الإنماء باي",
-      "title": "جهّزي حلى جَمعة الأهل من اختيارات الويكند 🧁 بخصم 10% من آني وداني، عند الدفع ببطاقات #الإنماء_باي #محفظتك_اليومية",
-      "snippet": "",
-      "link": "https://x.com/alinmapay/status/2116138245675159923",
-      "published": "2026-10-30T12:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "887a68a79a5031ec",
       "source_type": "social",
       "platform": "facebook",
@@ -11101,18 +11305,6 @@
       "baseline": true
     },
     {
-      "id": "d9cf5a300c385b20",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "الإنماء باي",
-      "title": "تأكد قبل تتمم طلبك ⚠️ لا تخلي السعر المغري يخدعك، وتحقق من موثوقية المتاجر الإلكترونية",
-      "snippet": "",
-      "link": "https://x.com/alinmapay/status/2115800837813322078",
-      "published": "2026-10-29T13:40:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "46cdd4d5519cac85",
       "source_type": "social",
       "platform": "instagram",
@@ -11233,18 +11425,6 @@
       "baseline": true
     },
     {
-      "id": "e25257eec26547e5",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "طلّع طاقتك في مكانها الصح مع نادي بي فت 💪🏻 واستفد من باقات الاشتراك عند الدفع ببطاقات urpay 💙💳 #الاسبوع_الازرق",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfDBtmYjPTP",
-      "published": "2026-10-28T18:00:04+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "8907bfb9d249d1f3",
       "source_type": "social",
       "platform": "instagram",
@@ -11269,30 +11449,6 @@
       "baseline": true
     },
     {
-      "id": "f442a413a5df6433",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "الإنماء باي",
-      "title": "كم أعلى مبلغ كاش باك فزت فيه من عجلة الحظ؟ 🎡👀 ادخل السحب على 1000 ريال ل5 فائزين، كل فائز له 200 ريال في المحفظة 🤩 - تاب",
-      "snippet": "",
-      "link": "https://x.com/alinmapay/status/2115491007957549113",
-      "published": "2026-10-28T17:08:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "4d48ec766d7277e4",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "ابدأ مشوارك الرياضي مع PureGym 🏋🏻 وبخصم 35% عند استخدام بطاقات urpay 💳💙 #الاسبوع_الازرق",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfCv_o2DKVX",
-      "published": "2026-10-28T17:00:02+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "9f2a1ea345d233a4",
       "source_type": "social",
       "platform": "tiktok",
@@ -11313,18 +11469,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/mobilypay/posts/pfbid03375maYpmJ1ddz1sLxEdJ86xaApPffBS4MmT6yFEqVMLkyrMEwCPcM7ebNUjdRuExl",
       "published": "2026-10-28T15:03:02+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "4f6206d60490cd30",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "موبايلي باي",
-      "title": "بيتك باقي له الأثاث ويكمل؟ ترى #له_تمويل يكمّله 😎 قدّم على تمويلك من خلال تطبيقنا بموافقة فورية و 2% كاش باك 🤳🏻",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfCklqVldUr",
-      "published": "2026-10-28T13:46:07+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -11953,30 +12097,6 @@
       "baseline": true
     },
     {
-      "id": "4e19bfbbb40081a3",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "برق",
-      "title": "كل حوالة خلّها على برق⚡",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DewuzpqD3Cy",
-      "published": "2026-10-21T15:29:05+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "e9f43087cab99b6b",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "الإنماء باي",
-      "title": "خطوة تفرق بصحتك ✨ استمتعي بخصومات على جلسات البيلاتس من ذا بيلاتس ستوديو عند الدفع ببطاقات #الإنماء_باي كاش باك #محفظتك_",
-      "snippet": "",
-      "link": "https://m.facebook.com/AlinmaPaySA/posts/pfbid0yAioFeBB7FxYsgr9qAJjs56LLJrE2iUvVPJtur9UrsJhiQjS6xDo7NdqqT61oo7sl",
-      "published": "2026-10-21T13:28:50+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "144c68f7d4cba6de",
       "source_type": "social",
       "platform": "instagram",
@@ -12009,18 +12129,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@d360bank/video/7699073270469135637",
       "published": "2026-10-21T10:56:30+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "cc6acd2d6cd27c43",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "الإنماء باي",
-      "title": "لأن صحتك تستاهل الأفضل 🥗 استمتع بخصومات على اشتراكات الوجبات الصحية من باقيت باستخدام بطاقات #الإنماء_باي كاش باك #محفظ.",
-      "snippet": "",
-      "link": "https://m.facebook.com/AlinmaPaySA/posts/pfbid01GASxzhd3fJh8eSABWEK8QiCogJoCPokkF8AYADqg6kYNfM2deSQphU8vg1zx2mRl",
-      "published": "2026-10-21T09:48:43+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -12193,18 +12301,6 @@
       "baseline": true
     },
     {
-      "id": "d2f499f577853148",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "الإنماء باي",
-      "title": "تعرّف على طريقة التحويل من محفظة الأبناء إلى محفظة الأهل خطوة بخطوة عبر ‫#الإنماء_باي‬ ✅",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DerpY2zNm-j",
-      "published": "2026-10-19T16:06:10+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "e56e0badf779bf57",
       "source_type": "social",
       "platform": "tiktok",
@@ -12213,18 +12309,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@barq/video/7698302136379067669",
       "published": "2026-10-19T09:04:09+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "7d492fd10a91a165",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "الإنماء باي",
-      "title": "من البداية إلى تفعيل المحفظة ✅ جمعنا لك خطوات التسجيل في محفظة الطالب لولي الأمر والطالب في فيديو واحد يوضح كل شيء بسهول",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DepRLq3tiFn",
-      "published": "2026-10-18T17:56:09+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -12345,18 +12429,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@stcbank_ksa/video/7696608562188946709",
       "published": "2026-10-14T19:32:11+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "9603a92ee127849e",
-      "source_type": "social",
-      "platform": "tiktok",
-      "competitor": "برق",
-      "title": "لا تشيلون هم تجميع القطة، مع برق  الموضوع أسهل! ⚡️ #barq",
-      "snippet": "",
-      "link": "https://www.tiktok.com/@barq/video/7696469501684059413",
-      "published": "2026-10-14T10:32:35+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -13021,18 +13093,6 @@
       "baseline": true
     },
     {
-      "id": "26e9cfdf42e1cae1",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "اليوربي",
-      "title": "صرف دو گاڑیاں باقی ہیں 😉 urpay کے ساتھ بین الاقوامی رقم منتقل کریں اور جیتیں، کیونکہ urpay کے ساتھ #سب_جیتنے_والے_ہیں،..",
-      "snippet": "",
-      "link": "https://www.facebook.com/reel/1633749771513820/",
-      "published": "2026-09-14T17:00:12+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "bf2c6ee9019a55a5",
       "source_type": "social",
       "platform": "tiktok",
@@ -13077,18 +13137,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@urpay.sa/video/7684695971971878152",
       "published": "2026-09-12T17:05:16+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "6c432be473761c6c",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "اليوربي",
-      "title": "فائدہ اٹھائیں 😉 urpay ایپ کے ذریعے کسی بھی سروس فراہم کنندہ سے بین الاقوامی رقم منتقل کریں، اور گاڑی جیتنے کا موقع پائی.",
-      "snippet": "",
-      "link": "https://m.facebook.com/urpay.sa/posts/pfbid0oS5k6PJ1wVvkFbRszcxogDqfmf2QUhDg7jZ4RB5Y3dY5sgNb35wEwfwQWRdbyAnJl",
-      "published": "2026-09-11T10:00:11+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
