@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-10T17:55:36.615581+00:00",
+  "generated_at": "2026-12-11T09:06:36.519610+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "a1296e11058a7028",
+      "source_type": "social",
+      "platform": "tiktok",
+      "competitor": "STC Bank",
+      "title": "خصم من #نون يصل إلى 30% باستخدام بطاقاتنا Visa  #tiktoklongs #عروض #ترند",
+      "snippet": "",
+      "link": "https://www.tiktok.com/@stcbank_ksa/video/7717783669515078913",
+      "published": "2026-12-10T21:02:33+00:00",
+      "first_seen": "2026-12-11T09:06:36.519610+00:00",
+      "baseline": false
+    },
+    {
+      "id": "1a4fae4ce331c213",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "تسوّق من \"فارفتش\" بخصم يصل إلى 500 ريال باستخدام بطاقاتنا Visa 🛍️",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2131109193046487263",
+      "published": "2026-12-10T19:30:00+00:00",
+      "first_seen": "2026-12-11T09:06:36.519610+00:00",
+      "baseline": false
+    },
     {
       "id": "f9229c4ed20267e9",
       "source_type": "website",
@@ -11,6 +35,42 @@
       "snippet": "مسابقة الحوالات الدولية - اربح 1,500 ريالحتى ديسمبر 31, 2026",
       "link": "https://www.alinmapay.com.sa/Offers/International-Transfer",
       "first_seen": "2026-12-10T17:55:36.615581+00:00",
+      "baseline": false
+    },
+    {
+      "id": "61a772d875a13381",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "برق",
+      "title": "‏خصم 15% في قلوسيا بكود barq وبطاقة سمّي✨",
+      "snippet": "",
+      "link": "https://m.facebook.com/usebarq/posts/pfbid02PeNX3y3xbdrC9QW25wpmQZxs9NrwnaV7nMT6ckjfyYx8nPxVQkLh4vr3grHwrgbwl",
+      "published": "2026-12-10T17:48:19+00:00",
+      "first_seen": "2026-12-11T09:06:36.519610+00:00",
+      "baseline": false
+    },
+    {
+      "id": "f5956acc95368f22",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "برق",
+      "title": "‏خصم 15% في قلوسيا بكود barq وبطاقة سمّي✨",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DgxuWewK4AF",
+      "published": "2026-12-10T17:48:14+00:00",
+      "first_seen": "2026-12-11T09:06:36.519610+00:00",
+      "baseline": false
+    },
+    {
+      "id": "300d7c331f905ba6",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "خصم 15% في قلوسيا بكود barq وبطاقة سمّي✨",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2131083233702121791",
+      "published": "2026-12-10T17:46:00+00:00",
+      "first_seen": "2026-12-11T09:06:36.519610+00:00",
       "baseline": false
     },
     {
@@ -35,6 +95,18 @@
       "link": "https://m.facebook.com/AlinmaPaySA/posts/pfbid02LFTyrZGJkLtWLSuiuaxk5SjdJPuRCczpzadSpEKp9whtKSxkRsPEiv2vSKdibcatl",
       "published": "2026-12-10T17:30:35+00:00",
       "first_seen": "2026-12-10T17:55:36.615581+00:00",
+      "baseline": false
+    },
+    {
+      "id": "a6152af9f363cb15",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "الإنماء باي",
+      "title": "هبّت النسايم.. وجابت الغنايم 🤩❄️ أكثر من 50 عرض جمعناها لك عشان تستمتع بأجواء الشتاء وتوفّر مع بطاقات #الإنماء_باي 💙 ت..",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DgxsbOamJoV",
+      "published": "2026-12-10T17:30:27+00:00",
+      "first_seen": "2026-12-11T09:06:36.519610+00:00",
       "baseline": false
     },
     {
@@ -5724,18 +5796,6 @@
       "baseline": true
     },
     {
-      "id": "60c5648c0f3ead90",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "تبرعك يوصل لهم من تطبيقنا 📲",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2126307555747959053",
-      "published": "2026-11-27T13:30:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "9258c1df6e12c215",
       "source_type": "social",
       "platform": "instagram",
@@ -6332,18 +6392,6 @@
       "snippet": "",
       "link": "https://x.com/barq/status/2125620629210575150",
       "published": "2026-11-25T16:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "853ede6663ec17f7",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "اليوووم.. ركّزوا على إشعارات تطبيق برق⚡️",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2125614614549516685",
-      "published": "2026-11-25T15:36:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -10836,18 +10884,6 @@
       "baseline": true
     },
     {
-      "id": "3cdff69c7ef0d11c",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "برق",
-      "title": "Want 15% cashback? Pay with your barq Visa card⚡",
-      "snippet": "",
-      "link": "https://m.facebook.com/usebarq/posts/pfbid02JbLfE8Fqbx77Mks8bPid2h3YvBRXg4SVwiiUQS59U2sAiUF1g7PwyxhmZ2mNJEJUl",
-      "published": "2026-11-03T13:01:05+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "692d7d2cbcac9d65",
       "source_type": "social",
       "platform": "instagram",
@@ -12096,18 +12132,6 @@
       "baseline": true
     },
     {
-      "id": "2159a377bf5cebc2",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "برق",
-      "title": "ميك اب أو سكن كير💅🏻 كل الي بخاطرك بخصم 20% من دار الأميرات..🪞",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DezPCbwFIbO",
-      "published": "2026-10-22T14:49:11+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "4a94e04cc820aeb3",
       "source_type": "social",
       "platform": "tiktok",
@@ -12176,18 +12200,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/urpay.sa/posts/pfbid0BYLo8bSQrhSrLVv3jM5RbqsQM7ragWuRy22WCPGbR6ube7JUS8w9hMi4JDGgXSDbl",
       "published": "2026-10-21T16:00:01+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "144c68f7d4cba6de",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "الإنماء باي",
-      "title": "خطوة تفرق بصحتك ✨ استمتعي بخصومات على جلسات البيلاتس من ذا بيلاتس ستوديو عند الدفع ببطاقات #الإنماء_باي كاش باك #محفظتك_",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/Dewg3LQF0wJ",
-      "published": "2026-10-21T13:27:21+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -13184,18 +13196,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@urpay.sa/video/7684695971971878152",
       "published": "2026-09-12T17:05:16+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "95c7fc8c6ac206bf",
-      "source_type": "social",
-      "platform": "tiktok",
-      "competitor": "STC Bank",
-      "title": "حساب مكسب كل ساعة يسحب  #STCBank #fyp #ترند  #اكسبلور",
-      "snippet": "",
-      "link": "https://www.tiktok.com/@stcbank_ksa/video/7684013235732843797",
-      "published": "2026-09-10T20:55:54+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
