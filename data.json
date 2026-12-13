@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-12T17:23:22.677070+00:00",
+  "generated_at": "2026-12-13T07:04:50.766118+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "73e9ae471dc9952b",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "كم ودّك يكون مكسبك من حساب مكسب؟ 👀💰",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2131844235028488475",
+      "published": "2026-12-12T20:10:00+00:00",
+      "first_seen": "2026-12-13T07:04:50.766118+00:00",
+      "baseline": false
+    },
+    {
+      "id": "e5f699077abcfe5e",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "اليوربي",
+      "title": "He sent money abroad and won SAR 1,000! 🎉 Congrats, Hashem! There are 20 more winners to go. Send money abroad with urp.",
+      "snippet": "",
+      "link": "https://m.facebook.com/urpay.sa/posts/pfbid02D8mAYP3HxUvLxjySpuwQ7sgQF8MWm5cWZS1ebjz9jjK5XWmYfpQ6Jtzz5ijPav4Hl",
+      "published": "2026-12-12T18:09:09+00:00",
+      "first_seen": "2026-12-13T07:04:50.766118+00:00",
+      "baseline": false
+    },
+    {
+      "id": "54b4c0d0618f3d89",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "أرسل حوالة لأهله، وفاز بألف ريال 🎉 مبروك يا هاشم! وباقي ٢٠ فايز في كل يوم رابح حوّل دوليًا مع urpay وادخل السحب اليومي .",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dg26X9zROMk",
+      "published": "2026-12-12T18:08:31+00:00",
+      "first_seen": "2026-12-13T07:04:50.766118+00:00",
+      "baseline": false
+    },
+    {
+      "id": "af9a1cd921b079b3",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "أرسل حوالة لأهله، وفاز بألف ريال 🎉 مبروك يا هاشم! وباقي ٢٠ فايز في «كل يوم رابح». حوّل دوليًا مع urpay وادخل السحب اليوم",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2131813042325447092",
+      "published": "2026-12-12T18:06:00+00:00",
+      "first_seen": "2026-12-13T07:04:50.766118+00:00",
+      "baseline": false
+    },
+    {
+      "id": "6661fe4f882cd60f",
+      "source_type": "social",
+      "platform": "tiktok",
+      "competitor": "موبايلي باي",
+      "title": "قررنا نلّعب موظفينا ونغيّر جوهم بالمكتب 👀 مين تحسون أحسن موظف لعب معنا؟ 💚🩵 #مكتب #لعبة #قيمنق",
+      "snippet": "",
+      "link": "https://www.tiktok.com/@mobilypay/video/7718477166177963272",
+      "published": "2026-12-12T17:53:36+00:00",
+      "first_seen": "2026-12-13T07:04:50.766118+00:00",
+      "baseline": false
+    },
     {
       "id": "c09a82acebffffdc",
       "source_type": "website",
@@ -11,6 +71,30 @@
       "snippet": "نون مينتسحتى ديسمبر 17, 2026",
       "link": "https://www.alinmapay.com.sa/Offers/NoonMinutes-Offer-Dec2026",
       "first_seen": "2026-12-12T17:23:22.677070+00:00",
+      "baseline": false
+    },
+    {
+      "id": "6455173e5361d12f",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "D360 Bank",
+      "title": "راتبك يستاهل مزايا أكثر ☝🏼 حوّل راتبك لبنك D360 ولا تفوتك المزايا 🧡",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dg2zPe_xHvo",
+      "published": "2026-12-12T17:06:26+00:00",
+      "first_seen": "2026-12-13T07:04:50.766118+00:00",
+      "baseline": false
+    },
+    {
+      "id": "dff083a1db84186e",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "كم بيرجع لك هالمرّة؟ 👀💸 ادفع ببطاقتك من urpay وجرّب حظك في لعبة الكاش باك! 🎮💙",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DgwacTrRuo3",
+      "published": "2026-12-12T17:00:04+00:00",
+      "first_seen": "2026-12-13T07:04:50.766118+00:00",
       "baseline": false
     },
     {
@@ -2151,28 +2235,6 @@
       "title": "استكشف العرض",
       "snippet": "استكشف العرض",
       "link": "https://www.tiqmo.com/offers/52",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "c5a818c074da3de3",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "اليوربي",
-      "title": "Offers",
-      "snippet": "Offers",
-      "link": "https://www.urpay.com.sa/en/all-offers",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "e52bb867d5f740d3",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "اليوربي",
-      "title": "Offers",
-      "snippet": "Offers",
-      "link": "https://www.urpay.com.sa/all-offers",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -5963,18 +6025,6 @@
       "baseline": true
     },
     {
-      "id": "8a5bf3a115dae5f4",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "حوالتك من السعودية لمصر بدون رسوم تحويل 🇪🇬",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2126745442247655719",
-      "published": "2026-11-28T18:30:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "b347f6a0421c1975",
       "source_type": "social",
       "platform": "x",
@@ -7951,18 +8001,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/Df9ZANiDC6N",
       "published": "2026-11-20T10:00:02+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "738b30527f65868d",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "مواقف تحمد الله إن محفظة urpay معك 😎",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2123718003380650002",
-      "published": "2026-11-20T10:00:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -11711,30 +11749,6 @@
       "baseline": true
     },
     {
-      "id": "1051eefad6dddac7",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "لا تشيل هم الغسيل، كمّل شغلك وسويتر يتكفّل بالباقي 🚙🧽 اطلب غسيل سيارتك بخصم 50% عند استخدام بطاقة urpay 💳💙 #الاسبوع_...",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfFEK27jFGH",
-      "published": "2026-10-29T13:00:03+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "3bdb3e683d6f5dba",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "خيارات رياضية كثيرة من New Balance 👟 وبخصم 20% عند استخدام بطاقات urpay 💳💙 #الأسبوع_الأزرق",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfE9T2pDFND",
-      "published": "2026-10-29T12:00:02+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "1e5a6e3f73658772",
       "source_type": "social",
       "platform": "tiktok",
@@ -12331,18 +12345,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@d360bank/video/7699073270469135637",
       "published": "2026-10-21T10:56:30+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "b35279509c8e999f",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "اليوربي",
-      "title": "مبروك يا عدنان! 🚗🎉 عدنان فاز بالسيارة الثانية! 🔥 باقي الأخيرة.. حوّل دولي الحين ويمكن تكون من نصيبك! 👀🏆",
-      "snippet": "",
-      "link": "https://www.facebook.com/reel/1736895951333824/",
-      "published": "2026-10-20T17:30:01+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -15775,18 +15777,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@alinmapay/video/7247873323063938322",
       "published": "2023-06-23T13:30:15+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "7b6f8e158cb426c4",
-      "source_type": "social",
-      "platform": "tiktok",
-      "competitor": "موبايلي باي",
-      "title": "السفرة مالها طعم بدون كاش باك 😎🏖️ لاتفوتك الـ 3% كاش باك بدون حد أعلى على حجوزات الطيران والفنادق مع بطاقات #MobilyPay",
-      "snippet": "",
-      "link": "https://www.tiktok.com/@mobilypay/video/7241604763681312002",
-      "published": "2023-06-06T16:05:03+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
