@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-13T22:58:06.433252+00:00",
+  "generated_at": "2026-12-14T10:39:11.041119+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "208e2f8e47b8ddb5",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "خصم 15% في جونايدين بفيزا برق ⚡️",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2132419934672335095",
+      "published": "2026-12-14T10:18:00+00:00",
+      "first_seen": "2026-12-14T10:39:11.041119+00:00",
+      "baseline": false
+    },
+    {
+      "id": "69b33622cba9573c",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "الف مبرووووك 50 فائز زياده..👀 @talaldx7 @mkhuytrq @jmog33 @wnaeesa88331 @khdoomohamd @Samir420SM @yutrewqpp @Fat00ma_159",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2132419227130700160",
+      "published": "2026-12-14T10:15:00+00:00",
+      "first_seen": "2026-12-14T10:39:11.041119+00:00",
+      "baseline": false
+    },
+    {
+      "id": "12905315dcd91839",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "كل قروب فيه واحد يعرف بالأجهزة أكثر من موظف المحل 😎 وعندنا في متجر urpay أجهزة تستاهل تدخل ضمن الترشيحات",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2132415302864687124",
+      "published": "2026-12-14T10:00:00+00:00",
+      "first_seen": "2026-12-14T10:39:11.041119+00:00",
+      "baseline": false
+    },
+    {
+      "id": "cd798aa487ae82c0",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "D360 Bank",
+      "title": "‏كل هالمزايا عندك، ليه تفوّتينها ؟ 😎 ‏حوّلي راتبك لبنك D360 واكتشفي الفرق 🧡",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dg69etCBPfR",
+      "published": "2026-12-14T07:52:41+00:00",
+      "first_seen": "2026-12-14T10:39:11.041119+00:00",
+      "baseline": false
+    },
     {
       "id": "0529c19be3b5ebf0",
       "source_type": "social",
@@ -6435,18 +6483,6 @@
       "baseline": true
     },
     {
-      "id": "b9243c7ff5928390",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "ابشرك الايفون الثاني من نصيبك..👀",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2126318468098380113",
-      "published": "2026-11-27T14:13:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "05449f35ff110e69",
       "source_type": "social",
       "platform": "facebook",
@@ -6587,18 +6623,6 @@
       "snippet": "",
       "link": "https://x.com/urpay_sa/status/2126164114930348513",
       "published": "2026-11-27T04:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "7f3948129b3a80f9",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "ابشرر جاك الايفون الاول وباقي ثنين..📱",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2126021089121931486",
-      "published": "2026-11-26T18:31:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -7187,18 +7211,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DgIcTRiFdtK",
       "published": "2026-11-24T17:00:33+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "eb09ff54484b85b9",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "أنجز تحويلاتك الدولية من محفظة urpay وكمّل يومك 📲",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2125273242822676611",
-      "published": "2026-11-24T17:00:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
