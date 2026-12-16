@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-16T03:39:53.164268+00:00",
+  "generated_at": "2026-12-16T14:55:33.242885+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "191576328561a25c",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "جبال الألب أو أجا وسلمى.. حسابك واحد بـ0% رسوم على مشترياتك الدولية 💳",
+      "snippet": "",
+      "link": "https://www.facebook.com/reel/1429342112607519/",
+      "published": "2026-12-16T13:50:44+00:00",
+      "first_seen": "2026-12-16T14:55:33.242885+00:00",
+      "baseline": false
+    },
+    {
+      "id": "a763c051fba87f71",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "عندي سؤال🙋‍♂️",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2133194637405827189",
+      "published": "2026-12-16T13:36:00+00:00",
+      "first_seen": "2026-12-16T14:55:33.242885+00:00",
+      "baseline": false
+    },
+    {
+      "id": "3f667e4af9cee458",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "جبال الألب أو أجا وسلمى.. حسابك واحد بـ0% رسوم على مشترياتك الدولية 💳",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2133192922715885683",
+      "published": "2026-12-16T13:30:00+00:00",
+      "first_seen": "2026-12-16T14:55:33.242885+00:00",
+      "baseline": false
+    },
+    {
+      "id": "6ff9f66fe766b3a5",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "جهّز شريحة سفرك الإلكترونية من محفظة urpay 💙",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dg4mfpkxF_L",
+      "published": "2026-12-16T10:00:03+00:00",
+      "first_seen": "2026-12-16T14:55:33.242885+00:00",
+      "baseline": false
+    },
+    {
+      "id": "fd7f609abd3d3d04",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "جهّز شريحة سفرك الإلكترونية من محفظة urpay 💙",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2133140085961105795",
+      "published": "2026-12-16T10:00:00+00:00",
+      "first_seen": "2026-12-16T14:55:33.242885+00:00",
+      "baseline": false
+    },
     {
       "id": "5f7f82ff97b1e4ad",
       "source_type": "social",
@@ -958,18 +1018,6 @@
       "snippet": "",
       "link": "https://x.com/urpay_sa/status/2132158612881449418",
       "published": "2026-12-13T17:00:00+00:00",
-      "first_seen": "2026-12-13T22:58:06.433252+00:00",
-      "baseline": false
-    },
-    {
-      "id": "5524fe027356632a",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "موبايلي باي",
-      "title": "محتاج تمويل سريع؟ ترانا #فزيعة 💚🩵 نفزع لك بتمويل بموافقة فورية وعليه 5% كاش باك! 😎 قدّم على تمويلك الآن!",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/Dg5RdQeIQ5-",
-      "published": "2026-12-13T16:08:34+00:00",
       "first_seen": "2026-12-13T22:58:06.433252+00:00",
       "baseline": false
     },
@@ -6098,18 +6146,6 @@
       "baseline": true
     },
     {
-      "id": "0897072b669bb797",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "استخدم بطاقاتنا ولك الاثنين.. خصم وكاش باك على طلباتك من تطبيق طابور 🍳",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2127833753926152420",
-      "published": "2026-12-01T18:34:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "f4aad561c563d8ec",
       "source_type": "social",
       "platform": "x",
@@ -6334,18 +6370,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@stcbank_ksa/video/7714101168351333653",
       "published": "2026-11-30T22:52:33+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "a4208873bc8c84ce",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "حابين نعطيك شي بسيط 😌 خمس ليالي سكن في لندن 🇬🇧🏨",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2127510659109994590",
-      "published": "2026-11-30T21:10:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -7402,18 +7426,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DgMknrAjPDt",
       "published": "2026-11-26T07:30:02+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "46f1fdd06548e42e",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "جدولك فيه سفر، ترى عندنا لك خبر حلو ✈️ خصم 10% على الشحن الدولي عبر urpay",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2125854570790236345",
-      "published": "2026-11-26T07:30:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -9250,18 +9262,6 @@
       "snippet": "",
       "link": "https://www.facebook.com/reel/1511167154161637/",
       "published": "2026-11-17T18:27:39+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "60b312ee19826c43",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "حوالتك لمصر من تطبيقنا توصلهم بكل سهولة وبدون رسوم تحويل 🇪🇬",
-      "snippet": "",
-      "link": "https://www.facebook.com/reel/30360405373549313/",
-      "published": "2026-11-17T18:04:24+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -11630,18 +11630,6 @@
       "baseline": true
     },
     {
-      "id": "07c217fc3975679d",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "بس urpay يعرف كيف يسهّل عليك تسديدها 😎",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfPeJ4-DIc8",
-      "published": "2026-11-02T14:00:04+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "59de8b2214024d2d",
       "source_type": "social",
       "platform": "tiktok",
@@ -11818,6 +11806,18 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@d360bank/video/7702547567938227457",
       "published": "2026-10-30T19:38:38+00:00",
+      "first_seen": "2026-12-08T13:19:53.759916+00:00",
+      "baseline": true
+    },
+    {
+      "id": "4de8091d1bb1b2fe",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "موبايلي باي",
+      "title": "سجنيتشر تعطيك أكثر 😉 تسوّق أونلاين بدون رسوم وبكاش باك يصل إلى 2% 🛍️ أصدرها بثواني 🤳🏻",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DfIEY_BiuDn",
+      "published": "2026-10-30T17:00:14+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
