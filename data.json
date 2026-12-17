@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-17T20:38:54.928896+00:00",
+  "generated_at": "2026-12-17T23:54:51.368996+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "84f44e55f640622b",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "خصم 15% ينتظرك في فور توينز مع بطاقاتنا 💳",
+      "snippet": "",
+      "link": "https://m.facebook.com/stcbank/posts/pfbid0k2o34bDv3X3obc7GoDbGWDptrh1BpattMetRSkvvemxHKBGMp5R8jXRfxu2uMXMBl",
+      "published": "2026-12-17T20:44:36+00:00",
+      "first_seen": "2026-12-17T23:54:51.368996+00:00",
+      "baseline": false
+    },
+    {
+      "id": "a50c5cb200387942",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "هلا وسهلا🤍 خدمة التحويل المحلي عليها تحديثات بسيطة حاليًا، وقاعدين نشتغل على رجوعها لكم بأقرب وقت⚡️",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2133660838448029978",
+      "published": "2026-12-17T20:29:00+00:00",
+      "first_seen": "2026-12-17T23:54:51.368996+00:00",
+      "baseline": false
+    },
     {
       "id": "85b7702051be5c9e",
       "source_type": "social",
@@ -6302,18 +6326,6 @@
       "baseline": true
     },
     {
-      "id": "b78e1a19bb1a6f7c",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "RT by @barq: وصلت فديته 💕💕🫶🏻",
-      "snippet": "",
-      "link": "https://x.com/DtOhoud/status/2128085092052746304",
-      "published": "2026-12-02T11:13:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "fd267662b9a49704",
       "source_type": "social",
       "platform": "facebook",
@@ -9142,18 +9154,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/urpay.sa/posts/pfbid0fb3SYGXJpqRJSkEPFJSGn4HjzGXfbHXrjMgeWaZDu5EZrx7VYaGbUHWXCcf5geCBl",
       "published": "2026-11-19T10:00:06+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "274c15638a24db20",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "خصم إضافي 15% من \"الصندوق الأسود\" باستخدام بطاقاتنا 💳",
-      "snippet": "",
-      "link": "https://m.facebook.com/stcbank/posts/pfbid0yhKG6rXhGsriP54z6f4sZW7C4W6JG33xto91PLQZQ6vRdybKyAY33TMhgKjkbVQZl",
-      "published": "2026-11-18T17:14:23+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
