@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-18T04:53:56.157919+00:00",
+  "generated_at": "2026-12-18T11:04:48.311755+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "c14d75604979253a",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "الاستراحة تجمعكم ومصاريفها تتوزع بينكم 😎 اجمع المبلغ من أخوياك عبر urpay 📲💙",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dg4nIR_ReMA",
+      "published": "2026-12-18T10:00:03+00:00",
+      "first_seen": "2026-12-18T11:04:48.311755+00:00",
+      "baseline": false
+    },
+    {
+      "id": "36bf6c4f6d10fee2",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "الاستراحة تجمعكم ومصاريفها تتوزع بينكم 😎 اجمع المبلغ من أخوياك عبر urpay",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2133864863814308163",
+      "published": "2026-12-18T10:00:00+00:00",
+      "first_seen": "2026-12-18T11:04:48.311755+00:00",
+      "baseline": false
+    },
+    {
+      "id": "ca51a16cf92fa00f",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "نبشركم.. 🤍 خلصت التحديثات ورجعت خدمة التحويل المحلي، وجميع خدماتنا متاحة لكم كالمعتاد ⚡️",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2133841773621301498",
+      "published": "2026-12-18T08:28:00+00:00",
+      "first_seen": "2026-12-18T11:04:48.311755+00:00",
+      "baseline": false
+    },
     {
       "id": "84f44e55f640622b",
       "source_type": "social",
@@ -6194,18 +6230,6 @@
       "baseline": true
     },
     {
-      "id": "26cffce1ff9b6711",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "تدري عندك مهمه..👀 مين يعرفها؟",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2128134987232735722",
-      "published": "2026-12-02T14:31:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "0ca517d06726cf54",
       "source_type": "social",
       "platform": "instagram",
@@ -7294,18 +7318,6 @@
       "snippet": "",
       "link": "https://x.com/tiqmo/status/2126270007751663918",
       "published": "2026-11-27T11:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "7eabb5a73230be96",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "وش أكثر بلد تحوّل له دولياً؟ 🌏",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2126164114930348513",
-      "published": "2026-11-27T04:00:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -11002,18 +11014,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DfXhRWRl4SF",
       "published": "2026-11-05T17:01:19+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "573fd0a50ff68c5a",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "وسط زحمة الرياض.. لقينا واحتنا جولة مختلفة مع جو حطاب في واحات الرياض - واحة الغذاء! 🎥 #team_urpay",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfXhOmPAhFd",
-      "published": "2026-11-05T17:00:05+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
