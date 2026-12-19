@@ -1,7 +1,115 @@
 {
-  "generated_at": "2026-12-19T06:02:02.826813+00:00",
+  "generated_at": "2026-12-19T12:33:14.092592+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "c1b8d30d39fedf6e",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "حتى في الويكند حوالتك الدولية توصل من تطبيقنا 🌍",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2134252990513193000",
+      "published": "2026-12-19T11:42:00+00:00",
+      "first_seen": "2026-12-19T12:33:14.092592+00:00",
+      "baseline": false
+    },
+    {
+      "id": "81a282c41aef9850",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "حتى في الويكند حوالتك الدولية توصل من تطبيقنا 🌍",
+      "snippet": "",
+      "link": "https://m.facebook.com/stcbank/posts/pfbid0thALqLHQDxjYAbSrxnwCQN5cwnXPqwgah7oQn6CWLihkxYAgBL1aXzzw81vggdmil",
+      "published": "2026-12-19T11:39:07+00:00",
+      "first_seen": "2026-12-19T12:33:14.092592+00:00",
+      "baseline": false
+    },
+    {
+      "id": "62add0058b654422",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "حوالتك لمصر من تطبيقنا بدون رسوم تحويل 🇪🇬",
+      "snippet": "",
+      "link": "https://m.facebook.com/stcbank/posts/pfbid02EDZX8o8WVA1QSZ3z1YCrCgD2a7UZmr3aNNYwzCv1gnsYz1Wmj7VKKHqJPBvxPZsCl",
+      "published": "2026-12-19T11:30:37+00:00",
+      "first_seen": "2026-12-19T12:33:14.092592+00:00",
+      "baseline": false
+    },
+    {
+      "id": "99aace28ed009564",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "आपका भारत में पैसा भेजना हमारे ऐप से बेहद आसान है और बिना किसी ट्रांसफर शुल्क के 🇮🇳",
+      "snippet": "",
+      "link": "https://m.facebook.com/stcbank/posts/pfbid0z6A7xBMUvo1qUVe2Rc3aMx2oe2HEbXXeMzya43S7PjgbJZkc2MeZLx2juAGUqXX6l",
+      "published": "2026-12-19T11:17:58+00:00",
+      "first_seen": "2026-12-19T12:33:14.092592+00:00",
+      "baseline": false
+    },
+    {
+      "id": "c6de030ddfbabc8d",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "ہماری ایپ سے پاکستان رقم بھیجنا اب بہت آسان ہے، وہ بھی بغیر کسی ٹرانسفر فیس کے 🇵🇰",
+      "snippet": "",
+      "link": "https://m.facebook.com/stcbank/posts/pfbid02EZ7Lf5EAfbCE6nUXHRCcKAZAhG5HKm4qvMTP4TRG46yKXLVBvvuN8yWydApaGrzpl",
+      "published": "2026-12-19T11:17:00+00:00",
+      "first_seen": "2026-12-19T12:33:14.092592+00:00",
+      "baseline": false
+    },
+    {
+      "id": "e2b1a42a0ee21a40",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "برق",
+      "title": "No fees. Just chances to win 🏆⚡️",
+      "snippet": "",
+      "link": "https://m.facebook.com/usebarq/posts/pfbid0GCEUYpW2i3ZvJsBhhQCq1o4qHEzyzATFZy7MAyAPhLcs5Zh2Aoz765mL7Q2uiQdEl",
+      "published": "2026-12-19T11:10:47+00:00",
+      "first_seen": "2026-12-19T12:33:14.092592+00:00",
+      "baseline": false
+    },
+    {
+      "id": "b96a45016b6e35d1",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "شف بطاقاتنا واحكم بنفسك 💳💙",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dg_11amxKU2",
+      "published": "2026-12-19T10:09:05+00:00",
+      "first_seen": "2026-12-19T12:33:14.092592+00:00",
+      "baseline": false
+    },
+    {
+      "id": "5bf7eb8f2b194b2a",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "شف بطاقاتنا واحكم بنفسك 💙",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2134227241907491174",
+      "published": "2026-12-19T10:00:00+00:00",
+      "first_seen": "2026-12-19T12:33:14.092592+00:00",
+      "baseline": false
+    },
+    {
+      "id": "7928e108f05834fe",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "حساب الأبناء في برق يعلّمه، وأنت تتابع ⚡️",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2134222708070064304",
+      "published": "2026-12-19T09:42:00+00:00",
+      "first_seen": "2026-12-19T12:33:14.092592+00:00",
+      "baseline": false
+    },
     {
       "id": "8be5c14f69b86b02",
       "source_type": "social",
@@ -5726,18 +5834,6 @@
       "baseline": true
     },
     {
-      "id": "747a26a8e76dcec6",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "المليون أقرب مما تتخيّل 💰 مع حساب مكسب كل ساعة لك فرصة للفوز.. افتح حسابك وفالك المكسب",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2128927318206808222",
-      "published": "2026-12-04T19:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "b8ef6e0f171ce677",
       "source_type": "social",
       "platform": "facebook",
@@ -6334,18 +6430,6 @@
       "snippet": "",
       "link": "https://www.facebook.com/reel/3001753243511944/",
       "published": "2026-12-03T13:16:33+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "08b5e83493c7dd98",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "RT by @barq: بمبادرة من سمو #ولي_العهد رئيس #مجلس_الوزراء حفظه الله.. #البنك_المركزي_السعودي \"ساما\" يسكّ أول جنيه عربي س",
-      "snippet": "",
-      "link": "https://x.com/SAMA_GOV/status/2128466121787396475",
-      "published": "2026-12-03T12:27:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -7378,18 +7462,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/stcbank/posts/pfbid02TFB4aUELNHQmypBPubTaY1x6UV8UDxVnMhFJ1wzDNos4HEGpCBE1Rpe1vTwA9mfSl",
       "published": "2026-11-28T14:00:06+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "3124db768a311e18",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "وش أكثر فاتورة تنسى موعد سدادها؟ 👀 1- إيجار 🏠 2- الكهرباء 💡 3- الإنترنت 🌐 4- كلهم 💸",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2126541599345611173",
-      "published": "2026-11-28T05:00:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -8630,18 +8702,6 @@
       "baseline": true
     },
     {
-      "id": "0a4ce5e1dd70d066",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "اختر باقات سوا اللي تناسبك واشحنها من تطبيقنا 📲",
-      "snippet": "",
-      "link": "https://m.facebook.com/stcbank/posts/pfbid0q1Coh5NPAJrG7AvjzeNTpgAv2tS5DUAta6FnRhB3GFEZp1YdCPvuE92o1Dkom84El",
-      "published": "2026-11-22T13:22:36+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "e2b41b999429ed2f",
       "source_type": "social",
       "platform": "tiktok",
@@ -8678,18 +8738,6 @@
       "baseline": true
     },
     {
-      "id": "9d2bb7cee9d679dd",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "سدد فواتيرك بكل سهولة من تطبيقنا 📱",
-      "snippet": "",
-      "link": "https://m.facebook.com/stcbank/posts/pfbid02h6C8rogMx9unf5SYAw6D5raLz5feZyTMQ1LyLymFDJ2SNs3Y7VXH5sKrdrYdDwQyl",
-      "published": "2026-11-21T18:22:57+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "88512ff189e0951d",
       "source_type": "social",
       "platform": "facebook",
@@ -8698,18 +8746,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/urpay.sa/posts/pfbid031WV824rfRVE7iBi5BPibbfjqhzeVunxDTooWqqGzD6gMrQ9La2CxuifCu94auG4xl",
       "published": "2026-11-21T17:00:33+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "151ad00f96c3abeb",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "المليون في حساب مكسب .. افتح حسابك و فالك المكسب 💰",
-      "snippet": "",
-      "link": "https://www.facebook.com/reel/2304484240407236/",
-      "published": "2026-11-21T16:00:14+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -8782,18 +8818,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DgAZWNWkVmb",
       "published": "2026-11-21T14:00:56+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "c3f5c47fda4e86de",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "تحويلك الدولي لمصر بدون رسوم تحويل 🇪🇬",
-      "snippet": "",
-      "link": "https://m.facebook.com/stcbank/posts/pfbid0LR4q8jb7tW1w6PyZ2pPZQEhDpiVaQpb1cVmNqU9E15juMwULg6kqU31MJcmLYqkHl",
-      "published": "2026-11-21T13:33:18+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -9754,18 +9778,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DfzoLudDFMv",
       "published": "2026-11-16T15:00:08+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "d7ab44a393be47ab",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "برق",
-      "title": "Anywhere + zero transfer fees🌎⚡",
-      "snippet": "",
-      "link": "https://m.facebook.com/usebarq/posts/pfbid02FCzEmxksWDanTQHdPQQpqsfqmqVSCdnT5MW9nABj7Va6wtuHLN7bXyaeFJmg7ciFl",
-      "published": "2026-11-16T14:47:04+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -10894,18 +10906,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/mobilypay/posts/pfbid0D9qQPFZi1g5s8wDcNuYhUjwf3cJUWKVH1rgM4oa8tvmTEebHJap2AFoQVqQjuUs6l",
       "published": "2026-11-07T17:16:29+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "8918b2491493b8dd",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "سهّل مصروفه مع سوارة الطفل من محفظة urpay ⌚️💙",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/Dfcqw6ZDBXd",
-      "published": "2026-11-07T17:00:20+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
