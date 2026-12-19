@@ -1,7 +1,91 @@
 {
-  "generated_at": "2026-12-19T12:33:14.092592+00:00",
+  "generated_at": "2026-12-19T17:17:28.034056+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "4cd769dde3f2ed46",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "فرحتهم بالمولود.. كمّلها بهدية من تطبيقنا 🎁💜",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2134325387480195329",
+      "published": "2026-12-19T16:30:00+00:00",
+      "first_seen": "2026-12-19T17:17:28.034056+00:00",
+      "baseline": false
+    },
+    {
+      "id": "81d5bf3ecaeaf513",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "حوّل راتبك علينا.. وخلّ تمويلك الشخصي من تطبيقنا 📲",
+      "snippet": "",
+      "link": "https://m.facebook.com/stcbank/posts/pfbid03gkW1jSHPPF7k1XCCaKk7CABj2PuMrBEpSMRQ3SvfRo4AJiRZKznvrbyoqYYs3oJl",
+      "published": "2026-12-19T15:21:14+00:00",
+      "first_seen": "2026-12-19T17:17:28.034056+00:00",
+      "baseline": false
+    },
+    {
+      "id": "a5100cc0f1b1bc7f",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "D360 Bank",
+      "title": "‏سدّد فواتيرك أول بأول من تطبيقنا 📲 ‏ومع كل فاتورة تسددها تزيد فرصك بالفوز في السحب اليومي على 1,000 ريال 🧾😎",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhIkd2npX7Z",
+      "published": "2026-12-19T14:43:16+00:00",
+      "first_seen": "2026-12-19T17:17:28.034056+00:00",
+      "baseline": false
+    },
+    {
+      "id": "9f867e2c95c9bed5",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "حوّل راتبك علينا.. وخلّ تمويلك الشخصي من تطبيقنا 📲",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2134280088321712338",
+      "published": "2026-12-19T13:30:00+00:00",
+      "first_seen": "2026-12-19T17:17:28.034056+00:00",
+      "baseline": false
+    },
+    {
+      "id": "b96eabd071540128",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "تيقمو",
+      "title": "Spend Today, Win Big Tomorrow! 😉⁣ Make #EveryRiyalCounts with tiqmo and get a chance to win exciting weekly prizes wort.",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhIYrcKGHP6",
+      "published": "2026-12-19T13:00:24+00:00",
+      "first_seen": "2026-12-19T17:17:28.034056+00:00",
+      "baseline": false
+    },
+    {
+      "id": "e2a73e18f927f019",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "تيقمو",
+      "title": "Spend Today, Win Big Tomorrow! 😉 Make #EveryRiyalCounts with tiqmo and get a chance to win exciting weekly prizes worth.",
+      "snippet": "",
+      "link": "https://m.facebook.com/Tiqmoksa/posts/pfbid0qzZ7thzawc9NesvemNakGeouPWmVCtqPhmu6zqpgBn1wD9QygKbqnAPEkiHsCBxrl",
+      "published": "2026-12-19T13:00:13+00:00",
+      "first_seen": "2026-12-19T17:17:28.034056+00:00",
+      "baseline": false
+    },
+    {
+      "id": "4988ca82b5e1aff2",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "تيقمو",
+      "title": "Spend Today, Win Big Tomorrow! 😉 Make #EveryRiyalCounts with tiqmo and get a chance to win exciting weekly prizes worth ",
+      "snippet": "",
+      "link": "https://x.com/tiqmo/status/2134272759341707578",
+      "published": "2026-12-19T13:00:00+00:00",
+      "first_seen": "2026-12-19T17:17:28.034056+00:00",
+      "baseline": false
+    },
     {
       "id": "c1b8d30d39fedf6e",
       "source_type": "social",
@@ -5762,18 +5846,6 @@
       "baseline": true
     },
     {
-      "id": "b7c7dff36f109546",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "وش النبتة اللي يرمز لها لون جنيه الذهب البنفسجي؟ 💜",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2128956828113424806",
-      "published": "2026-12-04T20:57:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "e89d63d69a761c3f",
       "source_type": "social",
       "platform": "facebook",
@@ -5806,18 +5878,6 @@
       "snippet": "",
       "link": "https://x.com/alinmapay/status/2128942545002516803",
       "published": "2026-12-04T20:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "01db0d82edf33520",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "في #اليوم_العالمي_للبنوك، نواصل الابتكار في عالم المصرفية الرقمية، ونواكب طموحاتكم بتجربة بنكية تتجاوز التوقعات ومعكم.. ",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2128935668051259539",
-      "published": "2026-12-04T19:33:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -8582,18 +8642,6 @@
       "baseline": true
     },
     {
-      "id": "9a1e0dabe020c522",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "حوّل لمصر بكل سهولة من تطبيقنا وبدون رسوم تحويل 🇪🇬",
-      "snippet": "",
-      "link": "https://www.facebook.com/reel/2348849939205934/",
-      "published": "2026-11-22T15:26:42+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "e76205a75a465125",
       "source_type": "social",
       "platform": "instagram",
@@ -9902,18 +9950,6 @@
       "baseline": true
     },
     {
-      "id": "657fa022c7217b0e",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "تيقمو",
-      "title": "مبروك للفائزين بقسائم الطيران في الأسبوع الثاني! 🎉✈️ وتهانينا لأكثر من 2,000 فائز آخر! 🎁 ما فزت هالمرة؟ لا تفوّت فرصتك ف",
-      "snippet": "",
-      "link": "https://x.com/tiqmo/status/2121996788869837094",
-      "published": "2026-11-15T16:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "ab26f18fe9ea218d",
       "source_type": "social",
       "platform": "facebook",
@@ -10250,18 +10286,6 @@
       "baseline": true
     },
     {
-      "id": "ac3947c8627ebb35",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "تيقمو",
-      "title": "Think before you click! 🔒 Never share your OTP, passwords, or personal details. Always verify the source before taking..",
-      "snippet": "",
-      "link": "https://m.facebook.com/Tiqmoksa/posts/pfbid02Rh4tVUZbJqYsJePRZcZr7W1NbUuySXGuinwcnEUfZFSjuFc2oF9XCR4rzb6Abmnfl",
-      "published": "2026-11-13T11:00:14+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "63d76c95911233a5",
       "source_type": "social",
       "platform": "instagram",
@@ -10306,18 +10330,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/AlinmaPaySA/posts/pfbid0Lg8dJKZwtL8vWK8EE7Smgd8opEMXqbu5FMu8DPmn3EvH4UAjrJwYPD177WXCTBvnl",
       "published": "2026-11-12T16:02:20+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "06766126907baf62",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "تيقمو",
-      "title": "More Spend, More Chances to Win! 🎁⁣ Every riyal you spend with tiqmo brings you closer to winning exciting weekly prize.",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfpcAPlCVyt",
-      "published": "2026-11-12T16:01:32+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
