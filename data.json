@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-20T02:22:55.709537+00:00",
+  "generated_at": "2026-12-20T08:44:32.478642+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "c39a39ac3a199703",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "١٠٠٠ ريال من نصيب فايزنا الثامن عشر! 🎉💙 الحوالات مع urpay غير، كل حوالة دولية فرصة جديدة للفوز! 🎁",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhKSpNpxzHs",
+      "published": "2026-12-20T07:05:59+00:00",
+      "first_seen": "2026-12-20T08:44:32.478642+00:00",
+      "baseline": false
+    },
+    {
+      "id": "023e3f1c9dcf1cfb",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "أكثر خدمة تستخدمها في urpay؟ 💙",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2134544520746508428",
+      "published": "2026-12-20T07:00:00+00:00",
+      "first_seen": "2026-12-20T08:44:32.478642+00:00",
+      "baseline": false
+    },
+    {
+      "id": "701d721dd3665172",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "١٠٠٠ ريال من نصيب فايزنا الثامن عشر! 🎉💙 الحوالات مع urpay غير، كل حوالة دولية فرصة جديدة للفوز! 🎁",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2134544328848515118",
+      "published": "2026-12-20T07:00:00+00:00",
+      "first_seen": "2026-12-20T08:44:32.478642+00:00",
+      "baseline": false
+    },
+    {
+      "id": "db5233f15e8e8ed5",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "اليوربي",
+      "title": "Our 18th winner takes home SAR 1,000! 🎉💙 With urpay, every international transfer is another chance to win! 🎁",
+      "snippet": "",
+      "link": "https://m.facebook.com/urpay.sa/posts/pfbid0K3o9kXxZnzHZDyVzjz4GBdieLpqRmnh6z1yfvnpnYyHWXJn4Z43bhXAQnQP7x8R7l",
+      "published": "2026-12-20T06:47:31+00:00",
+      "first_seen": "2026-12-20T08:44:32.478642+00:00",
+      "baseline": false
+    },
     {
       "id": "0aa9c34592aedfef",
       "source_type": "social",
@@ -2543,17 +2591,6 @@
       "link": "https://www.tiktok.com/@mobilypay/video/7718477166177963272",
       "published": "2026-12-12T17:53:36+00:00",
       "first_seen": "2026-12-13T07:04:50.766118+00:00",
-      "baseline": false
-    },
-    {
-      "id": "c09a82acebffffdc",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "الإنماء باي",
-      "title": "نون مينتسحتى ديسمبر 17, 2026",
-      "snippet": "نون مينتسحتى ديسمبر 17, 2026",
-      "link": "https://www.alinmapay.com.sa/Offers/NoonMinutes-Offer-Dec2026",
-      "first_seen": "2026-12-12T17:23:22.677070+00:00",
       "baseline": false
     },
     {
@@ -7490,18 +7527,6 @@
       "baseline": true
     },
     {
-      "id": "7083afe957c7eee5",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "أكثر من فاتورة؟ تطبيق واحد يكفيك 📲 افتح urpay وسدّد فواتيرك من مكان واحد",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2126979482066248074",
-      "published": "2026-11-29T10:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "e0689a93e74f3064",
       "source_type": "social",
       "platform": "facebook",
@@ -7558,18 +7583,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@barq/video/7713282363115048212",
       "published": "2026-11-28T17:55:09+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "2fd2e68e984be161",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "اللي يذكّرك بسدّاد فواتيرك وصل 🔔 أضف فواتيرك في محفظة urpay وتوصلك تنبيهات بمواعيد سدادها",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2126722789709144331",
-      "published": "2026-11-28T17:00:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -10910,18 +10923,6 @@
       "baseline": true
     },
     {
-      "id": "326f0baa3dd83928",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "محفظة urpay ترتب أمورك من أولها إلى آخرها 📲💙",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DffIuC0jD_4",
-      "published": "2026-11-08T16:00:34+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "df7f93674ba4ed18",
       "source_type": "social",
       "platform": "instagram",
@@ -11434,18 +11435,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DfVEv7elCAG",
       "published": "2026-11-04T18:13:28+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "f6521bdb4f40dce0",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "اليوربي",
-      "title": "مشترياتك عليها كاش باك 😎💸 مع بطاقة فيزا بلاتينوم من محفظة urpay 💳💙",
-      "snippet": "",
-      "link": "https://m.facebook.com/urpay.sa/posts/pfbid02vKGtfcNGJqLyJGtsMkRDkagtXJZ1KKALqXPbLAcwJkSy2A82w7XC6dw6qj2q7b1cl",
-      "published": "2026-11-04T17:00:06+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
