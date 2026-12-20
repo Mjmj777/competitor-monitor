@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-20T19:25:00.756519+00:00",
+  "generated_at": "2026-12-20T22:49:41.240598+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "abcd67047ddfa24b",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "يمكن إشعار فوزك يوصلك الساعة الجاية 📲 ‏افتح حساب مكسب وفالك المكسب💰",
+      "snippet": "",
+      "link": "https://www.facebook.com/reel/1170675975509043/",
+      "published": "2026-12-20T19:08:06+00:00",
+      "first_seen": "2026-12-20T22:49:41.240598+00:00",
+      "baseline": false
+    },
     {
       "id": "a5cc8dcd41522b58",
       "source_type": "social",
@@ -8675,18 +8687,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@d360bank/video/7711654093688769812",
       "published": "2026-11-24T08:36:35+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "f9092fe15e47f499",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "فطورك بريالين 🍳 من \"طابور\" باستخدام بطاقاتنا 💳 🗓️ يوم الثلاثاء 24 نوفمبر من الساعة 6:00 صباحاً إلى الساعة 12:00 ظهراً",
-      "snippet": "",
-      "link": "https://m.facebook.com/stcbank/posts/pfbid0MWr3ZZdhjbHFJGDGh1QWJkLHmAxjbtSFJuHyFFpJoiMd2JDH4MJj8c7N3JPJKcefl",
-      "published": "2026-11-23T20:00:03+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
