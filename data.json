@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-21T01:56:44.713179+00:00",
+  "generated_at": "2026-12-21T08:43:44.373165+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "f230dbeced6359ee",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "اليوربي",
+      "title": "Our 19th winner takes home SAR 1,000! 🎉💙 With urpay, every international transfer is another chance to win! 🎁",
+      "snippet": "",
+      "link": "https://m.facebook.com/urpay.sa/posts/pfbid02MAmQkkXjYio21gyV6BhUSUS2MngoWFBgDMGntfuE9sjzNZCM44uQKyiTATVhPPxxl",
+      "published": "2026-12-21T07:05:01+00:00",
+      "first_seen": "2026-12-21T08:43:44.373165+00:00",
+      "baseline": false
+    },
+    {
+      "id": "de386ac068996f95",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "١٠٠٠ ريال من نصيب فايزنا التاسع عشر! 🎉💙 الحوالات مع urpay غير، كل حوالة دولية فرصة جديدة للفوز! 🎁",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhM1zjNxDJy",
+      "published": "2026-12-21T07:00:02+00:00",
+      "first_seen": "2026-12-21T08:43:44.373165+00:00",
+      "baseline": false
+    },
+    {
+      "id": "ded8ca17dfb990cb",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "١٠٠٠ ريال من نصيب فايزنا التاسع عشر! 🎉💙 الحوالات مع urpay غير، كل حوالة دولية فرصة جديدة للفوز! 🎁",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2134906717573980217",
+      "published": "2026-12-21T07:00:00+00:00",
+      "first_seen": "2026-12-21T08:43:44.373165+00:00",
+      "baseline": false
+    },
     {
       "id": "abcd67047ddfa24b",
       "source_type": "social",
@@ -4898,13 +4934,13 @@
       "baseline": true
     },
     {
-      "id": "ff2f33372cac79cc",
+      "id": "e6d0d7e906163867",
       "source_type": "website",
       "platform": null,
       "competitor": "D360 Bank",
-      "title": "احصل على أرباح سنوية تصل إلى 7% مع حساب سنابل الشهري1 مارس 2027",
-      "snippet": "احصل على أرباح سنوية تصل إلى 7% مع حساب سنابل الشهري1 مارس 2027",
-      "link": "https://d360.com/ar/offers/sanabil-monthly-7-offer",
+      "title": "السحب اليومي على 1000 ريال سعودي لفواتير سداد31 ديسمبر 2026",
+      "snippet": "السحب اليومي على 1000 ريال سعودي لفواتير سداد31 ديسمبر 2026",
+      "link": "https://d360.com/ar/offers/sadad-offer",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -4953,13 +4989,13 @@
       "baseline": true
     },
     {
-      "id": "e6d0d7e906163867",
+      "id": "255c138a1c753dbb",
       "source_type": "website",
       "platform": null,
       "competitor": "D360 Bank",
-      "title": "السحب اليومي على 1000 ريال سعودي لفواتير سداد31 ديسمبر 2026",
-      "snippet": "السحب اليومي على 1000 ريال سعودي لفواتير سداد31 ديسمبر 2026",
-      "link": "https://d360.com/ar/offers/sadad-offer",
+      "title": "عرض شي إن31 ديسمبر 2026",
+      "snippet": "عرض شي إن31 ديسمبر 2026",
+      "link": "https://d360.com/ar/offers/shein-offer",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -4986,17 +5022,6 @@
       "baseline": true
     },
     {
-      "id": "255c138a1c753dbb",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "D360 Bank",
-      "title": "عرض شي إن31 ديسمبر 2026",
-      "snippet": "عرض شي إن31 ديسمبر 2026",
-      "link": "https://d360.com/ar/offers/shein-offer",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "6533d33f866b77be",
       "source_type": "website",
       "platform": null,
@@ -5004,6 +5029,17 @@
       "title": "عرض سارابيث31 يناير 2027",
       "snippet": "عرض سارابيث31 يناير 2027",
       "link": "https://d360.com/ar/offers/sarabeths-offer",
+      "first_seen": "2026-12-08T13:19:53.759916+00:00",
+      "baseline": true
+    },
+    {
+      "id": "60ca6580f1d4c85a",
+      "source_type": "website",
+      "platform": null,
+      "competitor": "D360 Bank",
+      "title": "عرض شمالات31 يناير 2027",
+      "snippet": "عرض شمالات31 يناير 2027",
+      "link": "https://d360.com/ar/offers/shamalat-offer",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -7175,18 +7211,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/stcbank/posts/pfbid0AQjHZpF4SriuPbnv69PqLbL3WeMdCojas1nuk44ivFwUAnPNJmmZyPgCktffgyb5l",
       "published": "2026-12-01T18:36:33+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "f4aad561c563d8ec",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "ألف ريال كل يوم🔥 حوّل دوليًا عبر urpay وتدخل في السحب اليومي للفوز بـ 1,000 ريال. أرسل حوالتك الحين ويمكن الجائزة تكون م",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2127825052976484398",
-      "published": "2026-12-01T18:00:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -10719,18 +10743,6 @@
       "baseline": true
     },
     {
-      "id": "0e1903f1ae7491b8",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "يومك يمشي وأمورك المالية تنجزها مع محفظة urpay 📲💙",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfmN9DGgWgA",
-      "published": "2026-11-11T10:00:05+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "d342c3632ebe767a",
       "source_type": "social",
       "platform": "tiktok",
@@ -11183,18 +11195,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DfXxPD7jb8V",
       "published": "2026-11-05T19:20:01+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "b17d8687cdf28353",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "اليوربي",
-      "title": "1 day left… could you be our next winner? 🚗 Make an international transfer with urpay for a chance to win the final car.",
-      "snippet": "",
-      "link": "https://m.facebook.com/urpay.sa/posts/pfbid02YGyHorUTRW9tV6YX7t2kppm9iMBoGUFtNVSsJQGmzLwDYfkSH6Xjo3hhkeZ9b6ghl",
-      "published": "2026-11-05T19:00:03+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
