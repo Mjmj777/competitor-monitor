@@ -1,7 +1,151 @@
 {
-  "generated_at": "2026-12-22T15:19:44.650941+00:00",
+  "generated_at": "2026-12-22T20:55:46.877457+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "2696f2a11f7cfbd3",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "ارتقِ بتجربتك البنكية مع حساب بلس ومزاياه من الحوالات المجانية إلى الكاش باك على سداد 💜",
+      "snippet": "",
+      "link": "https://www.facebook.com/reel/1717397669917586/",
+      "published": "2026-12-22T19:14:23+00:00",
+      "first_seen": "2026-12-22T20:55:46.877457+00:00",
+      "baseline": false
+    },
+    {
+      "id": "bbf8615ad9e160c3",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "قبل ترسل حوالتك 💙 تذكّر إن كل يوم فيه فايز بـ1,000 ريال مع حوالات urpay الدولية",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhQtGTNxWHu",
+      "published": "2026-12-22T18:55:02+00:00",
+      "first_seen": "2026-12-22T20:55:46.877457+00:00",
+      "baseline": false
+    },
+    {
+      "id": "39a10dab113e72f9",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "قبل ترسل حوالتك 💙 تذكّر إن كل يوم فيه فايز بـ1,000 ريال مع حوالات urpay الدولية",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2135446522703601961",
+      "published": "2026-12-22T18:45:00+00:00",
+      "first_seen": "2026-12-22T20:55:46.877457+00:00",
+      "baseline": false
+    },
+    {
+      "id": "4bf95c9cc1b2a949",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "اليوربي",
+      "title": "Before you send money 💙 Remember, one lucky winner gets SAR 1,000 every day with urpay international transfers! 🎉",
+      "snippet": "",
+      "link": "https://m.facebook.com/urpay.sa/posts/pfbid032875en8KVdTsdcpvUwh2HvJYg1rnjuU2T412XxW64FweX7vvgByzfx8eSDLji2Btl",
+      "published": "2026-12-22T18:34:56+00:00",
+      "first_seen": "2026-12-22T20:55:46.877457+00:00",
+      "baseline": false
+    },
+    {
+      "id": "3ca96bcf4384ecd9",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "D360 Bank",
+      "title": "1000 مبروك للي فازوا اليوم وترى فرصكم بالفوز مستمرة كل يوم 🥳 ‏علمونا إذا لقيتوا أسماءكم من ضمن الفائزين!",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhQr2ZBtgem",
+      "published": "2026-12-22T18:22:49+00:00",
+      "first_seen": "2026-12-22T20:55:46.877457+00:00",
+      "baseline": false
+    },
+    {
+      "id": "7fff0984001f846a",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "ارتقِ بتجربتك البنكية مع حساب بلس ومزاياه من الحوالات المجانية إلى الكاش باك على سداد 💜",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2135431167750856848",
+      "published": "2026-12-22T17:43:00+00:00",
+      "first_seen": "2026-12-22T20:55:46.877457+00:00",
+      "baseline": false
+    },
+    {
+      "id": "410122eb48b42743",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "من السعودية إلى سوريا 🇸🇦🇸🇾 خطوة جديدة في مسيرتنا نحو التوسع الإقليمي، بحصول مجموعة «برق» (اتحاد التقنيات القابضة)، الشرك",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2135427533780787483",
+      "published": "2026-12-22T17:29:00+00:00",
+      "first_seen": "2026-12-22T20:55:46.877457+00:00",
+      "baseline": false
+    },
+    {
+      "id": "5b341713d4b2a547",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "اليوربي",
+      "title": "Transfer internationally with urpay and enter the daily draw for a chance to win SAR 1,000 💙",
+      "snippet": "",
+      "link": "https://www.facebook.com/reel/1550057003697970/",
+      "published": "2026-12-22T17:00:47+00:00",
+      "first_seen": "2026-12-22T20:55:46.877457+00:00",
+      "baseline": false
+    },
+    {
+      "id": "e41dc980b49e9d1d",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "D360 Bank",
+      "title": "‏يقولون الوقت من ذهب ومع ادّخارك الوقت فرص ⏳ ‏كل 1,000 ريال تدّخرها في حساب سنابل الادّخاري تعطيك فرصة يوميًا تفوز بأسهل",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhQgaLaNBjq",
+      "published": "2026-12-22T16:42:23+00:00",
+      "first_seen": "2026-12-22T20:55:46.877457+00:00",
+      "baseline": false
+    },
+    {
+      "id": "dbb58fd46be7a572",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "وين ما كانت وجهتك، محفظتك معك! ✈️💙 بـ4 خطوات بسيطة، تقدر تدخل على تطبيق urpay وأنت خارج المملكة. سفرة سعيدة!",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2135412890861437073",
+      "published": "2026-12-22T16:31:00+00:00",
+      "first_seen": "2026-12-22T20:55:46.877457+00:00",
+      "baseline": false
+    },
+    {
+      "id": "4c4382fa2aa01390",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "موبايلي باي",
+      "title": "مبروك للفائزين اليوم: محمد و عبدالله! 🎉 عقبال ما نشوف اسمك بين الفائزين! 🤩 حوّل دوليًا مع موبايلي باي وادخل السحب اليو..",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhQbpoFmfPX",
+      "published": "2026-12-22T16:00:10+00:00",
+      "first_seen": "2026-12-22T20:55:46.877457+00:00",
+      "baseline": false
+    },
+    {
+      "id": "1894b76c5765fd1d",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "موبايلي باي",
+      "title": "مبروك للفائزين اليوم: محمد و عبدالله! 🎉 عقبال ما نشوف اسمك بين الفائزين! 🤩 حوّل دوليًا مع موبايلي باي وادخل السحب اليو..",
+      "snippet": "",
+      "link": "https://m.facebook.com/mobilypay/posts/pfbid02i8Vba5syzheMfzRYedAaxpekpAZSxCmU6FBE7hz4ViA7t7cPDBBZdrAEJeGd9VaBl",
+      "published": "2026-12-22T16:00:04+00:00",
+      "first_seen": "2026-12-22T20:55:46.877457+00:00",
+      "baseline": false
+    },
     {
       "id": "52e1c90b6a75db7f",
       "source_type": "social",
@@ -12,6 +156,42 @@
       "link": "https://x.com/stcbank_ksa/status/2135390326374224021",
       "published": "2026-12-22T15:01:00+00:00",
       "first_seen": "2026-12-22T15:19:44.650941+00:00",
+      "baseline": false
+    },
+    {
+      "id": "c3c812852f66cd9a",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "भारतपैसेभेजें बिनाट्रांसफरफीसके 🇮🇳",
+      "snippet": "",
+      "link": "https://m.facebook.com/stcbank/posts/pfbid0vdygSs86Ri86iqfaPR6PyZVyJhAeUYh8KjoRiG5mefkgfzgBUjVi6o8nnWDZdBdTl",
+      "published": "2026-12-22T15:00:25+00:00",
+      "first_seen": "2026-12-22T20:55:46.877457+00:00",
+      "baseline": false
+    },
+    {
+      "id": "3aa014987edd41f3",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "موبايلي باي",
+      "title": "قرب موعد الرواتب؟ 👀 ادفع رواتب العمالة المنزلية بسهولة من موبايلي باي وخذ أميال الفرسان💚🩵",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhQUx8ameCP",
+      "published": "2026-12-22T15:00:09+00:00",
+      "first_seen": "2026-12-22T20:55:46.877457+00:00",
+      "baseline": false
+    },
+    {
+      "id": "8e1cf116f09534c0",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "موبايلي باي",
+      "title": "قرب موعد الرواتب؟ 👀 ادفع رواتب العمالة المنزلية بسهولة من موبايلي باي وخذ أميال الفرسان💚🩵 Payday coming up? 👀 Pay yo...",
+      "snippet": "",
+      "link": "https://m.facebook.com/mobilypay/posts/pfbid02rc3o1XagRcDSzeR5RKXXxiWacNf47uwY4UBKPPrMp9Y6Aax3Q7FkA1ZkwAeDb65ol",
+      "published": "2026-12-22T15:00:09+00:00",
+      "first_seen": "2026-12-22T20:55:46.877457+00:00",
       "baseline": false
     },
     {
@@ -31,7 +211,7 @@
       "source_type": "social",
       "platform": "instagram",
       "competitor": "برق",
-      "title": "شف وين بتستخدم بطاقه برق في ٢٠٢٦",
+      "title": "شف وين بتستخدم بطاقة برق في 2027",
       "snippet": "",
       "link": "https://www.instagram.com/p/DhQPheztz2h",
       "published": "2026-12-22T14:15:01+00:00",
@@ -4862,18 +5042,6 @@
       "baseline": false
     },
     {
-      "id": "974e8447d620299a",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "حوّل لمحافظ مصر الإلكترونية بدون رسوم من تطبيقنا 🇪🇬",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2130403290907341220",
-      "published": "2026-12-08T20:45:00+00:00",
-      "first_seen": "2026-12-09T00:12:48.592586+00:00",
-      "baseline": false
-    },
-    {
       "id": "23afb57ec9c44efd",
       "source_type": "social",
       "platform": "instagram",
@@ -6835,18 +7003,6 @@
       "baseline": true
     },
     {
-      "id": "b4d610789956dcbf",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "من جنيه المؤسس عبد العزيز - رحمه الله - إلى اول إصدار تذكاري من نوعه في العالم من الذهب البنفسجي، جنيه عربي سعودي يحمل ا",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2128563654086005096",
-      "published": "2026-12-03T18:54:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "321a6d776f93a79f",
       "source_type": "social",
       "platform": "instagram",
@@ -6879,30 +7035,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/urpay.sa/posts/pfbid0DkUBXpRT3wGDMyiqumpG3THv2LdCEmD4Co7aTRWqMB2H4DfKXq9yFmhGZ8E8AqYWl",
       "published": "2026-12-03T18:15:11+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "cf3f79d9a47ac03c",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "بجهودكم تبقى الدار آمنة 🇸🇦 #يامال_العز",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2128542278201561491",
-      "published": "2026-12-03T17:30:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "3cb54d9c53efbd49",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "حوّل رواتبهم من محفظة urpay وقرّب لهم فرصة السفر لأهلهم 💙",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2128534742324691359",
-      "published": "2026-12-03T17:00:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -8295,30 +8427,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DgNhKgENZ4w",
       "published": "2026-11-26T16:19:42+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "32364690d5f43574",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "رواتب عمالتك توصلهم من مساند في تطبيقنا 📲",
-      "snippet": "",
-      "link": "https://www.facebook.com/reel/27655761510788522/",
-      "published": "2026-11-26T16:00:28+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "cae5745301d95774",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "حوّل راتبك علينا وقدّم على تمويلك الشخصي بنسبة تنافسية من تطبيقنا 📲 العرض لفترة محدودة",
-      "snippet": "",
-      "link": "https://www.facebook.com/reel/4569055489975614/",
-      "published": "2026-11-26T14:21:46+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -10207,18 +10315,6 @@
       "baseline": true
     },
     {
-      "id": "d6d805828a3959d2",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "سواقكم له سنين معكم يستاهل تفرّحونه 💙✈️ حوّل راتبه عبر خدمة مساند من محفظة urpay وقربة من فرصة ربح تذكرة سفر لعائلته 🎫..",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/Dfpiz-ODBYZ",
-      "published": "2026-11-15T17:00:05+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "7feb6f5a1da9bb68",
       "source_type": "social",
       "platform": "instagram",
@@ -10759,30 +10855,6 @@
       "baseline": true
     },
     {
-      "id": "8ca9ade531e29603",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "اليوربي",
-      "title": "دفع أسهل لزوّار السعودية 💙🇸🇦 بشراكة مع «روح السعودية»، نطلق «بطاقة الزائر» عبر شبكتي مدى وVisa.  أصدرها برقم الحدود م...",
-      "snippet": "",
-      "link": "https://m.facebook.com/urpay.sa/posts/pfbid02Ay9mAe6HBuQtELBYCBrYrV2CdWSta1kxXHvC4n3Xcw3fGyCLUEbeLxzj3nWEV5ajl",
-      "published": "2026-11-09T15:55:35+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "5aa2058472cd0c84",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "اليوربي",
-      "title": "Easier payments for Saudi visitors 💙🇸🇦 In collaboration with \"Visit Saudi\" we’re launching the \"Visitor Card\" for Mad...",
-      "snippet": "",
-      "link": "https://m.facebook.com/urpay.sa/posts/pfbid02tYjGFx9bSofk5WwHksaz7oUfZmHgT51FCjfWKTB3H1y4zsxFSViMXMqUWPM3jyyul",
-      "published": "2026-11-09T15:54:33+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "d9afb7c686a1f283",
       "source_type": "social",
       "platform": "facebook",
@@ -11155,18 +11227,6 @@
       "baseline": true
     },
     {
-      "id": "ad61e6ce0c3cce72",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "موبايلي باي",
-      "title": "One transfer could change your life! 🤩🏠 Send money internationally with zero fees for a chance to win one of 6 houses,..",
-      "snippet": "",
-      "link": "https://m.facebook.com/mobilypay/posts/pfbid021BFqyMdcdYmGxL1uttxeaZhiSTx8PWkQb4CkXiEYsdE8CpMHL8vZQaWE67zyFZuol",
-      "published": "2026-11-05T13:14:52+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "922e20630dac3099",
       "source_type": "social",
       "platform": "instagram",
@@ -11187,30 +11247,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@barq/video/7704653403544210709",
       "published": "2026-11-05T11:50:16+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "bf6090570ee2d3a5",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "موبايلي باي",
-      "title": "From your morning coffee to your everyday shopping ☕🛍️ Pay for it all with our cards! 💳💚🩵 Get your card today! 🤩 من...",
-      "snippet": "",
-      "link": "https://m.facebook.com/mobilypay/posts/pfbid02MeonbAcuiocR3sDNP7YMC7hregxk5zCfscxyr4x3guozx4BY6cYm6CjzMDkeRwR6l",
-      "published": "2026-11-05T10:45:15+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "32de4509acabc26c",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "موبايلي باي",
-      "title": "من قهوة الصباح لآخر طلب في يومك ☕🛍️ خلّ بطاقتنا معك في كل دفعة! 💳💚🩵 أصدرها الحين 🤩",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfW1-7boP1u",
-      "published": "2026-11-05T10:42:56+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -11247,18 +11283,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@stcbank_ksa/video/7704394978377682196",
       "published": "2026-11-04T19:07:27+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "6663a3055f95adfb",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "موبايلي باي",
-      "title": "البيت الثاني من نصيب مد حسين! 🤩🏠 والجاي ممكن يكون لك! 👀 حوّل دوليًا وادخل السحب 💚🩵",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfVKeWRjHN_",
-      "published": "2026-11-04T19:04:07+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
