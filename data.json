@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-21T18:48:15.214149+00:00",
+  "generated_at": "2026-12-22T01:16:08.252640+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "ae9a301706d2d4ad",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "مين سهران معنا في أطول ليلة بالسنة؟ 🙋‍♂️ حط 🌙 وخلنا نعرف كم واحد صاحي 👀",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2135130584058098090",
+      "published": "2026-12-21T21:49:00+00:00",
+      "first_seen": "2026-12-22T01:16:08.252640+00:00",
+      "baseline": false
+    },
+    {
+      "id": "7c7b4c0568503cdd",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "تفهم يا ابو عبدالله خصوصًا إن الربح السنوي يصل إلى 6% مع ادخار سمارت",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2135118048721797508",
+      "published": "2026-12-21T20:59:00+00:00",
+      "first_seen": "2026-12-22T01:16:08.252640+00:00",
+      "baseline": false
+    },
+    {
+      "id": "6b5e34eea0559db3",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "يمكن تكون أنت الفايز الساعة الجاية 👀  ‏أودع في حساب مكسب وادخل السحب كل ساعة ⏰",
+      "snippet": "",
+      "link": "https://www.facebook.com/reel/2141390873161413/",
+      "published": "2026-12-21T20:32:23+00:00",
+      "first_seen": "2026-12-22T01:16:08.252640+00:00",
+      "baseline": false
+    },
+    {
+      "id": "40b4b23450f9ada4",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "لو الراتب نزل الحين وش أول شي بتسويه؟ 👀",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2135099298455117948",
+      "published": "2026-12-21T19:45:00+00:00",
+      "first_seen": "2026-12-22T01:16:08.252640+00:00",
+      "baseline": false
+    },
     {
       "id": "d76e6fe2df8ee678",
       "source_type": "website",
@@ -23,6 +71,18 @@
       "link": "https://x.com/urpay_sa/status/2135072815259009040",
       "published": "2026-12-21T18:00:00+00:00",
       "first_seen": "2026-12-21T18:48:15.214149+00:00",
+      "baseline": false
+    },
+    {
+      "id": "9a8b235f8842049a",
+      "source_type": "social",
+      "platform": "tiktok",
+      "competitor": "D360 Bank",
+      "title": "‏ألف تدّخرها اليوم، تزيد فرص فوزك بالمليون كل يوم 😎 ادّخر في حساب سنابل اليومي أو الشهري وفالك الفوز! #fyp #بنك_d360 #d3",
+      "snippet": "",
+      "link": "https://www.tiktok.com/@d360bank/video/7721811342998474036",
+      "published": "2026-12-21T17:31:53+00:00",
+      "first_seen": "2026-12-22T01:16:08.252640+00:00",
       "baseline": false
     },
     {
@@ -95,6 +155,18 @@
       "link": "https://x.com/urpay_sa/status/2135055720072491226",
       "published": "2026-12-21T16:52:00+00:00",
       "first_seen": "2026-12-21T18:48:15.214149+00:00",
+      "baseline": false
+    },
+    {
+      "id": "13ec0529b4e924c5",
+      "source_type": "social",
+      "platform": "tiktok",
+      "competitor": "D360 Bank",
+      "title": "ادّخر في أي حساب من حسابات سنابل الادّخارية وكل 1000 ريال تقربك من الفوز من المليون🧡💸 #fyp #بنك_d360 #d360 #اكسبلور #ملي",
+      "snippet": "",
+      "link": "https://www.tiktok.com/@d360bank/video/7721799516214643988",
+      "published": "2026-12-21T16:46:00+00:00",
+      "first_seen": "2026-12-22T01:16:08.252640+00:00",
       "baseline": false
     },
     {
@@ -5571,18 +5643,6 @@
       "baseline": true
     },
     {
-      "id": "46216c05ccde0ad4",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "ثلاثة قرون من الفخر والاعتزاز 🇸🇦 الجنيه السعودي من الذهب البنفسجي الأول من نوعه في العالم 💜",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2130026089816731917",
-      "published": "2026-12-07T19:46:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "5bd596c3f72d8d45",
       "source_type": "social",
       "platform": "x",
@@ -5699,18 +5759,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/stcbank/posts/pfbid0aamk4K1RjL5nd56QfzR4tdzWAaFebYBjCvMDMBYMbbXgg7QPgHxpuqqs8ynLLJBBl",
       "published": "2026-12-07T15:59:38+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "ef7cada2104fab65",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "سدد مخالفاتك المرورية من تطبيقنا 📲",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2129968920404599173",
-      "published": "2026-12-07T15:58:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -7215,18 +7263,6 @@
       "baseline": true
     },
     {
-      "id": "df82c158f5a367d4",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "بثواني طلعي ﺑﻄﺎﻗﺔ ﺳﻤّﻲ اﻟﺮﻗﻤﻴﺔ وﺑﺄﻳﺎم ﺗﻮﺻﻠﻚ اﻟﺒﻼﺳﺘﻴﻜﻴﺔ 💳",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2128486078554243082",
-      "published": "2026-12-03T13:46:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "e3412ece342413ad",
       "source_type": "social",
       "platform": "facebook",
@@ -8603,18 +8639,6 @@
       "snippet": "",
       "link": "https://www.facebook.com/reel/1860657455074803/",
       "published": "2026-11-25T21:33:46+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "7a6e7ebec64608c0",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "مقاضيك من كارفور 🛒 بخصم 15% باستخدام بطاقاتنا Visa 💳",
-      "snippet": "",
-      "link": "https://m.facebook.com/stcbank/posts/pfbid0337eMbb88CWgimNDr2dXv7BmYP8cg5LzjHVoY6JxeJHbod9fHtwxmgn12m9zNgauGl",
-      "published": "2026-11-25T18:17:23+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -13947,18 +13971,6 @@
       "baseline": true
     },
     {
-      "id": "df50cb626de4f9a9",
-      "source_type": "social",
-      "platform": "tiktok",
-      "competitor": "D360 Bank",
-      "title": "Replying to @وَ  باقي موجودة 🙂‍↕️💕",
-      "snippet": "",
-      "link": "https://www.tiktok.com/@d360bank/video/7667527337444920597",
-      "published": "2026-07-28T10:42:12+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "a0f5c7a07679eaa1",
       "source_type": "social",
       "platform": "tiktok",
@@ -14017,18 +14029,6 @@
       "published": "2026-07-14T17:03:16+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
-    },
-    {
-      "id": "cd21331640fcfcf5",
-      "source_type": "social",
-      "platform": "tiktok",
-      "competitor": "D360 Bank",
-      "title": "ما يحتاج نقنعك بكنتاكي 👀🍗 خصم 20% على طلباتك من تطبيق KFC عند الدفع ببطاقتنا وكود D360 🧡 #كنتاكي #kfc #بنك_d360 #fyp",
-      "snippet": "",
-      "link": "https://www.tiktok.com/@d360bank/video/7662414458337185044",
-      "published": "2026-07-14T16:01:37+00:00",
-      "first_seen": "2026-12-10T17:55:36.615581+00:00",
-      "baseline": false
     },
     {
       "id": "99e375b6accf7af9",
