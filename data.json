@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-22T20:55:46.877457+00:00",
+  "generated_at": "2026-12-23T01:13:42.752726+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "8b337ac606d7a4e4",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "D360 Bank",
+      "title": "مسافر؟ ✈️ 3 خطوات بسيطة تخلّيك تدخل تطبيق D360 من خارج المملكة بكل سهولة.",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhQ_SQzR1ah",
+      "published": "2026-12-22T21:11:44+00:00",
+      "first_seen": "2026-12-23T01:13:42.752726+00:00",
+      "baseline": false
+    },
+    {
+      "id": "a3ccbedb81a3de85",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "خصم يصل لـ 30% في مختبرات البرج باستخدام بطاقاتنا 💳",
+      "snippet": "",
+      "link": "https://m.facebook.com/stcbank/posts/pfbid02PgLvuNsWjzkKXDNKeHbmKqzr1heeMGsv52B5j6h9FUHyXUy1Br9dvSQLUyF59FUwl",
+      "published": "2026-12-22T20:52:10+00:00",
+      "first_seen": "2026-12-23T01:13:42.752726+00:00",
+      "baseline": false
+    },
+    {
+      "id": "b8c3c4f48bbf4b9d",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "خصم يصل لـ 30% في مختبرات البرج باستخدام بطاقاتنا 💳",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2135476917029753269",
+      "published": "2026-12-22T20:45:00+00:00",
+      "first_seen": "2026-12-23T01:13:42.752726+00:00",
+      "baseline": false
+    },
     {
       "id": "2696f2a11f7cfbd3",
       "source_type": "social",
@@ -4862,18 +4898,6 @@
       "baseline": false
     },
     {
-      "id": "9aba6f6c809bde24",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "اطلب استرجاع حوالتك الخطأ من تطبيقنا 📲",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2130656214136594710",
-      "published": "2026-12-09T13:30:00+00:00",
-      "first_seen": "2026-12-10T02:46:53.151547+00:00",
-      "baseline": false
-    },
-    {
       "id": "592bd4b5d27e1bd0",
       "source_type": "social",
       "platform": "facebook",
@@ -8199,18 +8223,6 @@
       "snippet": "",
       "link": "https://www.facebook.com/reel/1603223021822493/",
       "published": "2026-11-27T13:42:15+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "8900c49779645728",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "تبرعك يوصل لهم من تطبيقنا 📲",
-      "snippet": "",
-      "link": "https://m.facebook.com/stcbank/posts/pfbid02mRVGjnoV1SpHzdeoX4685sHbudMeTsN5apuZpzdvXQkE4s51BrdofX8j7s6YkicFl",
-      "published": "2026-11-27T13:30:02+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
