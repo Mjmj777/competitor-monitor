@@ -1,7 +1,187 @@
 {
-  "generated_at": "2026-12-24T15:07:05.687878+00:00",
+  "generated_at": "2026-12-24T20:44:07.537938+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "229e86121c4fcec4",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "Magpadala sa Pilipinas sa paraang bagay sa iyo gamit ang STC Bank app 🇵🇭",
+      "snippet": "",
+      "link": "https://m.facebook.com/stcbank/posts/pfbid0NuF29NLxSKsRm8CqE74NhAtxEf6Vd9X56dCScjWWwYsyKMRCDq7m2bTqRg4vaSq5l",
+      "published": "2026-12-24T20:30:33+00:00",
+      "first_seen": "2026-12-24T20:44:07.537938+00:00",
+      "baseline": false
+    },
+    {
+      "id": "55f674c98027eea0",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "تربل ⏳🔥",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2136175000558481886",
+      "published": "2026-12-24T18:59:00+00:00",
+      "first_seen": "2026-12-24T20:44:07.537938+00:00",
+      "baseline": false
+    },
+    {
+      "id": "31df925059b165f4",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "كل يوم فايز بـ1,000 ريال مع حوالات urpay الدولية! 🎉 حوّل اليوم ويمكن تكون فايزنا الجاي 💙",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhVs8CHReC_",
+      "published": "2026-12-24T17:30:01+00:00",
+      "first_seen": "2026-12-24T20:44:07.537938+00:00",
+      "baseline": false
+    },
+    {
+      "id": "10fa9a9d503d5966",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "كل يوم فايز بـ1,000 ريال مع حوالات urpay الدولية! 🎉 حوّل اليوم ويمكن تكون فايزنا الجاي 💙",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2136152425652449748",
+      "published": "2026-12-24T17:30:00+00:00",
+      "first_seen": "2026-12-24T20:44:07.537938+00:00",
+      "baseline": false
+    },
+    {
+      "id": "44b960cf67de1647",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "اليوربي",
+      "title": "One winner every day with urpay international transfers! 🎉 Send money today and you could be next 💙",
+      "snippet": "",
+      "link": "https://m.facebook.com/urpay.sa/posts/pfbid02nRAcXGL7QtMdH1NY1P83SuFVaAbDEbiTiwgc6MCEsxBKCYR6LVnVF5v2zgNyxYU7l",
+      "published": "2026-12-24T17:08:16+00:00",
+      "first_seen": "2026-12-24T20:44:07.537938+00:00",
+      "baseline": false
+    },
+    {
+      "id": "f1801dcee2fad966",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "موبايلي باي",
+      "title": "Taking care of your family back home? 💚 Every international transfer through Mobily Pay gives you a chance to win a hou.",
+      "snippet": "",
+      "link": "https://m.facebook.com/mobilypay/posts/pfbid02CBHmbxEHwWt75rGfSeSEoMHEd5oTs5tJfiv6iVW4ZcAoFRnq35SNdDjWpjJs72jEl",
+      "published": "2026-12-24T17:00:05+00:00",
+      "first_seen": "2026-12-24T20:44:07.537938+00:00",
+      "baseline": false
+    },
+    {
+      "id": "e98043b641a60657",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "برق",
+      "title": "كم ثانية؟👀",
+      "snippet": "",
+      "link": "https://m.facebook.com/usebarq/posts/pfbid0G5MbUhRw6eM8whVppzC5F6DGegchEoaQM1gqZfJ3SvuTKCWUnGyrwcE776g9eV44l",
+      "published": "2026-12-24T16:35:18+00:00",
+      "first_seen": "2026-12-24T20:44:07.537938+00:00",
+      "baseline": false
+    },
+    {
+      "id": "727be7bc10e00eb2",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "برق",
+      "title": "كم ثانية؟👀",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhVpO4tq5Q1",
+      "published": "2026-12-24T16:35:14+00:00",
+      "first_seen": "2026-12-24T20:44:07.537938+00:00",
+      "baseline": false
+    },
+    {
+      "id": "3bbd69ee9c026de6",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "🌑🌑",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2136123557763588317",
+      "published": "2026-12-24T15:35:00+00:00",
+      "first_seen": "2026-12-24T20:44:07.537938+00:00",
+      "baseline": false
+    },
+    {
+      "id": "47b0c47bd209e0d7",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "تدرون وش فيه؟🌑",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2136123356067901649",
+      "published": "2026-12-24T15:34:00+00:00",
+      "first_seen": "2026-12-24T20:44:07.537938+00:00",
+      "baseline": false
+    },
+    {
+      "id": "5ab39af5f6acc260",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "Stay close to your loved ones 🇪🇬 Transfer money to digital wallets in Egypt with zero transfer fees through our app 📲",
+      "snippet": "",
+      "link": "https://m.facebook.com/stcbank/posts/pfbid02Vf62BKS9zf9HCgX8mBWTWvWK34Z76dqLodmcQEu9nz7o7YPeHzTvcZ9NjS6tcqeGl",
+      "published": "2026-12-24T15:31:02+00:00",
+      "first_seen": "2026-12-24T20:44:07.537938+00:00",
+      "baseline": false
+    },
+    {
+      "id": "292dd3dd768eda2e",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "خلك قريب من أهلك 🇪🇬 وحوّل لمحافظ مصر الرقمية بدون رسوم تحويل من تطبيقنا 📲",
+      "snippet": "",
+      "link": "https://m.facebook.com/stcbank/posts/pfbid02WFVKCPpGGbCTiBMxLpZh1BECWMx1WDD4Fbq6yUvQcVFb9o8N8a5yb32mUiG4Gxs9l",
+      "published": "2026-12-24T15:30:03+00:00",
+      "first_seen": "2026-12-24T20:44:07.537938+00:00",
+      "baseline": false
+    },
+    {
+      "id": "25ab1bcdee70e995",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "خلك قريب من أهلك 🇪🇬 وحوّل لمحافظ مصر الرقمية بدون رسوم تحويل من تطبيقنا 📲",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2136122226818908457",
+      "published": "2026-12-24T15:30:00+00:00",
+      "first_seen": "2026-12-24T20:44:07.537938+00:00",
+      "baseline": false
+    },
+    {
+      "id": "121876a9c86ea3e3",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "برق",
+      "title": "كلها بدون رسوم..0️⃣",
+      "snippet": "",
+      "link": "https://m.facebook.com/usebarq/posts/pfbid0NBCMmLmj1gqDiLpgzZoE1xkDTWfycA4rcVfT3s32icNCXPRXJKsz75jyB9iNUnZkl",
+      "published": "2026-12-24T15:13:35+00:00",
+      "first_seen": "2026-12-24T20:44:07.537938+00:00",
+      "baseline": false
+    },
+    {
+      "id": "59166a56c4781a24",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "برق",
+      "title": "كلها بدون رسوم..0️⃣",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhVf4rYqgXZ",
+      "published": "2026-12-24T15:13:31+00:00",
+      "first_seen": "2026-12-24T20:44:07.537938+00:00",
+      "baseline": false
+    },
     {
       "id": "93796a44703d8914",
       "source_type": "social",
@@ -4778,18 +4958,6 @@
       "baseline": false
     },
     {
-      "id": "1a4fae4ce331c213",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "تسوّق من \"فارفتش\" بخصم يصل إلى 500 ريال باستخدام بطاقاتنا Visa 🛍️",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2131109193046487263",
-      "published": "2026-12-10T19:30:00+00:00",
-      "first_seen": "2026-12-11T09:06:36.519610+00:00",
-      "baseline": false
-    },
-    {
       "id": "61a772d875a13381",
       "source_type": "social",
       "platform": "facebook",
@@ -4894,18 +5062,6 @@
       "snippet": "",
       "link": "https://x.com/urpay_sa/status/2131072081643081988",
       "published": "2026-12-10T17:02:00+00:00",
-      "first_seen": "2026-12-10T17:55:36.615581+00:00",
-      "baseline": false
-    },
-    {
-      "id": "ba20ce8c1b223069",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "مع الوديعة الثابتة.. عوائد سنوية متوقعة تصل إلى 5.69% مدفوعة الزكاة 💰",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2131071448043434466",
-      "published": "2026-12-10T17:00:00+00:00",
       "first_seen": "2026-12-10T17:55:36.615581+00:00",
       "baseline": false
     },
@@ -7003,18 +7159,6 @@
       "baseline": true
     },
     {
-      "id": "8057886ba6b4afb9",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "ألف مبروك يا جميلة على الـ١٬٠٠٠ ريال! 🎉 باقي ٢٧ فايز، لكل واحد ألف ريال 🔥 حوّل دوليًا مع urpay ويمكن تكون الجاي! 💙",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2129260798019338251",
-      "published": "2026-12-05T17:05:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "59d5cfb6f10f8e30",
       "source_type": "social",
       "platform": "x",
@@ -7107,18 +7251,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DgkL01LKGY2",
       "published": "2026-12-05T13:35:02+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "8e86978f4f10fffe",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "عندك مهمّة👀 سوّ 3 عمليات في متجر برق، وخذ 5 ريال وفوقها كاشباك 💸",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2129201321488109830",
-      "published": "2026-12-05T13:08:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -7263,18 +7395,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/mobilypay/posts/pfbid02mFt7QJnKhyFVcnvfVeDy1YFdUWB9ftnN91E5TPWrbwrf27HWjzbZcv8fzCYrdnmDl",
       "published": "2026-12-04T18:00:02+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "cd53ba150cd675d9",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "الف مبررروك اول ايفوون تستاهله من نصيبك🇸🇦⚡️",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2128909838830956571",
-      "published": "2026-12-04T17:50:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -7891,18 +8011,6 @@
       "baseline": true
     },
     {
-      "id": "fd267662b9a49704",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "استخدم بطاقاتنا ولك الاثنين.. خصم وكاش باك على طلباتك من تطبيق طابور 🍳",
-      "snippet": "",
-      "link": "https://m.facebook.com/stcbank/posts/pfbid0AQjHZpF4SriuPbnv69PqLbL3WeMdCojas1nuk44ivFwUAnPNJmmZyPgCktffgyb5l",
-      "published": "2026-12-01T18:36:33+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "fe745f3cd68ce404",
       "source_type": "social",
       "platform": "facebook",
@@ -8191,18 +8299,6 @@
       "baseline": true
     },
     {
-      "id": "a91313382123d06e",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "تواصل معنا وين ما كنت 📲",
-      "snippet": "",
-      "link": "https://m.facebook.com/stcbank/posts/pfbid02XEbJUs5AwUY4c3BZ28xc4SjvVbGYagnaz1ACowidaF3urdA8sR9F9yxJNYpQr7e9l",
-      "published": "2026-11-30T14:19:35+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "6ceddb31827f3e1a",
       "source_type": "social",
       "platform": "instagram",
@@ -8451,18 +8547,6 @@
       "snippet": "",
       "link": "https://x.com/tiqmo/status/2127047452129951837",
       "published": "2026-11-29T14:30:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "b6ef68eaf950ef64",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "سدد فواتيرك من تطبيقنا 📲",
-      "snippet": "",
-      "link": "https://m.facebook.com/stcbank/posts/pfbid0mu7xMzZvqREinZLPMrbsSnkq5JevmQnXQgRvUBpctn7rYPDWgMRwG51xiW1XyFxfl",
-      "published": "2026-11-29T14:26:02+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -9991,30 +10075,6 @@
       "baseline": true
     },
     {
-      "id": "d39658aaf303aeb3",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "اليوربي",
-      "title": "عندك أشياء كثيرة تشغلك خلال يومك وحوالة أهلك وحدة منها 🧑‍🧑‍🧒‍🧒 أنجز تحويلاتك الدولية من محفظة urpay وكمّل يومك 📲💙",
-      "snippet": "",
-      "link": "https://m.facebook.com/urpay.sa/posts/pfbid0mjWFT1cnrvHAQpDAcfauBkzcTPEX6xWJYNLx97LbYB596xpnFrm835pKB586pAsql",
-      "published": "2026-11-20T10:00:07+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "9b0b599ac67bab42",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "مواقف تحمد الله إن محفظة urpay معك 😎💙",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/Df9ZANiDC6N",
-      "published": "2026-11-20T10:00:02+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "da78f61a6ea788ce",
       "source_type": "social",
       "platform": "facebook",
@@ -10143,30 +10203,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/Tiqmoksa/posts/pfbid02LWdjspQQ5ZBkGxQh49GtmG5Sbjbx6iVhWaT27gLcG4qCF4icYvoCzbHjcfvhBdiCl",
       "published": "2026-11-19T16:00:22+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "537916c8ff5a57fb",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "برق",
-      "title": "اللي يشيل مسؤولية خواته🎒",
-      "snippet": "",
-      "link": "https://www.facebook.com/reel/1877197916841623/",
-      "published": "2026-11-19T15:50:14+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "6c854aec57877294",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "برق",
-      "title": "اللي يشيل مسؤولية خواته🎒",
-      "snippet": "",
-      "link": "https://www.facebook.com/reel/1674749257686579/",
-      "published": "2026-11-19T15:50:08+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -11167,18 +11203,6 @@
       "baseline": true
     },
     {
-      "id": "973eb1047fd75f5f",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "موبايلي باي",
-      "title": "Your next transfer could bring you closer to owning a house back home! 🏠🤩 Transfer internationally for a chance to win..",
-      "snippet": "",
-      "link": "https://m.facebook.com/mobilypay/posts/pfbid0D9qQPFZi1g5s8wDcNuYhUjwf3cJUWKVH1rgM4oa8tvmTEebHJap2AFoQVqQjuUs6l",
-      "published": "2026-11-07T17:16:29+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "3980b84791c584f0",
       "source_type": "social",
       "platform": "instagram",
@@ -11527,18 +11551,6 @@
       "baseline": true
     },
     {
-      "id": "a100ccd9a8979935",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "برق",
-      "title": "يوم واحد للادخار.. وطول السنة لبرق⚡💵",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfKf59OAOWm",
-      "published": "2026-10-31T15:39:07+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "41b63c8c62def6b1",
       "source_type": "social",
       "platform": "tiktok",
@@ -11571,18 +11583,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@stcbank_ksa/video/7702468816197963014",
       "published": "2026-10-30T14:32:56+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "4c06f2babcc68d0e",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "برق",
-      "title": "خلّك سبّاق بماراثون برق! ⚡️ اصرف أكثر ونقاطك تزييييد🎯",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfHy_xtjluB",
-      "published": "2026-10-30T14:28:34+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
