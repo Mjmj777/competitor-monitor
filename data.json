@@ -1,7 +1,235 @@
 {
-  "generated_at": "2026-12-24T07:32:35.655917+00:00",
+  "generated_at": "2026-12-24T15:07:05.687878+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "93796a44703d8914",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "كلها بدون رسوم..0️⃣",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2136102464193429953",
+      "published": "2026-12-24T14:11:00+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "1f35bb86bef1821f",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "تمويلك الشخصي بنسبة ربح تنافسية.. حوّلي راتبك علينا وقدّمي عليه من تطبيقنا 📲",
+      "snippet": "",
+      "link": "https://m.facebook.com/stcbank/posts/pfbid02GaBm4ynGknbFRf56oLk8Nuv7D4vVtM9VRFxvXdGjZhsqucv6FjAgPWAP7aQBFEk9l",
+      "published": "2026-12-24T13:39:52+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "84d8c695fce8121c",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "تمويلك الشخصي بنسبة ربح تنافسية.. حوّلي راتبك علينا وقدّمي عليه من تطبيقنا 📲",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2136094094984388834",
+      "published": "2026-12-24T13:38:00+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "ca8a5c833ba61141",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "الإنماء باي",
+      "title": "خيارات شتوية تناسبك ❄️🤩 استمتع بخصم 15% على مشترياتك من الموقع الإلكتروني للدفة عند الدفع ببطاقات #الإنماء_باي كاش باك .",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhVUJJpGoYd",
+      "published": "2026-12-24T13:30:51+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "d546fe01426cc147",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "الإنماء باي",
+      "title": "خيارات شتوية تناسبك ❄️🤩 استمتع بخصم 15% على مشترياتك من الموقع الإلكتروني للدفة عند الدفع ببطاقات #الإنماء_باي كاش باك..",
+      "snippet": "",
+      "link": "https://m.facebook.com/AlinmaPaySA/posts/pfbid0krJc4degbtnsy848AERMPFVthrL3Tjsefr97KHWQX4Y1i1SiKb9hvosiFr9Rmb2Sl",
+      "published": "2026-12-24T13:30:50+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "4e0721e3f0ab81e3",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "الإنماء باي",
+      "title": "خيارات شتوية تناسبك ❄️🤩 استمتع بخصم 15% على مشترياتك من الموقع الإلكتروني للدفة عند الدفع ببطاقات #الإنماء_باي كاش باك #",
+      "snippet": "",
+      "link": "https://x.com/alinmapay/status/2136092099531375089",
+      "published": "2026-12-24T13:30:00+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "cd64866d0df9d280",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "D360 Bank",
+      "title": "لا يفوتك المليون والجوائز اللي معه 🤩 ‏كل اللي عليك تودع 1,000 ريال بحساب سنابل الادّخاري وبتزيد فرص فوزك. 😎 ‏ادّخر الي..",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhVQzOnN5HC",
+      "published": "2026-12-24T13:03:14+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "9e3a970740e5a366",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "موبايلي باي",
+      "title": "مبروك للفائزين اليوم: عمر بيك و جي مارك! 🎉 عقبال ما نشوف اسمك بين الفائزين! 🤩 حوّل دوليًا مع موبايلي باي وادخل السحب ا..",
+      "snippet": "",
+      "link": "https://m.facebook.com/mobilypay/posts/pfbid02vVTbzJdiG9JDTXELGD5aGUgyo8g4twucUMuPoPv2oaAsWQ1f3CdCPEiRrAtmpcK5l",
+      "published": "2026-12-24T13:00:24+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "47779caa712e3cf2",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "موبايلي باي",
+      "title": "مبروك للفائزين اليوم: عمر بيك و جي مارك! 🎉 عقبال ما نشوف اسمك بين الفائزين! 🤩 حوّل دوليًا مع موبايلي باي وادخل السحب ا..",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhVQpzaioUe",
+      "published": "2026-12-24T13:00:16+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "7cee49c182183f35",
+      "source_type": "social",
+      "platform": "tiktok",
+      "competitor": "D360 Bank",
+      "title": "‏لا يفوتك المليون والجوائز اللي معه 🤩 ‏كل اللي عليك تودع 1,000 ريال بحساب سنابل الادّخاري وبتزيد فرص فوزك. #fyp #بنك_d36",
+      "snippet": "",
+      "link": "https://www.tiktok.com/@d360bank/video/7722853826327268629",
+      "published": "2026-12-24T12:57:14+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "20e7a8e9737f7b47",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "اكتب لنا كم ثانية أخذ منك👀",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2136081827601297826",
+      "published": "2026-12-24T12:49:00+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "88719ec5b561f6e0",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "D360 Bank",
+      "title": "حوّل دوليًا، ويمكن يكون الفوز الكبير من نصيبك! 😍💸 حوالاتك الدولية تدخّلك السحب على جوائز نقدية بقيمة 445,000 ريال! 🌍...",
+      "snippet": "",
+      "link": "https://m.facebook.com/permalink.php?id=100064630305788&story_fbid=pfbid02gZJdEZbUKn3cmRRKtrDprVe1uKPdpJWZ6BZXVz3N3xtSzTXSfmzdoxk4iGAxfTeul",
+      "published": "2026-12-24T12:17:10+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "221e97c07dcecb3f",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "D360 Bank",
+      "title": "Send money. Get a chance to win big! 😍💸 Your international transfers can earn you entries into the draw for cash prize..",
+      "snippet": "",
+      "link": "https://m.facebook.com/permalink.php?id=100064630305788&story_fbid=pfbid02hQ81M9xjJib6BoNwTJ2nLKVcGfUr7sk6dZf7sodjL9vMPzLPKeZty3xsX4msg8y1l",
+      "published": "2026-12-24T12:16:06+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "d5fc03bb16afa031",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "برق",
+      "title": "⚡️⚡️",
+      "snippet": "",
+      "link": "https://m.facebook.com/usebarq/posts/pfbid02kyjJ4RiJ927NnNqzc77pp6saew2ZbT72Ugc4jwNZfpKDh58s7to4RP5A96B9MaAkl",
+      "published": "2026-12-24T11:15:55+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "313f96d3952f8ef9",
+      "source_type": "social",
+      "platform": "tiktok",
+      "competitor": "D360 Bank",
+      "title": "‏مليون ريال☝🏼 ‏وفوقها جوائز يومية وأسبوعية وشهرية تنتظرك إذا ادّخرت 1,000 ريال في حسابات سنابل الادّخارية. #fyp #d360 #ب",
+      "snippet": "",
+      "link": "https://www.tiktok.com/@d360bank/video/7722812108911545621",
+      "published": "2026-12-24T10:15:24+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "299d990f4bafe1b9",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "تقدر تأجّل طلعتك، تغيّر جدولك، وتكنسل مشوارك ✋🏻 بس إذا جاء وقت سداد الفاتورة سدّدها من محفظة urpay 📲💙",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhQCbQ-R9E5",
+      "published": "2026-12-24T10:00:03+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "328b3e005eefa279",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "تقدر تأجّل طلعتك، تغيّر جدولك، وتكنسل مشوارك ✋🏻 بس إذا جاء وقت سداد الفاتورة سدّدها من محفظة urpay",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2136039190538449020",
+      "published": "2026-12-24T10:00:00+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "84cb6226654e124b",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "برق",
+      "title": "⚡️",
+      "snippet": "",
+      "link": "https://m.facebook.com/usebarq/posts/pfbid037kY1j2Jt557tBAHjf9J2KhMfARkCgdsytuaKad3kNWzFfp3HsQF1vmxPxWAP5nKZl",
+      "published": "2026-12-24T09:45:49+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
+    {
+      "id": "b01bac78abe93f59",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "اليوربي",
+      "title": "Send more love back home to Pakistan with a great exchange rate from urpay! 💙 SAR 1 = PKR 74.25 Download urpay and send.",
+      "snippet": "",
+      "link": "https://m.facebook.com/urpay.sa/posts/pfbid0ZbzWa6cqT2STuEfU4z9hh46nEjUsVEt1vZgzSSTY3NwdYhYDKBQ2Jk5V6axej8p4l",
+      "published": "2026-12-24T09:20:01+00:00",
+      "first_seen": "2026-12-24T15:07:05.687878+00:00",
+      "baseline": false
+    },
     {
       "id": "e6d37a6ec98b39ed",
       "source_type": "social",
@@ -4826,18 +5054,6 @@
       "baseline": false
     },
     {
-      "id": "e311fdd1c1f77862",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "حوّل راتبك علينا وقدّم على تمويلنا الشخصي من التطبيق بنسبة ربح تنافسية وموافقة فورية 📲",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2131029920109481994",
-      "published": "2026-12-10T14:15:00+00:00",
-      "first_seen": "2026-12-10T17:55:36.615581+00:00",
-      "baseline": false
-    },
-    {
       "id": "0da9bea74a073b32",
       "source_type": "social",
       "platform": "x",
@@ -6943,18 +7159,6 @@
       "baseline": true
     },
     {
-      "id": "0cfc5457f9ccc8e9",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "أجهزتك من هواوي تجي معها هدايا رهيبة! 🎁 افتح متجر urpay واكتشف الأجهزة المختارة والهدايا اللي تجي معها",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2129108515767963804",
-      "published": "2026-12-05T07:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "e89d63d69a761c3f",
       "source_type": "social",
       "platform": "facebook",
@@ -7231,18 +7435,6 @@
       "baseline": true
     },
     {
-      "id": "9af6b18fe49d57ee",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "قهوة الجمعة ما تكمل بدون حلا 🍪☕️",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2128806522952040622",
-      "published": "2026-12-04T11:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "9fd2d0fd8c0e5185",
       "source_type": "social",
       "platform": "x",
@@ -7251,18 +7443,6 @@
       "snippet": "",
       "link": "https://x.com/tiqmo/status/2128806735892939144",
       "published": "2026-12-04T11:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "bc0e0f7894827884",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "انتظر لا تتقهوى..👀",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2128781281416598009",
-      "published": "2026-12-04T09:19:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -8415,18 +8595,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DgSokU3Aaw7",
       "published": "2026-11-28T16:00:08+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "573732ca2af8652e",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "اشحن سوا بالمبلغ اللي يناسبك من تطبيقنا 📲",
-      "snippet": "",
-      "link": "https://m.facebook.com/stcbank/posts/pfbid0TWTue4nwmh6617BPGiMbmXpQXYwEvfTzboMEbtSXt46NTSSHUN5AhpcBw3jMd9Svl",
-      "published": "2026-11-28T16:00:06+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -10015,30 +10183,6 @@
       "baseline": true
     },
     {
-      "id": "503aa3bcdc1ec9af",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "برق",
-      "title": "اللي يستلم الكشته من أولها للآخرها🥘",
-      "snippet": "",
-      "link": "https://www.facebook.com/reel/1828676071777144/",
-      "published": "2026-11-19T15:40:54+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "2436b01a1f8405cb",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "برق",
-      "title": "Barq Posted",
-      "snippet": "",
-      "link": "https://www.facebook.com/reel/1510314134302205/",
-      "published": "2026-11-19T15:40:38+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "bd64cd85c7e970b0",
       "source_type": "social",
       "platform": "instagram",
@@ -10107,42 +10251,6 @@
       "snippet": "",
       "link": "https://x.com/alinmapay/status/2123406679173665062",
       "published": "2026-11-19T13:22:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "5a411357b75f5f84",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "الإنماء باي",
-      "title": "اضغط على الصورة وتعرّف على خطوات إرسال وسحب الأموال من محفظة الأبناء إلى محفظة ولي الأمر بكل سهولة مع #الإنماء_باي 🧑‍🧑‍🧒",
-      "snippet": "",
-      "link": "https://x.com/alinmapay/status/2123406012745171425",
-      "published": "2026-11-19T13:20:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "4e4a60bbd76811a0",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "حوالتك الدولية ما تحتاج تشغل بالك فيها كثير 😌 أنجزها من محفظة urpay وحوّل إلى أكثر من 150 دولة 💙",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/Df60N5fi16W",
-      "published": "2026-11-19T10:00:12+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "ee91059b6dedcdee",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "اليوربي",
-      "title": "حوالتك الدولية ما تحتاج تشغل بالك فيها كثير 😌 أنجزها من محفظة urpay وحوّل إلى أكثر من 150 دولة 💙",
-      "snippet": "",
-      "link": "https://m.facebook.com/urpay.sa/posts/pfbid0fb3SYGXJpqRJSkEPFJSGn4HjzGXfbHXrjMgeWaZDu5EZrx7VYaGbUHWXCcf5geCBl",
-      "published": "2026-11-19T10:00:06+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -10843,18 +10951,6 @@
       "baseline": true
     },
     {
-      "id": "f594784131ddafe5",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "الإنماء باي",
-      "title": "আপনার প্রিয়জনদের কাছে টাকা পাঠান দ্রুত ও সহজে, আলিনমা পে-এর মাধ্যমে। 💜",
-      "snippet": "",
-      "link": "https://m.facebook.com/AlinmaPaySA/posts/pfbid02HKC266pyURYASizV7J2pbtYHLFkSGvCrTGwHHhehxXqkF6eEFNVsFTtp2qrZVThzl",
-      "published": "2026-11-11T13:09:22+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "d342c3632ebe767a",
       "source_type": "social",
       "platform": "tiktok",
@@ -11011,18 +11107,6 @@
       "baseline": true
     },
     {
-      "id": "32f6a8f8fc76704c",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "الإنماء باي",
-      "title": "قائمة مهامك تطول، بس إنجازها يخلص على طول 👌 أنجزي كل اللي عليك من تطبيق #الإنماء_باي 💜 #محفظتك_اليومية",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfhSC-8FwLN",
-      "published": "2026-11-09T12:00:40+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "42432229dc490b2d",
       "source_type": "social",
       "platform": "facebook",
@@ -11091,18 +11175,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/mobilypay/posts/pfbid0D9qQPFZi1g5s8wDcNuYhUjwf3cJUWKVH1rgM4oa8tvmTEebHJap2AFoQVqQjuUs6l",
       "published": "2026-11-07T17:16:29+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "bd442db5c45f77b9",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "موبايلي باي",
-      "title": "نشوف قوّة ملاحظتك 👀 كم ثانية تحتاج عشان تطلّع الفروقات الخمس؟ 😎",
-      "snippet": "",
-      "link": "https://m.facebook.com/mobilypay/posts/pfbid02xfa49UqQGkprGJ1TprhXYrAvRKzsmabxL38UNo3WVeijA1DDSLverraLjjqTjNkFl",
-      "published": "2026-11-07T14:58:03+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -11199,18 +11271,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@mobilypay/video/7704741645291392263",
       "published": "2026-11-05T17:32:44+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "65a49fa467f69df1",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "موبايلي باي",
-      "title": "من خبر الفوز إلى استلام البيت! 🤩🏠 شاركنا فائزنا الثاني مد حسين فرحته ببيت العمر 💚🩵 شوفوا اللقاء، وباقي 4 بيوت ممكن و...",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfXiOGlIAFe",
-      "published": "2026-11-05T17:11:54+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -13375,18 +13435,6 @@
       "baseline": true
     },
     {
-      "id": "931b1cd0eeff2188",
-      "source_type": "social",
-      "platform": "tiktok",
-      "competitor": "D360 Bank",
-      "title": "‏اذا عندك فاتورة عندك فرصة 😉 ‏سدد فواتيرك عبر تطبيقنا وادخل السحب اليومي على 1,000 ريال 🤳🏻 #بنك_d360 #سداد ##اكسبلور##fy",
-      "snippet": "",
-      "link": "https://www.tiktok.com/@d360bank/video/7677236054688156948",
-      "published": "2026-08-23T14:37:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "3a7f4430034fc8ba",
       "source_type": "social",
       "platform": "tiktok",
@@ -13611,18 +13659,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@urpay.sa/video/7673528029661924626",
       "published": "2026-08-13T14:47:54+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "0f301cc9455a1722",
-      "source_type": "social",
-      "platform": "tiktok",
-      "competitor": "D360 Bank",
-      "title": "‏طلباتك من نايس ون صارت أوفر 🤩 @Niceonesa | نايس ون  #نايس_ون #fyp #explor #بنك_d360",
-      "snippet": "",
-      "link": "https://www.tiktok.com/@d360bank/video/7673099794054761748",
-      "published": "2026-08-12T11:06:10+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
