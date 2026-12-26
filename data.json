@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-26T19:06:16.575173+00:00",
+  "generated_at": "2026-12-26T22:52:25.281641+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "861cace0c72644d6",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "ወደ ኢትዮጵያ ገንዘብ መላክ ከ STC Bank ጋር ይበልጥ ቀላል ነው። 🇪🇹",
+      "snippet": "",
+      "link": "https://m.facebook.com/stcbank/posts/pfbid02bwrH3wAiGUHWT3JzN6GYkH397m3C4hnbNeDpmaPWvxX8FcKVK6EqJqbMbxoNWPsZl",
+      "published": "2026-12-26T21:14:33+00:00",
+      "first_seen": "2026-12-26T22:52:25.281641+00:00",
+      "baseline": false
+    },
+    {
+      "id": "19eb03235e0e5bd5",
+      "source_type": "social",
+      "platform": "tiktok",
+      "competitor": "STC Bank",
+      "title": "خليناها تربل من 24 فايز إلى 72 فايز في اليوم مع حساب مكسب أودع وفالك المكسب  #tiktoklongs #ترند #حساب_مكسب",
+      "snippet": "",
+      "link": "https://www.tiktok.com/@stcbank_ksa/video/7723693601233833222",
+      "published": "2026-12-26T19:16:07+00:00",
+      "first_seen": "2026-12-26T22:52:25.281641+00:00",
+      "baseline": false
+    },
     {
       "id": "9733c653fafe8b96",
       "source_type": "social",
@@ -48,6 +72,18 @@
       "link": "https://m.facebook.com/urpay.sa/posts/pfbid0EtzU9XtKTRjPAiKkTsbVPVzA5jfGuZ5gSSmLfaj677dCBWMa6YNiSFMueN3rCND2l",
       "published": "2026-12-26T17:49:24+00:00",
       "first_seen": "2026-12-26T19:06:16.575173+00:00",
+      "baseline": false
+    },
+    {
+      "id": "de9f9f31fdfb9e44",
+      "source_type": "social",
+      "platform": "tiktok",
+      "competitor": "D360 Bank",
+      "title": "‏فرصة لأسهل مليون وجوائز تسبق المليون 🤩 ‏ادّخر 1,000 ريال أو أكثر في حسابات سنابل الادّخارية وادخل السحب #fyp #بنك_d360 ",
+      "snippet": "",
+      "link": "https://www.tiktok.com/@d360bank/video/7723671168938478869",
+      "published": "2026-12-26T17:49:02+00:00",
+      "first_seen": "2026-12-26T22:52:25.281641+00:00",
       "baseline": false
     },
     {
@@ -1755,6 +1791,17 @@
       "baseline": false
     },
     {
+      "id": "d76e6fe2df8ee678",
+      "source_type": "website",
+      "platform": null,
+      "competitor": "D360 Bank",
+      "title": "اربح مليون ريال مع سنابل10 مارس 2027",
+      "snippet": "اربح مليون ريال مع سنابل10 مارس 2027",
+      "link": "https://d360.com/ar/offers/sanabil-millionaire-savings-offer",
+      "first_seen": "2026-12-21T18:48:15.214149+00:00",
+      "baseline": false
+    },
+    {
       "id": "d98baba83c062322",
       "source_type": "social",
       "platform": "x",
@@ -3360,17 +3407,6 @@
       "link": "https://www.instagram.com/p/DhDnNa6tXG4",
       "published": "2026-12-17T16:32:14+00:00",
       "first_seen": "2026-12-17T20:38:54.928896+00:00",
-      "baseline": false
-    },
-    {
-      "id": "267ef56e0cd25629",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "D360 Bank",
-      "title": "عرض الاسترداد النقدي لرواتب العمالة30 سبتمر 2026",
-      "snippet": "عرض الاسترداد النقدي لرواتب العمالة30 سبتمر 2026",
-      "link": "https://d360.com/ar/offers/workers-salary-offer",
-      "first_seen": "2026-12-17T16:04:31.513819+00:00",
       "baseline": false
     },
     {
@@ -6522,35 +6558,13 @@
       "baseline": true
     },
     {
-      "id": "e6d0d7e906163867",
+      "id": "ff2f33372cac79cc",
       "source_type": "website",
       "platform": null,
       "competitor": "D360 Bank",
-      "title": "السحب اليومي على 1000 ريال سعودي لفواتير سداد31 ديسمبر 2026",
-      "snippet": "السحب اليومي على 1000 ريال سعودي لفواتير سداد31 ديسمبر 2026",
-      "link": "https://d360.com/ar/offers/sadad-offer",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "350273284f7bf397",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "D360 Bank",
-      "title": "أرباح حتى 6% مع حساب سنابل اليومي4 يناير 2027",
-      "snippet": "أرباح حتى 6% مع حساب سنابل اليومي4 يناير 2027",
-      "link": "https://d360.com/ar/offers/sanabil-daily-6-offer",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "c83dab38b0104f11",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "D360 Bank",
-      "title": "12 راتب علينا مع مساند!31 ديسمبر 2026",
-      "snippet": "12 راتب علينا مع مساند!31 ديسمبر 2026",
-      "link": "https://d360.com/ar/offers/musaned-offer",
+      "title": "احصل على أرباح سنوية تصل إلى 7% مع حساب سنابل الشهري1 مارس 2027",
+      "snippet": "احصل على أرباح سنوية تصل إلى 7% مع حساب سنابل الشهري1 مارس 2027",
+      "link": "https://d360.com/ar/offers/sanabil-monthly-7-offer",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -6577,13 +6591,35 @@
       "baseline": true
     },
     {
-      "id": "255c138a1c753dbb",
+      "id": "350273284f7bf397",
       "source_type": "website",
       "platform": null,
       "competitor": "D360 Bank",
-      "title": "عرض شي إن31 ديسمبر 2026",
-      "snippet": "عرض شي إن31 ديسمبر 2026",
-      "link": "https://d360.com/ar/offers/shein-offer",
+      "title": "أرباح حتى 6% مع حساب سنابل اليومي4 يناير 2027",
+      "snippet": "أرباح حتى 6% مع حساب سنابل اليومي4 يناير 2027",
+      "link": "https://d360.com/ar/offers/sanabil-daily-6-offer",
+      "first_seen": "2026-12-08T13:19:53.759916+00:00",
+      "baseline": true
+    },
+    {
+      "id": "c83dab38b0104f11",
+      "source_type": "website",
+      "platform": null,
+      "competitor": "D360 Bank",
+      "title": "12 راتب علينا مع مساند!31 ديسمبر 2026",
+      "snippet": "12 راتب علينا مع مساند!31 ديسمبر 2026",
+      "link": "https://d360.com/ar/offers/musaned-offer",
+      "first_seen": "2026-12-08T13:19:53.759916+00:00",
+      "baseline": true
+    },
+    {
+      "id": "e6d0d7e906163867",
+      "source_type": "website",
+      "platform": null,
+      "competitor": "D360 Bank",
+      "title": "السحب اليومي على 1000 ريال سعودي لفواتير سداد31 ديسمبر 2026",
+      "snippet": "السحب اليومي على 1000 ريال سعودي لفواتير سداد31 ديسمبر 2026",
+      "link": "https://d360.com/ar/offers/sadad-offer",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -6610,6 +6646,17 @@
       "baseline": true
     },
     {
+      "id": "255c138a1c753dbb",
+      "source_type": "website",
+      "platform": null,
+      "competitor": "D360 Bank",
+      "title": "عرض شي إن31 ديسمبر 2026",
+      "snippet": "عرض شي إن31 ديسمبر 2026",
+      "link": "https://d360.com/ar/offers/shein-offer",
+      "first_seen": "2026-12-08T13:19:53.759916+00:00",
+      "baseline": true
+    },
+    {
       "id": "6533d33f866b77be",
       "source_type": "website",
       "platform": null,
@@ -6617,17 +6664,6 @@
       "title": "عرض سارابيث31 يناير 2027",
       "snippet": "عرض سارابيث31 يناير 2027",
       "link": "https://d360.com/ar/offers/sarabeths-offer",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "60ca6580f1d4c85a",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "D360 Bank",
-      "title": "عرض شمالات31 يناير 2027",
-      "snippet": "عرض شمالات31 يناير 2027",
-      "link": "https://d360.com/ar/offers/shamalat-offer",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -7323,18 +7359,6 @@
       "snippet": "",
       "link": "https://x.com/tiqmo/status/2129591893847834625",
       "published": "2026-12-06T15:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "29dc3f9d5ccfccaf",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "كل ساعة فرصة جديدة للفوز مع حساب مكسب⏳ افتح حسابك وفالك المكسب 💰",
-      "snippet": "",
-      "link": "https://www.facebook.com/reel/1510601024316214/",
-      "published": "2026-12-06T14:57:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -12787,18 +12811,6 @@
       "baseline": true
     },
     {
-      "id": "dbd4f87d1054f9b5",
-      "source_type": "social",
-      "platform": "tiktok",
-      "competitor": "STC Bank",
-      "title": "ثلاثة أيام جمعتنا بشركائنا وزوّارنا 💜 #STCBank #fyp #اكسبلور",
-      "snippet": "",
-      "link": "https://www.tiktok.com/@stcbank_ksa/video/7686208394503687444",
-      "published": "2026-09-16T18:54:15+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "7e27363506f82f8e",
       "source_type": "social",
       "platform": "tiktok",
@@ -13143,18 +13155,6 @@
       "snippet": "",
       "link": "https://x.com/MobilyPay/status/2095147423450513681",
       "published": "2026-09-02T13:50:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "57009df7b6abca9d",
-      "source_type": "social",
-      "platform": "tiktok",
-      "competitor": "D360 Bank",
-      "title": "تدري وش اللي أحسن من السفر؟  بطاقة تشيل عنك رسوم فرق العملة 😎🧡 #بنك_D360 #fyb #اكسبلور",
-      "snippet": "",
-      "link": "https://www.tiktok.com/@d360bank/video/7680911473908010260",
-      "published": "2026-09-02T12:19:28+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
