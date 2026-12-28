@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-28T01:23:02.105616+00:00",
+  "generated_at": "2026-12-28T08:51:33.376303+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "2265466d8bf9faab",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "We’ve tripled it From 24 to 72 winners every day with the Multiplier Account Deposit now and you could be next💰",
+      "snippet": "",
+      "link": "https://www.facebook.com/reel/1693428948927948/",
+      "published": "2026-12-28T08:04:49+00:00",
+      "first_seen": "2026-12-28T08:51:33.376303+00:00",
+      "baseline": false
+    },
+    {
+      "id": "49281b1f5040b18d",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "D360 Bank",
+      "title": "المستقبل حاضرنا اللي نعيشه اليوم 🇸🇦🧡 مع عام الذكاء الاصطناعي 2026، السعودية تخطّط لقدّام",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dhe_ZDENMV0",
+      "published": "2026-12-28T07:41:59+00:00",
+      "first_seen": "2026-12-28T08:51:33.376303+00:00",
+      "baseline": false
+    },
+    {
+      "id": "6ae9488a47f2a665",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "ألف مبروك لفائزنا الـ26 بجائزة 1,000 ريال! 🎉💙 باقي 5 فائزين، ويمكن تكون أنت واحد منهم! 👀 حوّل دوليًا مع urpay وادخل السح",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2137428338889101386",
+      "published": "2026-12-28T06:00:00+00:00",
+      "first_seen": "2026-12-28T08:51:33.376303+00:00",
+      "baseline": false
+    },
+    {
+      "id": "7abefe7222111187",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "اليوربي",
+      "title": "Congratulations to our 26th winner of SAR 1,000! 🎉💙 5 more winners to go, and you could be one of them! 👀 Send money...",
+      "snippet": "",
+      "link": "https://m.facebook.com/urpay.sa/posts/pfbid02camHJuYjjXqNbsorx14tBPYBwbAEG88XGzrhBfQ5uaKDgwHm2QAh1Y7F2JVtejAol",
+      "published": "2026-12-28T05:54:43+00:00",
+      "first_seen": "2026-12-28T08:51:33.376303+00:00",
+      "baseline": false
+    },
+    {
+      "id": "dc05c77d4dfc4d6f",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "ألف مبروك لفائزنا الـ26 بجائزة 1,000 ريال! 🎉💙 باقي 5 فائزين، ويمكن تكون أنت واحد منهم! 👀 حوّل دوليًا مع urpay وادخل ا...",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dhey_HDRx9M",
+      "published": "2026-12-28T05:53:29+00:00",
+      "first_seen": "2026-12-28T08:51:33.376303+00:00",
+      "baseline": false
+    },
     {
       "id": "fb41f43abbe0ca18",
       "source_type": "social",
@@ -859,7 +919,7 @@
       "source_type": "social",
       "platform": "x",
       "competitor": "STC Bank",
-      "title": "خليناها تربل من 24 فايز إلى 72 فايز في اليوم مع حساب مكسب أودع وفالك المكسب 💰",
+      "title": "Pinned: خليناها تربل من 24 فايز إلى 72 فايز في اليوم مع حساب مكسب أودع وفالك المكسب 💰",
       "snippet": "",
       "link": "https://x.com/stcbank_ksa/status/2136437356768977362",
       "published": "2026-12-25T12:22:00+00:00",
@@ -5690,18 +5750,6 @@
       "baseline": false
     },
     {
-      "id": "2059496833c3a12b",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "لكل متقاعد.. تمويل سمارت يعطيك حتى 50,000 ⃁ وبموافقة فورية 📲",
-      "snippet": "",
-      "link": "https://www.facebook.com/reel/30049052614690158/",
-      "published": "2026-12-11T15:00:38+00:00",
-      "first_seen": "2026-12-12T02:38:02.967062+00:00",
-      "baseline": false
-    },
-    {
       "id": "12e217e81aadd27f",
       "source_type": "social",
       "platform": "facebook",
@@ -7387,18 +7435,6 @@
       "baseline": true
     },
     {
-      "id": "adb950d540998646",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "أسماء جديدة دخلت قائمة المحظوظين 😎💙 مبروك لكل اللي فازوا معنا وعقبالكم في المرات الجاية",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2129882359595991098",
-      "published": "2026-12-07T10:15:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "3a55aad7341ff425",
       "source_type": "social",
       "platform": "facebook",
@@ -8839,18 +8875,6 @@
       "baseline": true
     },
     {
-      "id": "3af7f612ce18098e",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "لا تحسب حساب رسوم إصدارها ✋🏻 بطاقة Visa Platinum من urpay بمزايا متعددة وتجديد سنوي مجاني 😍💙 أصدرها الحين 💳",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DgX5EhfEbF1",
-      "published": "2026-11-30T17:00:06+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "251f082a64d41ab4",
       "source_type": "social",
       "platform": "facebook",
@@ -8991,18 +9015,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DgW9XoepabO",
       "published": "2026-11-30T08:18:51+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "b69161496aa87aef",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "اليوربي",
-      "title": "لاتفوتك عروض هواوي الحصرية 🤩 تلقاها في متجر urpay ومعها هدية تعجبــــــــك! العرض لفترة محدودة حتى نفاذ الكمية 📲💙",
-      "snippet": "",
-      "link": "https://www.facebook.com/reel/2286626065235326/",
-      "published": "2026-11-29T17:00:11+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
