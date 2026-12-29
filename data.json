@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-29T02:52:43.071183+00:00",
+  "generated_at": "2026-12-29T10:42:04.731697+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "997df2d75d884eef",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "اشحني رصيد stc بسرعة وسهولة من محفظة urpay 📲💙",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dhfca06R8ww",
+      "published": "2026-12-29T10:00:02+00:00",
+      "first_seen": "2026-12-29T10:42:04.731697+00:00",
+      "baseline": false
+    },
+    {
+      "id": "b0ac12540fda8630",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "اشحني رصيد stc بسرعة وسهولة من محفظة urpay 📲",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2137851129211834504",
+      "published": "2026-12-29T10:00:00+00:00",
+      "first_seen": "2026-12-29T10:42:04.731697+00:00",
+      "baseline": false
+    },
+    {
+      "id": "093276d101d5e08d",
+      "source_type": "social",
+      "platform": "tiktok",
+      "competitor": "D360 Bank",
+      "title": "‏فوزية لها من اسمها نصيب 😍 ‏ألف مبروك لفوزية هاشم، الفائزة بجائزة iPhone Duo في السحب الأسبوعي لحملة أسهل مليون من بنك D",
+      "snippet": "",
+      "link": "https://www.tiktok.com/@d360bank/video/7724653401128094996",
+      "published": "2026-12-29T09:20:35+00:00",
+      "first_seen": "2026-12-29T10:42:04.731697+00:00",
+      "baseline": false
+    },
+    {
+      "id": "c4446a13717b44cf",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "D360 Bank",
+      "title": "Transfer Abroad and Win Big 😍🌍 Your transfer abroad gives you the chance to enter the draw to win cash prizes worth SA..",
+      "snippet": "",
+      "link": "https://m.facebook.com/permalink.php?id=100064630305788&story_fbid=pfbid02WrYjgrvXKCdUQ2tekCqqgZtW4dEheyXdrW8ZvUhudG3ZgENaL76ajB5efEXt6Cwql",
+      "published": "2026-12-29T09:10:01+00:00",
+      "first_seen": "2026-12-29T10:42:04.731697+00:00",
+      "baseline": false
+    },
+    {
+      "id": "1ef9ba534bc8c5fd",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "D360 Bank",
+      "title": "Transfer Abroad and Win Big 😍🌍 Your transfer abroad gives you the chance to enter the draw to win cash prizes worth SA..",
+      "snippet": "",
+      "link": "https://m.facebook.com/permalink.php?id=100064630305788&story_fbid=pfbid0iAuFp7nCFDStAcQiKjZ22ptpnAXWikqdMZfjzpj8vPNZWgUANUwTqUhcZVYTbzBLl",
+      "published": "2026-12-29T09:08:39+00:00",
+      "first_seen": "2026-12-29T10:42:04.731697+00:00",
+      "baseline": false
+    },
     {
       "id": "406bc3073781a29c",
       "source_type": "social",
@@ -2643,17 +2703,6 @@
       "baseline": false
     },
     {
-      "id": "d76e6fe2df8ee678",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "D360 Bank",
-      "title": "اربح مليون ريال مع سنابل10 مارس 2027",
-      "snippet": "اربح مليون ريال مع سنابل10 مارس 2027",
-      "link": "https://d360.com/ar/offers/sanabil-millionaire-savings-offer",
-      "first_seen": "2026-12-21T18:48:15.214149+00:00",
-      "baseline": false
-    },
-    {
       "id": "d98baba83c062322",
       "source_type": "social",
       "platform": "x",
@@ -4259,6 +4308,17 @@
       "link": "https://www.instagram.com/p/DhDnNa6tXG4",
       "published": "2026-12-17T16:32:14+00:00",
       "first_seen": "2026-12-17T20:38:54.928896+00:00",
+      "baseline": false
+    },
+    {
+      "id": "267ef56e0cd25629",
+      "source_type": "website",
+      "platform": null,
+      "competitor": "D360 Bank",
+      "title": "عرض الاسترداد النقدي لرواتب العمالة30 سبتمر 2026",
+      "snippet": "عرض الاسترداد النقدي لرواتب العمالة30 سبتمر 2026",
+      "link": "https://d360.com/ar/offers/workers-salary-offer",
+      "first_seen": "2026-12-17T16:04:31.513819+00:00",
       "baseline": false
     },
     {
@@ -7218,35 +7278,13 @@
       "baseline": true
     },
     {
-      "id": "ff2f33372cac79cc",
+      "id": "e6d0d7e906163867",
       "source_type": "website",
       "platform": null,
       "competitor": "D360 Bank",
-      "title": "احصل على أرباح سنوية تصل إلى 7% مع حساب سنابل الشهري1 مارس 2027",
-      "snippet": "احصل على أرباح سنوية تصل إلى 7% مع حساب سنابل الشهري1 مارس 2027",
-      "link": "https://d360.com/ar/offers/sanabil-monthly-7-offer",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "2ac4f6792777b9bb",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "D360 Bank",
-      "title": "1,000 ريال يوميًا على الحوالات الدولية عبر \"موني جرام\"31 ديسمبر 2026",
-      "snippet": "1,000 ريال يوميًا على الحوالات الدولية عبر \"موني جرام\"31 ديسمبر 2026",
-      "link": "https://d360.com/ar/offers/internationaltransfer-draw-offer",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "fdc18986a60cea2b",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "D360 Bank",
-      "title": "جوائز نقدية بقيمة 445,000 ريال على الحوالات الدولية31 يناير 2027",
-      "snippet": "جوائز نقدية بقيمة 445,000 ريال على الحوالات الدولية31 يناير 2027",
-      "link": "https://d360.com/ar/offers/international-transfer-big-raffle-offer",
+      "title": "السحب اليومي على 1000 ريال سعودي لفواتير سداد31 ديسمبر 2026",
+      "snippet": "السحب اليومي على 1000 ريال سعودي لفواتير سداد31 ديسمبر 2026",
+      "link": "https://d360.com/ar/offers/sadad-offer",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -7273,13 +7311,35 @@
       "baseline": true
     },
     {
-      "id": "e6d0d7e906163867",
+      "id": "2ac4f6792777b9bb",
       "source_type": "website",
       "platform": null,
       "competitor": "D360 Bank",
-      "title": "السحب اليومي على 1000 ريال سعودي لفواتير سداد31 ديسمبر 2026",
-      "snippet": "السحب اليومي على 1000 ريال سعودي لفواتير سداد31 ديسمبر 2026",
-      "link": "https://d360.com/ar/offers/sadad-offer",
+      "title": "1,000 ريال يوميًا على الحوالات الدولية عبر \"موني جرام\"31 ديسمبر 2026",
+      "snippet": "1,000 ريال يوميًا على الحوالات الدولية عبر \"موني جرام\"31 ديسمبر 2026",
+      "link": "https://d360.com/ar/offers/internationaltransfer-draw-offer",
+      "first_seen": "2026-12-08T13:19:53.759916+00:00",
+      "baseline": true
+    },
+    {
+      "id": "fdc18986a60cea2b",
+      "source_type": "website",
+      "platform": null,
+      "competitor": "D360 Bank",
+      "title": "جوائز نقدية بقيمة 445,000 ريال على الحوالات الدولية31 يناير 2027",
+      "snippet": "جوائز نقدية بقيمة 445,000 ريال على الحوالات الدولية31 يناير 2027",
+      "link": "https://d360.com/ar/offers/international-transfer-big-raffle-offer",
+      "first_seen": "2026-12-08T13:19:53.759916+00:00",
+      "baseline": true
+    },
+    {
+      "id": "255c138a1c753dbb",
+      "source_type": "website",
+      "platform": null,
+      "competitor": "D360 Bank",
+      "title": "عرض شي إن31 ديسمبر 2026",
+      "snippet": "عرض شي إن31 ديسمبر 2026",
+      "link": "https://d360.com/ar/offers/shein-offer",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -7306,17 +7366,6 @@
       "baseline": true
     },
     {
-      "id": "255c138a1c753dbb",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "D360 Bank",
-      "title": "عرض شي إن31 ديسمبر 2026",
-      "snippet": "عرض شي إن31 ديسمبر 2026",
-      "link": "https://d360.com/ar/offers/shein-offer",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "6533d33f866b77be",
       "source_type": "website",
       "platform": null,
@@ -7324,6 +7373,17 @@
       "title": "عرض سارابيث31 يناير 2027",
       "snippet": "عرض سارابيث31 يناير 2027",
       "link": "https://d360.com/ar/offers/sarabeths-offer",
+      "first_seen": "2026-12-08T13:19:53.759916+00:00",
+      "baseline": true
+    },
+    {
+      "id": "60ca6580f1d4c85a",
+      "source_type": "website",
+      "platform": null,
+      "competitor": "D360 Bank",
+      "title": "عرض شمالات31 يناير 2027",
+      "snippet": "عرض شمالات31 يناير 2027",
+      "link": "https://d360.com/ar/offers/shamalat-offer",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -7647,18 +7707,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@alinmapay/video/7716581905159769364",
       "published": "2026-12-07T15:18:59+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "09fabf183d7042a9",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "اشحن خطك من محفظة urpay مع أي مزود خدمة 📲",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2129939000920064058",
-      "published": "2026-12-07T14:00:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -8823,18 +8871,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/urpay.sa/posts/pfbid02MhmhbRtDDMqNicxAWpTgB2MkyHRJogd13EhCQsVkVmccEY4yfy8ineTrVcDfTAmkl",
       "published": "2026-12-02T17:01:58+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "d06bb8e278f7c1ff",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "حوّل لمستخدمي urpay من محفظتك بكل سهولة 📲💙",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DgdCnbAiNRd",
-      "published": "2026-12-02T17:00:01+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -12951,18 +12987,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@mobilypay/video/7685858208379931911",
       "published": "2026-09-15T20:15:34+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "fcff97acf09d3b64",
-      "source_type": "social",
-      "platform": "tiktok",
-      "competitor": "D360 Bank",
-      "title": "اللي مرّ علينا وصمّم شنطته 🖌️🧵 صوّروا لنا ابدعاتكم تحت 👇🏻 #money2020  #بنك_d360 #fyp #blowthisup",
-      "snippet": "",
-      "link": "https://www.tiktok.com/@d360bank/video/7685788378754747668",
-      "published": "2026-09-15T15:44:22+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
