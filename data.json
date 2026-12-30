@@ -1,7 +1,151 @@
 {
-  "generated_at": "2026-12-30T06:56:41.373334+00:00",
+  "generated_at": "2026-12-30T14:58:34.036295+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "40f40843947596d2",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "الإنماء باي",
+      "title": "لا تتفاعل مع الرسائل الوهمية اللي تطلب منك تحويل مبلغ لاستلام أي جائزة، واحذر منهم وبلّغ الجهات المختصة 🚨",
+      "snippet": "",
+      "link": "https://x.com/alinmapay/status/2138284678062756124",
+      "published": "2026-12-30T14:42:00+00:00",
+      "first_seen": "2026-12-30T14:58:34.036295+00:00",
+      "baseline": false
+    },
+    {
+      "id": "f77220d5e91a27be",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "برق",
+      "title": "اشتراكاتك تديرها على كيفك..⚡",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dhk3IPnx84M",
+      "published": "2026-12-30T14:25:05+00:00",
+      "first_seen": "2026-12-30T14:58:34.036295+00:00",
+      "baseline": false
+    },
+    {
+      "id": "9d008bee6a0cc682",
+      "source_type": "social",
+      "platform": "tiktok",
+      "competitor": "D360 Bank",
+      "title": "‏نبشركم، عبدالله المهنا رد علينا 😂 ‏وبشّرناه بمضاعفة رصيده في حسابه الادخاري بـ20 ألف ريال! #d360 #بنك_d360",
+      "snippet": "",
+      "link": "https://www.tiktok.com/@d360bank/video/7725100716695670036",
+      "published": "2026-12-30T14:16:18+00:00",
+      "first_seen": "2026-12-30T14:58:34.036295+00:00",
+      "baseline": false
+    },
+    {
+      "id": "3a6be95d37d621b4",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "تيقمو",
+      "title": "Make Every Payment Count! 🎁⁣ Pay your bills using tiqmo SADAD and turn your everyday payments into more chances to win .",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dhk0TAuj7YC",
+      "published": "2026-12-30T14:00:24+00:00",
+      "first_seen": "2026-12-30T14:58:34.036295+00:00",
+      "baseline": false
+    },
+    {
+      "id": "a4d4a6cb708ce828",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "تيقمو",
+      "title": "Make Every Payment Count! 🎁 Pay your bills using tiqmo SADAD and turn your everyday payments into more chances to win w.",
+      "snippet": "",
+      "link": "https://m.facebook.com/Tiqmoksa/posts/pfbid0v2vgMPtYetjwfQEuzTqvo1sFqMP6xP7iMmN2RoRpDaHRh92bBriuwDp8EALJsk8tl",
+      "published": "2026-12-30T14:00:03+00:00",
+      "first_seen": "2026-12-30T14:58:34.036295+00:00",
+      "baseline": false
+    },
+    {
+      "id": "f01761d98576aa02",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "تيقمو",
+      "title": "خلّ كل سداد يفرق! 🎁 سدّد فواتيرك باستخدام سداد تكمو وحوّل مدفوعاتك اليومية إلى فرص أكثر للفوز بجوائز أسبوعية بقيمة مليون",
+      "snippet": "",
+      "link": "https://x.com/tiqmo/status/2138274101932491167",
+      "published": "2026-12-30T14:00:00+00:00",
+      "first_seen": "2026-12-30T14:58:34.036295+00:00",
+      "baseline": false
+    },
+    {
+      "id": "1c481eeb2e9a51e9",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "D360 Bank",
+      "title": "‏دفع راتب وربح 12 راتب 🤩 ‏ادفع رواتب عمالتك المنزلية عبر خدمة مساند من تطبيقنا، وادخل السحب على 12 راتب 🤳🏻",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dhkn68ctXbs",
+      "published": "2026-12-30T12:12:32+00:00",
+      "first_seen": "2026-12-30T14:58:34.036295+00:00",
+      "baseline": false
+    },
+    {
+      "id": "d44b672855fdabda",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "لو قالوا لك اختر طلعة وحدة بهالأجواء؟ 🌧️",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2138216071073333457",
+      "published": "2026-12-30T10:10:00+00:00",
+      "first_seen": "2026-12-30T14:58:34.036295+00:00",
+      "baseline": false
+    },
+    {
+      "id": "dbbb2dc685e5eee1",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "D360 Bank",
+      "title": "‏سنة جديدة، ووعي أكثر 🔐 ‏احمِ بياناتك، ولا تثق بالروابط والرسائل المجهولة، وتأكد قبل أي خطوة ☝🏻",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhkPRwsNlG8",
+      "published": "2026-12-30T08:55:30+00:00",
+      "first_seen": "2026-12-30T14:58:34.036295+00:00",
+      "baseline": false
+    },
+    {
+      "id": "98525f0ba9f53584",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "الألف الجاية لمين؟ 👀 حوّل دوليًا مع urpay وادخل السحب اليومي على ١٬٠٠٠ ريال",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhkKOtYRnMY",
+      "published": "2026-12-30T08:15:03+00:00",
+      "first_seen": "2026-12-30T14:58:34.036295+00:00",
+      "baseline": false
+    },
+    {
+      "id": "55ecebf9857d0052",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "الألف الجاية لمين؟ 👀 حوّل دوليًا مع urpay وادخل السحب اليومي على ١٬٠٠٠ ريال",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2138183318587727887",
+      "published": "2026-12-30T08:00:00+00:00",
+      "first_seen": "2026-12-30T14:58:34.036295+00:00",
+      "baseline": false
+    },
+    {
+      "id": "3fd9eaf8e30cee59",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "اليوربي",
+      "title": "**Who’s Winning the Next SAR 1,000? 👀💸**   Send money internationally with urpay 🌍 and enter the daily draw for SAR 1...",
+      "snippet": "",
+      "link": "https://m.facebook.com/urpay.sa/posts/pfbid0ASpYwNFW9cAfW75KuKdTkuEHwDbRKvpQdGhpReqDgDJtsuwo68nBB4kCLah18t8xl",
+      "published": "2026-12-30T07:54:01+00:00",
+      "first_seen": "2026-12-30T14:58:34.036295+00:00",
+      "baseline": false
+    },
     {
       "id": "b1c4d3c47ced8255",
       "source_type": "social",
@@ -3078,7 +3222,7 @@
       "source_type": "social",
       "platform": "x",
       "competitor": "الإنماء باي",
-      "title": "إضافة حسابات الأبناء وتفعيل محفظتهم، أو التسجيل للطالب مباشرة، أو إنشاء محفظة لولي الأمر، وأكثر.. اضغط على الصورة 🫡💙 #ال",
+      "title": "Pinned: إضافة حسابات الأبناء وتفعيل محفظتهم، أو التسجيل للطالب مباشرة، أو إنشاء محفظة لولي الأمر، وأكثر.. اضغط على الصور",
       "snippet": "",
       "link": "https://x.com/alinmapay/status/2135012565633929725",
       "published": "2026-12-21T14:00:00+00:00",
@@ -7639,18 +7783,6 @@
       "baseline": true
     },
     {
-      "id": "47379261c5c1787b",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "لا تقول سهلة لين تطلع الجملة كاملة 😏 ورّنا شطارتك بالتعليقات 👇🏻",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2130240981752582147",
-      "published": "2026-12-08T10:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "b42a8d0247b56df3",
       "source_type": "social",
       "platform": "instagram",
@@ -7791,18 +7923,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/Dgp6lrICA47",
       "published": "2026-12-07T17:00:20+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "420d745175c6e9cd",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "باقي ٢٦ فايز… والألف الجاية لمين؟ 👀🔥 حوّل دوليًا مع urpay وادخل السحب اليومي على ١٬٠٠٠ ريال 💙",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2129984289739505684",
-      "published": "2026-12-07T17:00:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -8947,18 +9067,6 @@
       "baseline": true
     },
     {
-      "id": "822336f2f4f8590e",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "ألف ريال راحت ل محمد 🎉 مبروك لفائزنا اليوم! باقي 30 فائز، لكل واحد 1000 ريال. حوّل دوليًا عبر urpay وادخل السحب🔥💙",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DgdIX71CCI5",
-      "published": "2026-12-02T17:50:27+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "c0dd5ed6c052300e",
       "source_type": "social",
       "platform": "facebook",
@@ -9123,18 +9231,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@barq/video/7714680954681429268",
       "published": "2026-12-02T12:22:22+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "fe745f3cd68ce404",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "اليوربي",
-      "title": "Pay with your urpay Visa Platinum and enjoy with cashback on your purchase. 💳💸✨",
-      "snippet": "",
-      "link": "https://m.facebook.com/urpay.sa/posts/pfbid023CfwHYaXNoAc7U4e7g5J3W8wZPYvVBq9NdFhkGozckXYP8sLon7GDVdRQiVs6xxEl",
-      "published": "2026-12-01T17:02:28+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -9763,18 +9859,6 @@
       "baseline": true
     },
     {
-      "id": "aee561c614467df5",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "الإنماء باي",
-      "title": "اشحن رصيد باختيارات تناسبك أنت ومن يعز عليك 👌🏻 #الإنماء_باي #محفظتك_اليومية",
-      "snippet": "",
-      "link": "https://x.com/alinmapay/status/2126285072563098068",
-      "published": "2026-11-27T12:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "f9b806a70ceab2b6",
       "source_type": "social",
       "platform": "facebook",
@@ -9903,18 +9987,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DgNhKgENZ4w",
       "published": "2026-11-26T16:19:42+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "879c4fccd84cbaae",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "تيقمو",
-      "title": "صفر رسوم، وجوائز بالملايين! 😉🎁 حوّل 500 ريال أو أكثر لأي مكان في العالم بدون رسوم تحويل، وكل ريال يفرق ويزيد فرصك في الف",
-      "snippet": "",
-      "link": "https://x.com/tiqmo/status/2125953039890804911",
-      "published": "2026-11-26T14:01:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -10471,18 +10543,6 @@
       "baseline": true
     },
     {
-      "id": "1a7bc22d0ed050ef",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "تيقمو",
-      "title": "Congratulations to our Week 3 gold winners! 🎉🥇 Along with over 2,000 other winners! 🎁 Didn't win this time? Don't mis...",
-      "snippet": "",
-      "link": "https://m.facebook.com/Tiqmoksa/posts/pfbid036FazB4K9fgqomKvBMyimqQ6BZu6FmGmEPXzMqVws5kbTvR4Rvh1zn9cfv2vQ6a2il",
-      "published": "2026-11-22T16:00:11+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "8151d961b9094838",
       "source_type": "social",
       "platform": "instagram",
@@ -10527,18 +10587,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/AlinmaPaySA/posts/pfbid02zhCVa1yYxXZsxdLfy7LCZnDXgmAkZckLVjXyjABR6NV51Wxr2EPHyaDuwpNEpgfYl",
       "published": "2026-11-22T15:20:20+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "6a5713892e924780",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "تيقمو",
-      "title": "Congratulations to our Week 3 iPhone 18 Duo winner! 🎉📱⁣ Along with over 2,000 other winners! 🎁⁣ Didn't win this time?...",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DgDE_VxD4GR",
-      "published": "2026-11-22T15:00:46+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -11755,18 +11803,6 @@
       "baseline": true
     },
     {
-      "id": "692d7d2cbcac9d65",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "برق",
-      "title": "نوّع بالطلب.. والكاش باك واحد مع فيزا برق☝️",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfR7ngQlQng",
-      "published": "2026-11-03T12:55:57+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "2adb86400170a5d2",
       "source_type": "social",
       "platform": "tiktok",
@@ -12723,18 +12759,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@d360bank/video/7691722149211442453",
       "published": "2026-10-01T15:30:24+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "6b0e9844e8c430b8",
-      "source_type": "social",
-      "platform": "tiktok",
-      "competitor": "D360 Bank",
-      "title": "رجعت البطاقة البَنكية البِنكية بكل اللي تحبّونه 💗 #البطاقة_البنكية #بنك_D360 #fyp",
-      "snippet": "",
-      "link": "https://www.tiktok.com/@d360bank/video/7691690678929116436",
-      "published": "2026-10-01T13:28:20+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
