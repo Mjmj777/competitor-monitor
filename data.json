@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-31T01:46:13.965310+00:00",
+  "generated_at": "2026-12-31T09:10:09.213095+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "bc17410f973389e1",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "قنواتنا الرسمية في خدمتك 📲",
+      "snippet": "",
+      "link": "https://m.facebook.com/stcbank/posts/pfbid0D7F96Qj2YMD3Thun54r1g6Jf2RZZJHAjMhrqwJ167bQi1BW3C7p17nFXT2fwG7Qcl",
+      "published": "2026-12-31T07:56:42+00:00",
+      "first_seen": "2026-12-31T09:10:09.213095+00:00",
+      "baseline": false
+    },
+    {
+      "id": "6574a40df6bee788",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "قنواتنا الرسمية في خدمتك 📲",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2138544668002640137",
+      "published": "2026-12-31T07:55:00+00:00",
+      "first_seen": "2026-12-31T09:10:09.213095+00:00",
+      "baseline": false
+    },
     {
       "id": "bd4c5bee5ac49d48",
       "source_type": "social",
@@ -4682,18 +4706,6 @@
       "baseline": false
     },
     {
-      "id": "84f44e55f640622b",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "خصم 15% ينتظرك في فور توينز مع بطاقاتنا 💳",
-      "snippet": "",
-      "link": "https://m.facebook.com/stcbank/posts/pfbid0k2o34bDv3X3obc7GoDbGWDptrh1BpattMetRSkvvemxHKBGMp5R8jXRfxu2uMXMBl",
-      "published": "2026-12-17T20:44:36+00:00",
-      "first_seen": "2026-12-17T23:54:51.368996+00:00",
-      "baseline": false
-    },
-    {
       "id": "a50c5cb200387942",
       "source_type": "social",
       "platform": "x",
@@ -4703,18 +4715,6 @@
       "link": "https://x.com/barq/status/2133660838448029978",
       "published": "2026-12-17T20:29:00+00:00",
       "first_seen": "2026-12-17T23:54:51.368996+00:00",
-      "baseline": false
-    },
-    {
-      "id": "85b7702051be5c9e",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "خصم 15% ينتظرك في فور توينز مع بطاقاتنا ☕️",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2133653462844088404",
-      "published": "2026-12-17T20:00:00+00:00",
-      "first_seen": "2026-12-17T20:38:54.928896+00:00",
       "baseline": false
     },
     {
