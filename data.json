@@ -1,7 +1,172 @@
 {
-  "generated_at": "2026-12-31T17:22:37.654923+00:00",
+  "generated_at": "2026-12-31T22:51:36.866839+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "1c38afcdd1637143",
+      "source_type": "website",
+      "platform": null,
+      "competitor": "تيقمو",
+      "title": "استكشف العرض",
+      "snippet": "استكشف العرض",
+      "link": "https://www.tiqmo.com/offers/58",
+      "first_seen": "2026-12-31T22:51:36.866839+00:00",
+      "baseline": false
+    },
+    {
+      "id": "0b1150a6b440c6be",
+      "source_type": "website",
+      "platform": null,
+      "competitor": "تيقمو",
+      "title": "استكشف العرض",
+      "snippet": "استكشف العرض",
+      "link": "https://www.tiqmo.com/offers/60",
+      "first_seen": "2026-12-31T22:51:36.866839+00:00",
+      "baseline": false
+    },
+    {
+      "id": "9f9dd6616fd3020a",
+      "source_type": "website",
+      "platform": null,
+      "competitor": "تيقمو",
+      "title": "استكشف العرض",
+      "snippet": "استكشف العرض",
+      "link": "https://www.tiqmo.com/offers/61",
+      "first_seen": "2026-12-31T22:51:36.866839+00:00",
+      "baseline": false
+    },
+    {
+      "id": "0e958ad0b95ec748",
+      "source_type": "social",
+      "platform": "tiktok",
+      "competitor": "D360 Bank",
+      "title": "ختام 2026 بأساميكم، وعسى 2027 سنة تتحقّق فيها كل أمانيكم 🧡 #d360 #بنك_d360 #fyp",
+      "snippet": "",
+      "link": "https://www.tiktok.com/@d360bank/video/7725580277933739285",
+      "published": "2026-12-31T21:17:20+00:00",
+      "first_seen": "2026-12-31T22:51:36.866839+00:00",
+      "baseline": false
+    },
+    {
+      "id": "54179b1ecb8c79d5",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "D360 Bank",
+      "title": "ختام 2026 بأساميكم 👋🏼 وعسى 2027 سنة تتحقّق فيها كل أمانيكم 🧡",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhoKuQrNlQz",
+      "published": "2026-12-31T21:14:58+00:00",
+      "first_seen": "2026-12-31T22:51:36.866839+00:00",
+      "baseline": false
+    },
+    {
+      "id": "ed24f69bac276a67",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "برق",
+      "title": "بدال ما نعلمكم وش سوينا في 2026 ⚡️ شرايكم نعلمكم أنتم وش سويتوا في برق",
+      "snippet": "",
+      "link": "https://www.facebook.com/reel/4596646197148465/",
+      "published": "2026-12-31T21:06:24+00:00",
+      "first_seen": "2026-12-31T22:51:36.866839+00:00",
+      "baseline": false
+    },
+    {
+      "id": "defc3da897be4949",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "برق",
+      "title": "بدال ما نعلمكم وش سوينا في 2026 ⚡️ شرايكم نعلمكم أنتم وش سويتوا في برق",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhoJvWcKsqn",
+      "published": "2026-12-31T21:06:16+00:00",
+      "first_seen": "2026-12-31T22:51:36.866839+00:00",
+      "baseline": false
+    },
+    {
+      "id": "12f8b417b3609927",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "لكل طموح كبير وهدف ما تنازلتوا عنه عسى 2027 تكون السنة اللي تفرحون بتحقيقه 💙",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhZ_RHKx2Ab",
+      "published": "2026-12-31T21:00:05+00:00",
+      "first_seen": "2026-12-31T22:51:36.866839+00:00",
+      "baseline": false
+    },
+    {
+      "id": "b93b9787b1d4e014",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "لكل طموح كبير وهدف ما تنازلتوا عنه عسى 2027 تكون السنة اللي تفرحون بتحقيقه 💙",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2138741986844635523",
+      "published": "2026-12-31T21:00:00+00:00",
+      "first_seen": "2026-12-31T22:51:36.866839+00:00",
+      "baseline": false
+    },
+    {
+      "id": "a430b1dffc0b3d40",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "بدال ما نعلمكم وش سوينا في 2026 ⚡️ شرايكم نعلمكم أنتم وش سويتوا في برق",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2138741850433364212",
+      "published": "2026-12-31T20:59:00+00:00",
+      "first_seen": "2026-12-31T22:51:36.866839+00:00",
+      "baseline": false
+    },
+    {
+      "id": "b2267bf3b4375a94",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "موبايلي باي",
+      "title": "New year, same resolutions? Let’s put them to the test! 👀 Drop your financial goals in the comments. We’ll check back o.",
+      "snippet": "",
+      "link": "https://m.facebook.com/mobilypay/posts/pfbid0AwmBgnB5gjzYzzWjcZq5Y2gCW9nsQUodj1ryJnwto5igVuz2UVyhvNAKSMtN3VAhl",
+      "published": "2026-12-31T20:31:29+00:00",
+      "first_seen": "2026-12-31T22:51:36.866839+00:00",
+      "baseline": false
+    },
+    {
+      "id": "d34d0cece1093004",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "2026 قلنا تم ✅ وفي 2027 بنقول تم وأكثر 🚀",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2138730727957221556",
+      "published": "2026-12-31T20:15:00+00:00",
+      "first_seen": "2026-12-31T22:51:36.866839+00:00",
+      "baseline": false
+    },
+    {
+      "id": "f0350ec6b85fbabd",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "برق",
+      "title": "اشتراكاتك تديرها على كيفك..⚡️",
+      "snippet": "",
+      "link": "https://x.com/barq/status/2138716763043049744",
+      "published": "2026-12-31T19:19:00+00:00",
+      "first_seen": "2026-12-31T22:51:36.866839+00:00",
+      "baseline": false
+    },
+    {
+      "id": "da93adb13811f620",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "جاهز لـ2027؟",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2138691870855467054",
+      "published": "2026-12-31T17:40:00+00:00",
+      "first_seen": "2026-12-31T22:51:36.866839+00:00",
+      "baseline": false
+    },
     {
       "id": "3e5e2cca5a2220b0",
       "source_type": "social",
@@ -4502,18 +4667,6 @@
       "baseline": false
     },
     {
-      "id": "4cd769dde3f2ed46",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "فرحتهم بالمولود.. كمّلها بهدية من تطبيقنا 🎁💜",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2134325387480195329",
-      "published": "2026-12-19T16:30:00+00:00",
-      "first_seen": "2026-12-19T17:17:28.034056+00:00",
-      "baseline": false
-    },
-    {
       "id": "81d5bf3ecaeaf513",
       "source_type": "social",
       "platform": "facebook",
@@ -4534,18 +4687,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DhIkd2npX7Z",
       "published": "2026-12-19T14:43:16+00:00",
-      "first_seen": "2026-12-19T17:17:28.034056+00:00",
-      "baseline": false
-    },
-    {
-      "id": "9f867e2c95c9bed5",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "حوّل راتبك علينا.. وخلّ تمويلك الشخصي من تطبيقنا 📲",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2134280088321712338",
-      "published": "2026-12-19T13:30:00+00:00",
       "first_seen": "2026-12-19T17:17:28.034056+00:00",
       "baseline": false
     },
@@ -7298,18 +7439,6 @@
       "baseline": false
     },
     {
-      "id": "cbd95c605da8afdb",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "الإبلاغ عن جرائم الفساد مسؤولية مشتركة تسهم في تعزيز النزاهة والشفافية وحماية المجتمع. #اليوم_الدولي_لمكافحة_الفساد",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2130726672034918831",
-      "published": "2026-12-09T18:10:00+00:00",
-      "first_seen": "2026-12-10T02:46:53.151547+00:00",
-      "baseline": false
-    },
-    {
       "id": "0418d26cd82eb79b",
       "source_type": "social",
       "platform": "x",
@@ -7773,61 +7902,6 @@
       "title": "العروض",
       "snippet": "العروض",
       "link": "https://www.tiqmo.com/offers",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "13c68c44cfa1e3e1",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "تيقمو",
-      "title": "استكشف العرض",
-      "snippet": "استكشف العرض",
-      "link": "https://www.tiqmo.com/offers/27",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "e424b657a6379ad1",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "تيقمو",
-      "title": "استكشف العرض",
-      "snippet": "استكشف العرض",
-      "link": "https://www.tiqmo.com/offers/21",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "c567f6536aae6f34",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "تيقمو",
-      "title": "استكشف العرض",
-      "snippet": "استكشف العرض",
-      "link": "https://www.tiqmo.com/offers/36",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "29874a2062a7cb17",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "تيقمو",
-      "title": "استكشف العرض",
-      "snippet": "استكشف العرض",
-      "link": "https://www.tiqmo.com/offers/43",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "14a13678ac9df9ce",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "تيقمو",
-      "title": "استكشف العرض",
-      "snippet": "استكشف العرض",
-      "link": "https://www.tiqmo.com/offers/52",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -8323,18 +8397,6 @@
       "baseline": true
     },
     {
-      "id": "94d9b39de006561d",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "خلها تلمع… والباقي على برق ⚡",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2129899907272061039",
-      "published": "2026-12-07T11:24:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "76e6402a82b7b18d",
       "source_type": "social",
       "platform": "tiktok",
@@ -8391,18 +8453,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@urpay.sa/video/7716441953851739399",
       "published": "2026-12-07T06:15:57+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "596beb4ad7bc978d",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "برق",
-      "title": "🎶🎶 #جنيه_الذهب_البنفسجي",
-      "snippet": "",
-      "link": "https://x.com/barq/status/2129637746922963057",
-      "published": "2026-12-06T18:03:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -8715,18 +8765,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/urpay.sa/posts/pfbid0fm6huBFT4vN2KtReaoXhpzSurQYkeo2wC4m83CxUuTbUtLKQgGDNWSdiYxTLWf57l",
       "published": "2026-12-05T17:07:35+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "962a7a0633506df1",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "ألف مبروك يا جميلة على الـ١٬٠٠٠ ريال! 🎉 باقي ٢٧ فايز، لكل واحد ألف ريال 🔥 حوّل دوليًا مع urpay ويمكن تكون الجاي! 💙",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/Dgkxq-PCGO5",
-      "published": "2026-12-05T17:06:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -10351,18 +10389,6 @@
       "baseline": true
     },
     {
-      "id": "a2d446ebed6d9814",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "برق",
-      "title": "‏مع مساند برق جدول رواتبهم😎",
-      "snippet": "",
-      "link": "https://m.facebook.com/usebarq/posts/pfbid0zLzn6DXcKgR6n9nzLGtqcJLs9UKME8kh6BLbqVanCJpubWaZvssEwdSDtZsbCvhXl",
-      "published": "2026-11-25T13:57:54+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "1b6311b7aebb7ccd",
       "source_type": "social",
       "platform": "instagram",
@@ -11407,18 +11433,6 @@
       "baseline": true
     },
     {
-      "id": "d2e544eba39ce42b",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "موبايلي باي",
-      "title": "Taking care of your family back home? 💚 Every international transfer through Mobily Pay gives you a chance to win a hou.",
-      "snippet": "",
-      "link": "https://m.facebook.com/mobilypay/posts/pfbid0Cmn6YCE3CNrXumvqRjJLA1aG7Vhgqqky119LZ1nsF2udGdnjHSKmkfSbW9HNWfral",
-      "published": "2026-11-13T17:00:06+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "08fa05d4f8bf7541",
       "source_type": "social",
       "platform": "instagram",
@@ -11811,18 +11825,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@mobilypay/video/7704393266266901781",
       "published": "2026-11-04T19:00:48+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "372a2153f22cca89",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "برق",
-      "title": "مع بطاقة برق.. يدك تمد من زود ⚡",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DfVEv7elCAG",
-      "published": "2026-11-04T18:13:28+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -12795,18 +12797,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@stcbank_ksa/video/7691820691556945172",
       "published": "2026-10-01T21:52:50+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "7323b36952d72027",
-      "source_type": "social",
-      "platform": "tiktok",
-      "competitor": "D360 Bank",
-      "title": "خــــــاص وحـــصــــري لــلـــبــــنـــــات 🎀 #بنك_D360 #البطاقة_البنكية #fyp",
-      "snippet": "",
-      "link": "https://www.tiktok.com/@d360bank/video/7691780847372029205",
-      "published": "2026-10-01T19:18:16+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
