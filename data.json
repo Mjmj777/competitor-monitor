@@ -1,7 +1,209 @@
 {
-  "generated_at": "2027-01-01T12:27:48.651074+00:00",
+  "generated_at": "2027-01-01T20:29:40.804821+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "c4aefaf0016bfbbf",
+      "source_type": "website",
+      "platform": null,
+      "competitor": "D360 Bank",
+      "title": "عرض يلو19 اغسطس 2027",
+      "snippet": "عرض يلو19 اغسطس 2027",
+      "link": "https://d360.com/ar/offers/yelo-offer",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
+    {
+      "id": "22bad9f557f169f0",
+      "source_type": "website",
+      "platform": null,
+      "competitor": "D360 Bank",
+      "title": "عرض بورتر هاوس15 مايو 2027",
+      "snippet": "عرض بورتر هاوس15 مايو 2027",
+      "link": "https://d360.com/ar/offers/porterhouse-offer",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
+    {
+      "id": "e47d20edd69a6279",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "هدية السنة الجديدة ارسلها من تطبيقنا 📲",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2139089280555474985",
+      "published": "2027-01-01T20:00:00+00:00",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
+    {
+      "id": "23b78887d0acab78",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "موبايلي باي",
+      "title": "Finance, transfer, pay & more! 😎 Download the app 🤳🏻 تمويل وتحويل وسداد وأكثر  😎 حمّل التطبيق 🤳🏻",
+      "snippet": "",
+      "link": "https://m.facebook.com/mobilypay/posts/pfbid03BP2SDHcvq6cVC1LgWFKRVC3MMffens1aVN73ZDv6pX7YQb5rCSRH83PLUiBG1Pbl",
+      "published": "2027-01-01T18:10:40+00:00",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
+    {
+      "id": "de577c10216a5c4a",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "ابدأ سنتك بتوفير أكثر 💪🏼 خصم إضافي يصل إلى 10% من ون باس باستخدام بطاقاتنا",
+      "snippet": "",
+      "link": "https://m.facebook.com/stcbank/posts/pfbid0bkpnLZxSejmMqWgSBSF4Um6ivinM2sGXwRubSA5xgEGL9KFS3GVHHwBgYxSyUE6dl",
+      "published": "2027-01-01T17:59:20+00:00",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
+    {
+      "id": "302e4c027e012ac7",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "ابدأ سنتك بتوفير أكثر 💪🏼 خصم إضافي يصل إلى 10% من ون باس باستخدام بطاقاتنا",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2139058179929423894",
+      "published": "2027-01-01T17:56:00+00:00",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
+    {
+      "id": "ce22ce71ccc4c90a",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "D360 Bank",
+      "title": "‏السحب الشهري قرّب 📣 ‏2 يناير آخر موعد لدخول السحب الشهري على جائزة 100,000 ريال 🎉 ‏ادّخر 1,000 ريال ولا تفوّت الفرصة ..",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhqLQmwNKXi",
+      "published": "2027-01-01T16:18:52+00:00",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
+    {
+      "id": "6eb398222186f498",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "تيقمو",
+      "title": "Cashback on Every Marketplace Purchase!⁣ Every tiqmo marketplace purchase gives you a chance to spin and win 100% cashba",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhqEvXAj7fx",
+      "published": "2027-01-01T15:00:22+00:00",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
+    {
+      "id": "8713b6880b03d6e2",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "تيقمو",
+      "title": "Cashback on Every Marketplace Purchase! Every tiqmo marketplace purchase gives you a chance to spin and win 100% cashbac",
+      "snippet": "",
+      "link": "https://m.facebook.com/Tiqmoksa/posts/pfbid02WSJeSovxaLjsFKvbapeteVnUuKxsJHB5HWvCDVvDq1Yur5EdgWRPzk53ax4paf3Yl",
+      "published": "2027-01-01T15:00:08+00:00",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
+    {
+      "id": "ab71caf9b42a83dd",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "تيقمو",
+      "title": "كاش باك على كل عملية شرائية من متجر تكمو! كل مشترياتك من متجر تكمو تعطيك فرصة للف العجلة واربح 100% كاش باك على مشترياتك",
+      "snippet": "",
+      "link": "https://x.com/tiqmo/status/2139013965229527334",
+      "published": "2027-01-01T15:00:00+00:00",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
+    {
+      "id": "51f3f4314c9ac0b7",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "تيقمو",
+      "title": "tiqmo Card Purchases Reward You!⁣ With your tiqmo card, your purchases give you a chance to spin and win 100% cashback o",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dhp3AkxD3PE",
+      "published": "2027-01-01T13:00:22+00:00",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
+    {
+      "id": "96b8b4072113f770",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "تيقمو",
+      "title": "tiqmo Card Purchases Reward You! With your tiqmo card, your purchases give you a chance to spin and win 100% cashback on",
+      "snippet": "",
+      "link": "https://m.facebook.com/Tiqmoksa/posts/pfbid0hYkjqyXCKAuP5nMPovcogTXV2hC1xxz58PiFod4JMez8zikpmvDXFXEDQKWgWgcTl",
+      "published": "2027-01-01T13:00:03+00:00",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
+    {
+      "id": "6d52b04741c5abf3",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "تيقمو",
+      "title": "مشترياتك تكافئك! استخدم بطاقة تكمو في مشترياتك واكسب الفرصة للف العجلة واربح 100% كاش باك من قيمة مشترياتك.",
+      "snippet": "",
+      "link": "https://x.com/tiqmo/status/2138983719801422017",
+      "published": "2027-01-01T13:00:00+00:00",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
+    {
+      "id": "874742f2f5b39fbe",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "تيقمو",
+      "title": "Win With Every Transfer!⁣ Every international transfer gives you a chance to win 100% cashback on your transfer.⁣ Transf",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dhp0RE0mJMZ",
+      "published": "2027-01-01T12:36:20+00:00",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
+    {
+      "id": "21388639f1984580",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "تيقمو",
+      "title": "كل حوالة دولية تكسّبك! حوالتك الدولية ممكن ترجعلك مع عجلة تكمو, حول الآن واكسب فرصة واربح 100% كاش باك على حوالتك.",
+      "snippet": "",
+      "link": "https://x.com/tiqmo/status/2138977639562153988",
+      "published": "2027-01-01T12:36:00+00:00",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
+    {
+      "id": "c2cd10b04e77dc59",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "تيقمو",
+      "title": "Win With Every Transfer! Every international transfer gives you a chance to win 100% cashback on your transfer. Transfer",
+      "snippet": "",
+      "link": "https://m.facebook.com/Tiqmoksa/posts/pfbid02BkWBVXwZSDopBaWW1VkV8doUAZcsE1KZXajgvN7rZSZSfiUCNubERt9fsz1AhjoHl",
+      "published": "2027-01-01T12:35:52+00:00",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
+    {
+      "id": "079d33650a357a75",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "تيقمو",
+      "title": "Win With Every Transfer! Every international transfer gives you a chance to win 100% cashback on your transfer. Transfer",
+      "snippet": "",
+      "link": "https://m.facebook.com/Tiqmoksa/posts/pfbid032PBX8obXXSEEAyJejo24DnVBVFKQ99jhgx691avvZGyw5bS98j1CpReJ842jvtCql",
+      "published": "2027-01-01T12:35:44+00:00",
+      "first_seen": "2027-01-01T20:29:40.804821+00:00",
+      "baseline": false
+    },
     {
       "id": "1957ee3932d12416",
       "source_type": "social",
@@ -4083,7 +4285,7 @@
       "source_type": "social",
       "platform": "x",
       "competitor": "الإنماء باي",
-      "title": "Pinned: إضافة حسابات الأبناء وتفعيل محفظتهم، أو التسجيل للطالب مباشرة، أو إنشاء محفظة لولي الأمر، وأكثر.. اضغط على الصور",
+      "title": "إضافة حسابات الأبناء وتفعيل محفظتهم، أو التسجيل للطالب مباشرة، أو إنشاء محفظة لولي الأمر، وأكثر.. اضغط على الصورة 🫡💙 #ال",
       "snippet": "",
       "link": "https://x.com/alinmapay/status/2135012565633929725",
       "published": "2026-12-21T14:00:00+00:00",
@@ -4451,18 +4653,6 @@
       "baseline": false
     },
     {
-      "id": "c11997b3df0f6594",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "اليوم آخر يوم للعرض🍕 استمتع بخصم 25% من @DominosKSA باستخدام بطاقاتنا",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2134665870781673895",
-      "published": "2026-12-20T15:02:00+00:00",
-      "first_seen": "2026-12-20T19:25:00.756519+00:00",
-      "baseline": false
-    },
-    {
       "id": "58eb6b9e83106a37",
       "source_type": "social",
       "platform": "instagram",
@@ -4507,18 +4697,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/stcbank/posts/pfbid0UxEwsLE1BGJrPo86cGbxcQbaRRx8YQUJrbyoaXvsqHQvmLoeV1U3SpWUnw4YaVnjl",
       "published": "2026-12-20T13:15:09+00:00",
-      "first_seen": "2026-12-20T15:10:46.519529+00:00",
-      "baseline": false
-    },
-    {
-      "id": "1b80ef3a4beada1f",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "حوّل للعالم بدون رسوم مع فئة إيليت ✨",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2134638700994699599",
-      "published": "2026-12-20T13:15:00+00:00",
       "first_seen": "2026-12-20T15:10:46.519529+00:00",
       "baseline": false
     },
@@ -4867,18 +5045,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/stcbank/posts/pfbid0z6A7xBMUvo1qUVe2Rc3aMx2oe2HEbXXeMzya43S7PjgbJZkc2MeZLx2juAGUqXX6l",
       "published": "2026-12-19T11:17:58+00:00",
-      "first_seen": "2026-12-19T12:33:14.092592+00:00",
-      "baseline": false
-    },
-    {
-      "id": "c6de030ddfbabc8d",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "ہماری ایپ سے پاکستان رقم بھیجنا اب بہت آسان ہے، وہ بھی بغیر کسی ٹرانسفر فیس کے 🇵🇰",
-      "snippet": "",
-      "link": "https://m.facebook.com/stcbank/posts/pfbid02EZ7Lf5EAfbCE6nUXHRCcKAZAhG5HKm4qvMTP4TRG46yKXLVBvvuN8yWydApaGrzpl",
-      "published": "2026-12-19T11:17:00+00:00",
       "first_seen": "2026-12-19T12:33:14.092592+00:00",
       "baseline": false
     },
@@ -5336,6 +5502,17 @@
       "link": "https://www.instagram.com/p/DhDnNa6tXG4",
       "published": "2026-12-17T16:32:14+00:00",
       "first_seen": "2026-12-17T20:38:54.928896+00:00",
+      "baseline": false
+    },
+    {
+      "id": "267ef56e0cd25629",
+      "source_type": "website",
+      "platform": null,
+      "competitor": "D360 Bank",
+      "title": "عرض الاسترداد النقدي لرواتب العمالة30 سبتمر 2026",
+      "snippet": "عرض الاسترداد النقدي لرواتب العمالة30 سبتمر 2026",
+      "link": "https://d360.com/ar/offers/workers-salary-offer",
+      "first_seen": "2026-12-17T16:04:31.513819+00:00",
       "baseline": false
     },
     {
@@ -7999,17 +8176,6 @@
       "baseline": true
     },
     {
-      "id": "2ac4f6792777b9bb",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "D360 Bank",
-      "title": "1,000 ريال يوميًا على الحوالات الدولية عبر \"موني جرام\"31 ديسمبر 2026",
-      "snippet": "1,000 ريال يوميًا على الحوالات الدولية عبر \"موني جرام\"31 ديسمبر 2026",
-      "link": "https://d360.com/ar/offers/internationaltransfer-draw-offer",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "fdc18986a60cea2b",
       "source_type": "website",
       "platform": null,
@@ -8028,28 +8194,6 @@
       "title": "أرباح حتى 6% مع حساب سنابل اليومي4 يناير 2027",
       "snippet": "أرباح حتى 6% مع حساب سنابل اليومي4 يناير 2027",
       "link": "https://d360.com/ar/offers/sanabil-daily-6-offer",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "c83dab38b0104f11",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "D360 Bank",
-      "title": "12 راتب علينا مع مساند!31 ديسمبر 2026",
-      "snippet": "12 راتب علينا مع مساند!31 ديسمبر 2026",
-      "link": "https://d360.com/ar/offers/musaned-offer",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "e6d0d7e906163867",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "D360 Bank",
-      "title": "السحب اليومي على 1000 ريال سعودي لفواتير سداد31 ديسمبر 2026",
-      "snippet": "السحب اليومي على 1000 ريال سعودي لفواتير سداد31 ديسمبر 2026",
-      "link": "https://d360.com/ar/offers/sadad-offer",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -8076,17 +8220,6 @@
       "baseline": true
     },
     {
-      "id": "255c138a1c753dbb",
-      "source_type": "website",
-      "platform": null,
-      "competitor": "D360 Bank",
-      "title": "عرض شي إن31 ديسمبر 2026",
-      "snippet": "عرض شي إن31 ديسمبر 2026",
-      "link": "https://d360.com/ar/offers/shein-offer",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "6533d33f866b77be",
       "source_type": "website",
       "platform": null,
@@ -8105,6 +8238,17 @@
       "title": "عرض مفروشات الرقيب1 مارس 2027",
       "snippet": "عرض مفروشات الرقيب1 مارس 2027",
       "link": "https://d360.com/ar/offers/alrugaib-furniture-offer",
+      "first_seen": "2026-12-08T13:19:53.759916+00:00",
+      "baseline": true
+    },
+    {
+      "id": "60ca6580f1d4c85a",
+      "source_type": "website",
+      "platform": null,
+      "competitor": "D360 Bank",
+      "title": "عرض شمالات31 يناير 2027",
+      "snippet": "عرض شمالات31 يناير 2027",
+      "link": "https://d360.com/ar/offers/shamalat-offer",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -9813,18 +9957,6 @@
       "baseline": true
     },
     {
-      "id": "99582a69b5530199",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "تيقمو",
-      "title": "مبروك للفائز بآيفون 18 ديو في الأسبوع الرابع! 🎉📱 وتهانينا لأكثر من 2,000 فائز آخر! 🎁 ما فزت هالمرة؟ لا تفوّت فرصتك في ال",
-      "snippet": "",
-      "link": "https://x.com/tiqmo/status/2127062602467676671",
-      "published": "2026-11-29T15:30:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "9d720529c397f2c1",
       "source_type": "social",
       "platform": "facebook",
@@ -9873,18 +10005,6 @@
       "baseline": true
     },
     {
-      "id": "60799341a5362fcf",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "تيقمو",
-      "title": "مبروك للفائزين بالذهب في الأسبوع الرابع! 🎉🥇 وتهانينا لأكثر من 2,000 فائز آخر! 🎁 ما فزت هالمرة؟ لا تفوّت فرصتك في الأسبوع",
-      "snippet": "",
-      "link": "https://x.com/tiqmo/status/2127055169494167561",
-      "published": "2026-11-29T15:00:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "f49314d8310f9531",
       "source_type": "social",
       "platform": "facebook",
@@ -9929,18 +10049,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/Tiqmoksa/posts/pfbid0WR5xzh2Gh9wmotLiEX5rXbwvyV9FMnoMvN4Xn1QQKKU2Xxa5VVh8rYpvi56263yXl",
       "published": "2026-11-29T14:30:04+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "4121e7a2a71c5335",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "تيقمو",
-      "title": "مبروك للفائزين بقسائم الطيران في الأسبوع الرابع! 🎉✈️ وتهانينا لأكثر من 2,000 فائز آخر! 🎁 ما فزت هالمرة؟ لا تفوّت فرصتك ف",
-      "snippet": "",
-      "link": "https://x.com/tiqmo/status/2127047452129951837",
-      "published": "2026-11-29T14:30:00+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -10245,18 +10353,6 @@
       "baseline": true
     },
     {
-      "id": "3a893e683e1348e8",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "تيقمو",
-      "title": "Zero Fees, Big Rewards! 😉🎁 Send SAR 500 or more anywhere in the world with zero transfer fees. #EveryRiyalCounts towar..",
-      "snippet": "",
-      "link": "https://m.facebook.com/Tiqmoksa/posts/pfbid0bFD49bMnbxuWz2oMSGoBq8tETKJ4dDLFtnytcBWwexToCvyS6DgEkKKvuD5xYg52l",
-      "published": "2026-11-26T14:00:25+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "73d4f1cc825dd6a2",
       "source_type": "social",
       "platform": "instagram",
@@ -10341,18 +10437,6 @@
       "baseline": true
     },
     {
-      "id": "723a03e23695117c",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "تيقمو",
-      "title": "White Friday just got better! 🛒 Get 33% off your HungerStation orders with code MC50 using your tiqmo Platinum Masterca.",
-      "snippet": "",
-      "link": "https://m.facebook.com/Tiqmoksa/posts/pfbid02H93Qm3ecHkQBSxuiroh4hMiXQSz27tdCSzPwLqWdLjizw1zjpM8RyETvNAHrvC7bl",
-      "published": "2026-11-25T18:00:04+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "bd305b5cb40930cf",
       "source_type": "social",
       "platform": "facebook",
@@ -10397,18 +10481,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DgKv5n3j1_a",
       "published": "2026-11-25T14:30:25+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "cc7e179a122dd71e",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "تيقمو",
-      "title": "Every Riyal Counts! 🏆 Whatever you do with tiqmo, every riyal counts towards your chances to win weekly prizes worth SA.",
-      "snippet": "",
-      "link": "https://m.facebook.com/Tiqmoksa/posts/pfbid031SLa5n1qBcNS276z7rxme5Pvq8rLEbe5YJEKmXn7gQjNA44uufPihzZLX4naGzvSl",
-      "published": "2026-11-25T14:30:11+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -10641,30 +10713,6 @@
       "baseline": true
     },
     {
-      "id": "ac53f4e4c36dfd6f",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "تيقمو",
-      "title": "Pay Salaries & Get More Chances to Win! 🎁 Pay your household workers' salaries easily with one click through Musaned ti.",
-      "snippet": "",
-      "link": "https://m.facebook.com/Tiqmoksa/posts/pfbid02HiZvyZS7nLStQW7mNQHedmhej3HvVZRDGGpRTkAHiHaxheQYe6PEGMdX9A7T2nGwl",
-      "published": "2026-11-23T14:00:45+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "929aa72ad2c719de",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "تيقمو",
-      "title": "Pay Salaries & Get More Chances to Win! 🎁⁣ Pay your household workers' salaries easily with one click through Musaned t.",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DgFi3yoD14w",
-      "published": "2026-11-23T14:00:22+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "5cdf486dd8637116",
       "source_type": "social",
       "platform": "facebook",
@@ -10689,18 +10737,6 @@
       "baseline": true
     },
     {
-      "id": "3249413582d4d957",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "تيقمو",
-      "title": "Congratulations to our Week 3 travel voucher winners! 🎉✈️⁣ Along with over 2,000 other winners! 🎁⁣ Didn't win this tim..",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DgDSrddj-y-",
-      "published": "2026-11-22T17:00:23+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "34209ba6d6367f9b",
       "source_type": "social",
       "platform": "facebook",
@@ -10721,18 +10757,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DgDSqQ6nEat",
       "published": "2026-11-22T17:00:06+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "ea27e0ebe06a366d",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "تيقمو",
-      "title": "Congratulations to our Week 3 gold winners! 🎉🥇⁣ Along with over 2,000 other winners! 🎁⁣ Didn't win this time? Don't m...",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DgDLz5tGEc4",
-      "published": "2026-11-22T16:00:18+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -11429,18 +11453,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DfuJ-YiAjQM",
       "published": "2026-11-14T12:00:12+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "daae98514d30f438",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "موبايلي باي",
-      "title": "You're investing in their education. Here's a chance to win something for yourself, too! 🎓🏠 Send money internationally..",
-      "snippet": "",
-      "link": "https://m.facebook.com/mobilypay/posts/pfbid07DPbw9tSVK9M78QS54kWRZe9Y7cTLmac6sQ5XGB3E6pwbj8pS2YUA8SgUbufmxevl",
-      "published": "2026-11-14T10:00:06+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
