@@ -1,7 +1,127 @@
 {
-  "generated_at": "2027-01-01T03:40:26.943351+00:00",
+  "generated_at": "2027-01-01T12:27:48.651074+00:00",
   "new_badge_hours": 24,
   "items": [
+    {
+      "id": "1957ee3932d12416",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "D360 Bank",
+      "title": "‏قهوتك اليوم فيها خير☕ ‏حاسب ببطاقة إحسان وراح نتبرع عنك لمنصة إحسان بدون ما ينخصم من رصيدك 🧡",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhpuAlHNeHi",
+      "published": "2027-01-01T11:42:07+00:00",
+      "first_seen": "2027-01-01T12:27:48.651074+00:00",
+      "baseline": false
+    },
+    {
+      "id": "52946be84732d8e7",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "تبرّع عبر منصة إحسان بكل سهولة من تطبيقنا 📲",
+      "snippet": "",
+      "link": "https://www.facebook.com/reel/1858440108720398/",
+      "published": "2027-01-01T11:10:14+00:00",
+      "first_seen": "2027-01-01T12:27:48.651074+00:00",
+      "baseline": false
+    },
+    {
+      "id": "52946be84732d8e7",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "STC Bank",
+      "title": "تبرّع عبر منصة إحسان بكل سهولة من تطبيقنا 📲",
+      "snippet": "",
+      "link": "https://www.facebook.com/reel/1858440108720398/",
+      "published": "2027-01-01T11:09:57+00:00",
+      "first_seen": "2027-01-01T12:27:48.651074+00:00",
+      "baseline": false
+    },
+    {
+      "id": "0e262f9e88eb317b",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "STC Bank",
+      "title": "تبرّع عبر منصة إحسان بكل سهولة من تطبيقنا 📲",
+      "snippet": "",
+      "link": "https://x.com/stcbank_ksa/status/2138955636410872150",
+      "published": "2027-01-01T11:08:00+00:00",
+      "first_seen": "2027-01-01T12:27:48.651074+00:00",
+      "baseline": false
+    },
+    {
+      "id": "2df682e69af4973c",
+      "source_type": "social",
+      "platform": "tiktok",
+      "competitor": "برق",
+      "title": "‏بدال ما نعلمكم وش سوينا في 2026 ⚡️ ‏شرايكم نعلمكم أنتم وش سويتوا في برق",
+      "snippet": "",
+      "link": "https://www.tiktok.com/@barq/video/7725782633527102740",
+      "published": "2027-01-01T10:22:43+00:00",
+      "first_seen": "2027-01-01T12:27:48.651074+00:00",
+      "baseline": false
+    },
+    {
+      "id": "5ff0cdc8482123f4",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "من السعودية لوجهات حول العالم 🌍 حوّل فلوسك دوليًا عبر محفظة urpay 📲💙",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/Dhkd2fKxcD1",
+      "published": "2027-01-01T10:00:06+00:00",
+      "first_seen": "2027-01-01T12:27:48.651074+00:00",
+      "baseline": false
+    },
+    {
+      "id": "e0f56c7f4b69d0bc",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "من السعودية لوجهات حول العالم 🌍 حوّل فلوسك دوليًا عبر محفظة urpay",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2138938294771798123",
+      "published": "2027-01-01T10:00:00+00:00",
+      "first_seen": "2027-01-01T12:27:48.651074+00:00",
+      "baseline": false
+    },
+    {
+      "id": "645b68077f93aec0",
+      "source_type": "social",
+      "platform": "facebook",
+      "competitor": "اليوربي",
+      "title": "Congratulations to Salem Alsaeedi, our second-to-last winner! 🎉💙 One last chance to win SAR 1,000! 🎁 Send money abroa...",
+      "snippet": "",
+      "link": "https://m.facebook.com/urpay.sa/posts/pfbid02aWR8dk2bsWTGNCveH9VYK69oxk542unFe7xJrbrBmSZVpUJozRmGURPr469EtDs9l",
+      "published": "2027-01-01T09:30:05+00:00",
+      "first_seen": "2027-01-01T12:27:48.651074+00:00",
+      "baseline": false
+    },
+    {
+      "id": "fc318cfa9dfbf9e7",
+      "source_type": "social",
+      "platform": "instagram",
+      "competitor": "اليوربي",
+      "title": "ألف مبروك لفايزنا قبل الأخير سالم السعيدي! 🎉💙 باقي فرصة أخيرة للفوز بـ ١,٠٠٠ ريال! 🎁 حوّل دوليًا عبر يورباي، ويمكن تك...",
+      "snippet": "",
+      "link": "https://www.instagram.com/p/DhpbRxQRu-s",
+      "published": "2027-01-01T09:30:02+00:00",
+      "first_seen": "2027-01-01T12:27:48.651074+00:00",
+      "baseline": false
+    },
+    {
+      "id": "f9f07086579af106",
+      "source_type": "social",
+      "platform": "x",
+      "competitor": "اليوربي",
+      "title": "ألف مبروك لفايزنا قبل الأخير سالم السعيدي! 🎉💙 باقي فرصة أخيرة للفوز بـ ١,٠٠٠ ريال! 🎁 حوّل دوليًا عبر يورباي، ويمكن تكون ",
+      "snippet": "",
+      "link": "https://x.com/urpay_sa/status/2138930734140473621",
+      "published": "2027-01-01T09:30:00+00:00",
+      "first_seen": "2027-01-01T12:27:48.651074+00:00",
+      "baseline": false
+    },
     {
       "id": "1c38afcdd1637143",
       "source_type": "website",
@@ -4607,18 +4727,6 @@
       "baseline": false
     },
     {
-      "id": "127c3ea248f9d683",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "STC Bank",
-      "title": "لو جاك إشعار الفوز بـ 1,000,000 الحين وش أول شي بتسويه؟ 👀",
-      "snippet": "",
-      "link": "https://x.com/stcbank_ksa/status/2134362881810706520",
-      "published": "2026-12-19T18:59:00+00:00",
-      "first_seen": "2026-12-19T20:22:40.152168+00:00",
-      "baseline": false
-    },
-    {
       "id": "a695764606b2e97a",
       "source_type": "social",
       "platform": "facebook",
@@ -4907,18 +5015,6 @@
       "baseline": false
     },
     {
-      "id": "1d53c24ba3af3676",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "تبرع لهم من تطبيقنا 🌱",
-      "snippet": "",
-      "link": "https://m.facebook.com/stcbank/posts/pfbid02izqXsLcamvCaxY7KiqLiJBe6MexaCJZT4h8hELwN75TbxxMCjQNToGLoMrFVhSAUl",
-      "published": "2026-12-18T14:12:20+00:00",
-      "first_seen": "2026-12-18T16:50:45.492788+00:00",
-      "baseline": false
-    },
-    {
       "id": "25e0ebebda4dbb7e",
       "source_type": "social",
       "platform": "instagram",
@@ -4927,18 +5023,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DhF2MICpWoN",
       "published": "2026-12-18T13:20:25+00:00",
-      "first_seen": "2026-12-18T16:50:45.492788+00:00",
-      "baseline": false
-    },
-    {
-      "id": "f7701068d33481ae",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "STC Bank",
-      "title": "आपका भारत में पैसा भेजना हमारे ऐप से बेहद आसान है और बिना किसी ट्रांसफर शुल्क के 🇮🇳",
-      "snippet": "",
-      "link": "https://m.facebook.com/stcbank/posts/pfbid033aCFoRSBJSK2T1BGyafwFh5maDo7gTPMETLnvsKbQfrGdVeYQpTaNiumSMcEsW91l",
-      "published": "2026-12-18T13:07:18+00:00",
       "first_seen": "2026-12-18T16:50:45.492788+00:00",
       "baseline": false
     },
@@ -7343,30 +7427,6 @@
       "baseline": false
     },
     {
-      "id": "e7d2e48dd248b756",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "لوّت اللي يناسب جوّك من بطاقات الألعاب والقسائم في متجر urpay 💙",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2130965756401614870",
-      "published": "2026-12-10T10:00:00+00:00",
-      "first_seen": "2026-12-10T17:55:36.615581+00:00",
-      "baseline": false
-    },
-    {
-      "id": "e0cfa51637d2fab4",
-      "source_type": "social",
-      "platform": "x",
-      "competitor": "اليوربي",
-      "title": "إذا بتحوّل دولي، وش يهمك أكثر؟",
-      "snippet": "",
-      "link": "https://x.com/urpay_sa/status/2130898022842470791",
-      "published": "2026-12-10T05:30:00+00:00",
-      "first_seen": "2026-12-10T17:55:36.615581+00:00",
-      "baseline": false
-    },
-    {
       "id": "267689b7fa8c0232",
       "source_type": "social",
       "platform": "instagram",
@@ -8481,18 +8541,6 @@
       "baseline": true
     },
     {
-      "id": "4a62ca1c4091cfac",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "كل يوم نعلن عن فائز جديد 🎉 حوّل دوليًا وادخل السحب اليومي على 1,000 ريال مع urpay 💸💙",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DgnV23ziGw3",
-      "published": "2026-12-06T17:00:04+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
       "id": "0931febdd56ebc9b",
       "source_type": "social",
       "platform": "facebook",
@@ -8717,18 +8765,6 @@
       "snippet": "",
       "link": "https://www.instagram.com/p/DgmpIogKaQ8",
       "published": "2026-12-06T10:29:58+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "c708cd91eab7ac6d",
-      "source_type": "social",
-      "platform": "instagram",
-      "competitor": "اليوربي",
-      "title": "قبل لا تبدأ قائمة وش بطلب، وش بشتري؟ 👀🛍️ شيّكي على الفواتير اللي عليك وسدديها عبر محفظة urpay 📲💙",
-      "snippet": "",
-      "link": "https://www.instagram.com/p/DgmlzgriPr9",
-      "published": "2026-12-06T10:00:02+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -9353,18 +9389,6 @@
       "snippet": "",
       "link": "https://m.facebook.com/mobilypay/posts/pfbid0fAhLaPx3GtSXqsMeNcF8xVC59TYDefAYrYYTw5bcoyXr3G3dBVzar7RHaczYgBBjl",
       "published": "2026-12-02T17:30:00+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "a36b60017060d3b0",
-      "source_type": "social",
-      "platform": "facebook",
-      "competitor": "اليوربي",
-      "title": "Take your urpay card with you and earn cashback along the way 💳💸",
-      "snippet": "",
-      "link": "https://m.facebook.com/urpay.sa/posts/pfbid02MhmhbRtDDMqNicxAWpTgB2MkyHRJogd13EhCQsVkVmccEY4yfy8ineTrVcDfTAmkl",
-      "published": "2026-12-02T17:01:58+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
@@ -12509,18 +12533,6 @@
       "snippet": "",
       "link": "https://www.tiktok.com/@barq/video/7697367606650604821",
       "published": "2026-10-16T20:37:42+00:00",
-      "first_seen": "2026-12-08T13:19:53.759916+00:00",
-      "baseline": true
-    },
-    {
-      "id": "4d191010983f79eb",
-      "source_type": "social",
-      "platform": "tiktok",
-      "competitor": "برق",
-      "title": "حوّل فلوسك لأي مكان بالعالم 🌍 مع برق، حوالاتك الدولية بصفر رسوم ومعها كاش باك ⚡️ #barq #تحويل #سفر",
-      "snippet": "",
-      "link": "https://www.tiktok.com/@barq/video/7697328909032901908",
-      "published": "2026-10-16T18:07:31+00:00",
       "first_seen": "2026-12-08T13:19:53.759916+00:00",
       "baseline": true
     },
